@@ -1,55 +1,79 @@
 {
   "lane": "tech",
-  "generatedAt": "2026-12-11T18:17:29.366Z",
-  "contentVersion": 69,
+  "generatedAt": "2026-12-12T00:20:57.168Z",
+  "contentVersion": 70,
   "stories": [
     {
-      "id": "tech-21962a316f",
-      "slug": "researcher-found-flaw-exposing-sam-altman-bill-gates-and-world-leaders",
+      "id": "tech-1c8aad50ff",
+      "slug": "google-s-synthid-detector-now-also-checks-for-c2pa-metadata",
       "lane": "tech",
-      "title": "Researcher found flaw exposing Sam Altman, Bill Gates, and world leaders' passports",
-      "summary": "A researcher found flaws in a border control system. The researcher used the flaws to access passport data for Sam Altman, Bill Gates, and other world leaders. The Verge reported the finding on December 11, 2026.",
-      "whyItMatters": "The flaw shows weak security in systems that hold sensitive travel data on prominent public figures.",
+      "title": "Google's SynthID Detector Now Also Checks for C2PA Metadata",
+      "summary": "Google updated its SynthID Detector tool to also check images for C2PA metadata, a content-provenance standard. This adds a second verification layer alongside Google's own SynthID watermark for spotting AI-generated media.",
+      "whyItMatters": "As AI image generation spreads, better provenance tools help platforms and users tell real content from synthetic content.",
       "whatToWatch": [
-        "A response from the system's operator",
-        "A fix for the flaw",
-        "Word on how many records were exposed"
+        "Whether other AI firms add similar cross-standard provenance checks.",
+        "Adoption of C2PA metadata checks by social platforms."
       ],
       "questions": [
-        "Which border control system had the flaw?",
-        "Did anyone misuse the exposed data before the researcher reported it?"
+        "How reliable is C2PA metadata once images are re-shared or edited?",
+        "Will Google extend this detection to video and audio?"
       ],
       "sources": [
         {
-          "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
-          "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+          "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
           "publisher": "The Verge",
-          "publishedAt": "2026-12-11T16:40:45.000Z"
+          "publishedAt": "2026-12-11T23:13:05.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-11T16:40:45.000Z",
-      "updatedAt": "2026-12-11T18:17:29.366Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305717997.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "badge": "Security",
-      "trendScore": 60,
+      "publishedAt": "2026-12-11T23:13:05.000Z",
+      "updatedAt": "2026-12-12T00:20:57.168Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "badge": "Product",
+      "trendScore": 55,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-37ba32d879",
+      "slug": "ars-technica-opens-a-senior-ai-reporter-role",
+      "lane": "tech",
+      "title": "Ars Technica Opens a Senior AI Reporter Role",
+      "summary": "Ars Technica posted a job listing for a senior AI reporter. The opening signals the publication is expanding its dedicated AI coverage.",
+      "whyItMatters": "More dedicated AI reporting means sharper scrutiny and context for readers tracking the AI industry.",
+      "whatToWatch": [
+        "Who Ars hires for the role."
+      ],
+      "questions": [],
+      "sources": [
+        {
+          "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+          "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+          "publisher": "Ars Technica",
+          "publishedAt": "2026-12-11T21:44:27.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-11T21:44:27.000Z",
+      "updatedAt": "2026-12-12T00:20:57.168Z",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2024/11/ars-subscriber-typewriter-1152x648.jpg",
+      "badge": "Media",
+      "trendScore": 54,
       "confidence": "medium"
     },
     {
       "id": "tech-cae27a30d7",
       "slug": "spacex-inspired-heat-pump-startup-raises-320-million-to-cool-data-cent",
       "lane": "tech",
-      "title": "SpaceX-inspired heat pump startup raises $320 million to cool data centers",
-      "summary": "A startup that builds heat pumps inspired by SpaceX technology raised $320 million. The company will use the money to build cooling systems for data centers. TechCrunch reported the funding on December 11, 2026.",
-      "whyItMatters": "Data centers need better cooling as AI computing demand grows, and new cooling tech can cut costs and energy use.",
+      "title": "SpaceX-Inspired Heat Pump Startup Raises $320M to Cool Data Centers",
+      "summary": "A startup building heat pump technology inspired by SpaceX engineering raised $320 million. The funding targets cooling systems for data centers, which face rising heat and power demands from AI workloads.",
+      "whyItMatters": "Data center cooling is becoming a bottleneck as AI computing scales, making efficient thermal systems a competitive and infrastructure issue.",
       "whatToWatch": [
-        "Deployment of the startup's cooling systems",
-        "Customer announcements",
-        "Follow-on funding rounds"
+        "How the startup deploys the funding toward product development.",
+        "Whether major data center operators adopt its technology."
       ],
       "questions": [
-        "Which data center operators will use this technology?",
-        "How does the heat pump compare to existing cooling methods on cost?"
+        "Which data center operators might become early customers?"
       ],
       "sources": [
         {
@@ -61,26 +85,202 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-11T16:10:27.000Z",
-      "updatedAt": "2026-12-11T18:17:29.366Z",
+      "updatedAt": "2026-12-12T00:20:57.168Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
       "badge": "Funding",
-      "trendScore": 59,
+      "trendScore": 54,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-258b5fbced",
+      "slug": "spacex-builds-a-64-foot-wall-around-its-data-center-amid-local-complai",
+      "lane": "tech",
+      "title": "SpaceX Builds a 64-Foot Wall Around Its Data Center Amid Local Complaints",
+      "summary": "SpaceX is constructing a 64-foot wall around one of its data center sites. The project follows complaints from nearby residents, though it is unclear if the wall will resolve their concerns.",
+      "whyItMatters": "The project highlights growing friction between AI data-center buildout and the communities living next to it.",
+      "whatToWatch": [
+        "Whether the wall addresses the noise, light, or other complaints driving the pushback.",
+        "Any response from local authorities."
+      ],
+      "questions": [
+        "What specific complaints prompted the wall?",
+        "Will residents consider it sufficient?"
+      ],
+      "sources": [
+        {
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "publisher": "TechCrunch",
+          "publishedAt": "2026-12-11T20:57:05.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-11T20:57:05.000Z",
+      "updatedAt": "2026-12-12T00:20:57.168Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+      "badge": "Infrastructure",
+      "trendScore": 53,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-2df6e0fdd6",
+      "slug": "home-robot-startup-matic-is-building-a-robot-with-arms",
+      "lane": "tech",
+      "title": "Home Robot Startup Matic Is Building a Robot With Arms",
+      "summary": "Matic, a home robotics company known for floor-cleaning robots, is developing a new robot equipped with arms. Details on its capabilities and release timeline are limited so far.",
+      "whyItMatters": "Adding manipulation arms would push home robots beyond cleaning into tasks the broader consumer robotics industry has been chasing for years.",
+      "whatToWatch": [
+        "Product details and a release timeline from Matic."
+      ],
+      "questions": [
+        "What specific tasks will the arms perform?",
+        "When might it reach customers?"
+      ],
+      "sources": [
+        {
+          "title": "Matic is making a robot with arms",
+          "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+          "publisher": "The Verge",
+          "publishedAt": "2026-12-11T20:46:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-11T20:46:00.000Z",
+      "updatedAt": "2026-12-12T00:20:57.168Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0,0,100,100",
+      "badge": "Robotics",
+      "trendScore": 53,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-e764a43777",
+      "slug": "resident-evil-requiem-gets-its-first-half-off-sale",
+      "lane": "tech",
+      "title": "Resident Evil Requiem Gets Its First Half-Off Sale",
+      "summary": "Resident Evil Requiem is on sale at half price for the first time, according to the report. The discount is time-limited.",
+      "whyItMatters": "Deep early discounts on a new release can signal shifts in publisher pricing strategy and platform promotion cycles.",
+      "whatToWatch": [
+        "Whether the discount returns or becomes a recurring offer."
+      ],
+      "questions": [],
+      "sources": [
+        {
+          "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+          "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+          "publisher": "The Verge",
+          "publishedAt": "2026-12-11T20:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-11T20:00:00.000Z",
+      "updatedAt": "2026-12-12T00:20:57.168Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&strip=all&crop=0,0,100,100",
+      "badge": "Deal",
+      "trendScore": 52,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-cc07113791",
+      "slug": "zoox-co-founder-s-new-startup-builds-a-shape-shifting-delivery-robot",
+      "lane": "tech",
+      "title": "Zoox Co-Founder's New Startup Builds a Shape-Shifting Delivery Robot",
+      "summary": "A co-founder of self-driving car company Zoox has started a new venture building a delivery robot that can change shape. Few other details are available yet.",
+      "whyItMatters": "The project adds to a wave of autonomous-vehicle founders moving into last-mile delivery robotics.",
+      "whatToWatch": [
+        "Further details on the robot's design, funding, and launch plans."
+      ],
+      "questions": [
+        "What problem does the shape-shifting design solve?",
+        "Who is funding the venture?"
+      ],
+      "sources": [
+        {
+          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+          "publisher": "TechCrunch",
+          "publishedAt": "2026-12-12T00:11:21.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "updatedAt": "2026-12-12T00:20:57.168Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
+      "badge": "Robotics",
+      "trendScore": 51,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-a2b62b2c9c",
+      "slug": "myq-revises-terms-of-service-after-backlash-over-irrevocable-footage-r",
+      "lane": "tech",
+      "title": "myQ Revises Terms of Service After Backlash Over 'Irrevocable' Footage Rights",
+      "summary": "Smart garage company myQ updated its terms of service after seeking irrevocable rights to users' camera footage. The change follows criticism of the original terms.",
+      "whyItMatters": "The episode is a reminder that smart-home and IoT companies can quietly claim broad rights to personal data and footage through terms of service.",
+      "whatToWatch": [
+        "The exact language of the revised terms.",
+        "Whether regulators or users respond further."
+      ],
+      "questions": [
+        "What rights does myQ's footage policy grant now?",
+        "Was any footage used under the old terms?"
+      ],
+      "sources": [
+        {
+          "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+          "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+          "publisher": "Ars Technica",
+          "publishedAt": "2026-12-11T18:41:06.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-11T18:41:06.000Z",
+      "updatedAt": "2026-12-12T00:20:57.168Z",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/smart-cam-outdoor.png",
+      "badge": "Privacy",
+      "trendScore": 51,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-fe45f9ed37",
+      "slug": "anthropic-co-founder-tom-brown-launches-project-to-give-kids-a-stake-i",
+      "lane": "tech",
+      "title": "Anthropic Co-Founder Tom Brown Launches Project to Give Kids a Stake in the AI Boom",
+      "summary": "Anthropic co-founder Tom Brown is backing a new project meant to give children a financial stake in AI industry growth. Specifics of the structure are not yet detailed.",
+      "whyItMatters": "It shows how early AI wealth creators are starting to shape how gains from the boom get shared.",
+      "whatToWatch": [
+        "Launch details and how the project structures access for kids."
+      ],
+      "questions": [
+        "How exactly will the project give children a stake?",
+        "Is it a fund, an equity grant, or another structure?"
+      ],
+      "sources": [
+        {
+          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+          "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+          "publisher": "TechCrunch",
+          "publishedAt": "2026-12-11T18:35:40.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-11T18:35:40.000Z",
+      "updatedAt": "2026-12-12T00:20:57.168Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-10.12.10-AM.png?w=842",
+      "badge": "AI",
+      "trendScore": 51,
       "confidence": "medium"
     },
     {
       "id": "tech-cb2696ac5f",
       "slug": "microsoft-unveils-a-new-windows-11-wallpaper",
       "lane": "tech",
-      "title": "Microsoft unveils a new Windows 11 wallpaper",
-      "summary": "Microsoft released a new wallpaper for Windows 11. The Verge reported the change on December 11, 2026. Details on the rollout are limited.",
-      "whyItMatters": "Small design updates like this show how Microsoft keeps Windows visually current, though the impact on users is minor.",
+      "title": "Microsoft Unveils a New Windows 11 Wallpaper",
+      "summary": "Microsoft released a new default wallpaper for Windows 11. The update is a minor cosmetic change to the operating system.",
+      "whyItMatters": "Default wallpapers mark Microsoft's ongoing visual refresh of Windows, even when the change itself is small.",
       "whatToWatch": [
-        "Wider rollout to Windows 11 devices",
-        "Further Windows 11 design updates"
+        "Whether the wallpaper ships alongside a broader Windows 11 update."
       ],
-      "questions": [
-        "When will Microsoft roll out the wallpaper to all users?"
-      ],
+      "questions": [],
       "sources": [
         {
           "title": "This is Microsoft’s new Windows 11 wallpaper",
@@ -91,121 +291,54 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-11T18:10:38.000Z",
-      "updatedAt": "2026-12-11T18:17:29.366Z",
+      "updatedAt": "2026-12-12T00:20:57.168Z",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/windows11prowallpaper.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "trendScore": 56,
+      "trendScore": 51,
       "confidence": "medium"
     },
     {
-      "id": "tech-b0df6e261d",
-      "slug": "ifixit-teardown-finds-snap-s-specs-ar-glasses-hard-to-repair",
+      "id": "tech-eaec5629e3",
+      "slug": "report-healthcare-ceos-took-home-4-3-billion-as-medical-bills-squeeze-",
       "lane": "tech",
-      "title": "iFixit teardown finds Snap's Specs AR glasses hard to repair",
-      "summary": "iFixit took apart Snap's Specs AR glasses. The teardown found that repairing the glasses is difficult. The Verge reported the findings on December 11, 2026.",
-      "whyItMatters": "Repairability affects product lifespan and cost, and it signals how AR hardware makers balance design with durability.",
+      "title": "Report: Healthcare CEOs Took Home $4.3 Billion as Medical Bills Squeeze Americans",
+      "summary": "A new report finds healthcare company CEOs collectively earned $4.3 billion, even as medical bills strain many Americans' finances. The report ties executive pay to the broader affordability crisis in healthcare.",
+      "whyItMatters": "Executive pay at health companies, including health-tech and insurance platforms, feeds the ongoing debate over healthcare costs and corporate accountability.",
       "whatToWatch": [
-        "Snap's response to the teardown",
-        "Repair scores or guides from iFixit",
-        "Design choices in future AR hardware"
+        "Possible regulatory or legislative response to the pay figures."
       ],
       "questions": [
-        "What specific design choices make the Specs hard to repair?",
-        "Will Snap offer official repair options?"
+        "Which companies and executives does the report name?",
+        "Over what period was the $4.3 billion earned?"
       ],
       "sources": [
         {
-          "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-          "url": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-          "publisher": "The Verge",
-          "publishedAt": "2026-12-11T18:02:18.000Z"
+          "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+          "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+          "publisher": "Ars Technica",
+          "publishedAt": "2026-12-11T22:44:19.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-11T18:02:18.000Z",
-      "updatedAt": "2026-12-11T18:17:29.366Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ifixitsnap.jpg?quality=90&strip=all&crop=0%2C10.690807047537%2C100%2C78.618385904927&w=1200",
-      "badge": "Hardware",
-      "trendScore": 56,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-1a92ad3936",
-      "slug": "netflix-reportedly-to-pay-up-to-4-billion-to-stream-the-next-two-world",
-      "lane": "tech",
-      "title": "Netflix reportedly to pay up to $4 billion to stream the next two World Cups",
-      "summary": "Netflix will reportedly pay up to $4 billion to stream the next two World Cups. The Verge reported the deal on December 11, 2026. The report did not confirm full terms.",
-      "whyItMatters": "The deal shows streaming platforms now bid for major live sports events, a market once held by broadcast TV.",
-      "whatToWatch": [
-        "Official confirmation from Netflix or FIFA",
-        "Details on which World Cups the deal covers",
-        "Reaction from rival streamers and broadcasters"
-      ],
-      "questions": [
-        "Have Netflix or FIFA confirmed the deal?",
-        "Which years' World Cups does the deal cover?"
-      ],
-      "sources": [
-        {
-          "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
-          "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
-          "publisher": "The Verge",
-          "publishedAt": "2026-12-11T17:49:08.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T17:49:08.000Z",
-      "updatedAt": "2026-12-11T18:17:29.366Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308381214.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "badge": "Streaming",
-      "trendScore": 56,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-9a4611e194",
-      "slug": "attempt-to-add-warrantless-wiretapping-extension-to-congress-fails-for",
-      "lane": "tech",
-      "title": "Attempt to add warrantless wiretapping extension to Congress fails, for now",
-      "summary": "Lawmakers tried to add an extension of warrantless wiretapping powers into a piece of legislation. The attempt failed. The Verge reported on December 11, 2026 that the effort could resurface.",
-      "whyItMatters": "Warrantless wiretapping powers affect surveillance law and privacy rights for all Americans.",
-      "whatToWatch": [
-        "New attempts to pass the extension",
-        "The underlying program's expiration date",
-        "Responses from privacy advocacy groups"
-      ],
-      "questions": [
-        "Which law or program needed the extension?",
-        "Who tried to add the extension, and why?"
-      ],
-      "sources": [
-        {
-          "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-          "url": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-          "publisher": "The Verge",
-          "publishedAt": "2026-12-11T17:23:51.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T17:23:51.000Z",
-      "updatedAt": "2026-12-11T18:17:29.366Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK471_Government_Surveillance_CVirginia_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "badge": "Policy",
-      "trendScore": 55,
+      "publishedAt": "2026-12-11T22:44:19.000Z",
+      "updatedAt": "2026-12-12T00:20:57.168Z",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg",
+      "badge": "Report",
+      "trendScore": 50,
       "confidence": "medium"
     },
     {
       "id": "tech-e7fe409043",
       "slug": "what-counts-as-a-measles-death-reporting-rules-face-scrutiny",
       "lane": "tech",
-      "title": "What counts as a measles death? Reporting rules face scrutiny",
-      "summary": "Wired examined how officials classify and count measles deaths. The report raises questions about consistency in public health data. Wired published the story on December 11, 2026.",
-      "whyItMatters": "Accurate death counts shape public health policy and guide outbreak response.",
+      "title": "What Counts as a Measles Death? A Closer Look at the Numbers",
+      "summary": "A Wired report examines how health officials define and count measles deaths. The piece raises questions about the accuracy and consistency of measles death reporting.",
+      "whyItMatters": "Clear counting standards affect public trust in health data, especially as measles cases draw renewed attention.",
       "whatToWatch": [
-        "Updates to measles death reporting standards",
-        "Responses from public health agencies"
+        "Whether health agencies clarify or standardize measles death reporting criteria."
       ],
       "questions": [
-        "Which agencies set the counting rules?",
-        "Have counting inconsistencies changed outbreak responses?"
+        "What specific counting disputes does the report identify?",
+        "Which agencies are involved in setting the standard?"
       ],
       "sources": [
         {
@@ -217,152 +350,11 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-11T17:23:37.000Z",
-      "updatedAt": "2026-12-11T18:17:29.366Z",
+      "updatedAt": "2026-12-12T00:20:57.168Z",
       "imageUrl": "https://media.wired.com/photos/6b1b30d560488493d29f15e8/master/pass/2026-12-09T160755Z_2134067465_RC2ZHMA4JF6S_RTRMADP_3_HEALTH-USA-MEASLES-PEDIATRICIANS.jpg",
       "badge": "Health",
-      "trendScore": 55,
+      "trendScore": 50,
       "confidence": "medium"
-    },
-    {
-      "id": "tech-4efbf24c5e",
-      "slug": "amazon-s-alexa-photo-frame-goes-on-sale-near-50-percent-off",
-      "lane": "tech",
-      "title": "Amazon's Alexa Photo Frame goes on sale near 50 percent off",
-      "summary": "Amazon's Alexa Photo Frame is on sale at close to half its normal price. The Verge highlighted the deal on December 11, 2026 as a holiday gift option.",
-      "whyItMatters": "Deep discounts on smart home devices show how retailers compete for holiday shoppers and push connected hardware adoption.",
-      "whatToWatch": [
-        "How long the sale price lasts",
-        "Further holiday discounts on Amazon smart home devices"
-      ],
-      "questions": [],
-      "sources": [
-        {
-          "title": "The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off",
-          "url": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale",
-          "publisher": "The Verge",
-          "publishedAt": "2026-12-11T15:42:37.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T15:42:37.000Z",
-      "updatedAt": "2026-12-11T18:17:29.366Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotoframedeals.png?quality=90&strip=all&crop=0,0,100,100",
-      "badge": "Deal",
-      "trendScore": 54,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-c22192a062",
-      "slug": "marvel-s-wolverine-for-ps5-is-half-off-for-a-limited-time",
-      "lane": "tech",
-      "title": "Marvel's Wolverine for PS5 is half off for a limited time",
-      "summary": "The Verge reported that Marvel's Wolverine for PS5 is on sale at half price. The discount is available for a limited time, the report said on December 11, 2026.",
-      "whyItMatters": "Discounts on major console exclusives reflect pricing strategy in the games industry during the holiday shopping season.",
-      "whatToWatch": [
-        "When the sale ends",
-        "Future pricing moves on the title"
-      ],
-      "questions": [],
-      "sources": [
-        {
-          "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
-          "url": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale",
-          "publisher": "The Verge",
-          "publishedAt": "2026-12-11T15:03:52.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T15:03:52.000Z",
-      "updatedAt": "2026-12-11T18:17:29.366Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/10652b392b136411f6fd67ba07c681d6669b7b44-scaled-1.jpg?quality=90&strip=all&crop=12.8,0,87.2,87.768912760417",
-      "badge": "Deal",
-      "trendScore": 53,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-b73a859f7e",
-      "slug": "nintendo-game-cartridges-get-a-vibe-coding-tool-with-epilogue",
-      "lane": "tech",
-      "title": "Nintendo game cartridges get a vibe-coding tool with Epilogue",
-      "summary": "A tool called Epilogue reportedly lets people bring vibe-coded games to Nintendo game cartridges. The Verge reported on the development on December 11, 2026. Details on how the tool works are limited.",
-      "whyItMatters": "The move signals growing interest in linking AI-assisted coding tools with physical game formats, a niche but notable trend in game development.",
-      "whatToWatch": [
-        "Wider availability of Epilogue",
-        "Any response from Nintendo"
-      ],
-      "questions": [
-        "What is Epilogue, and who makes it?",
-        "Does Nintendo endorse or support this use of its cartridges?"
-      ],
-      "sources": [
-        {
-          "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
-          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
-          "publisher": "The Verge",
-          "publishedAt": "2026-12-11T15:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T15:00:00.000Z",
-      "updatedAt": "2026-12-11T18:17:29.366Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DJI_20260327180743_0236_D.webp?quality=90&strip=all&crop=12.4,0,74.8,96.44582662298",
-      "trendScore": 53,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-7783dfa27c",
-      "slug": "aura-s-holiday-sale-discounts-its-digital-picture-frames",
-      "lane": "tech",
-      "title": "Aura's holiday sale discounts its digital picture frames",
-      "summary": "Wired highlighted Aura's holiday sale on its digital picture frames. The piece positioned the sale as a last-minute gift option. Wired published it on December 11, 2026.",
-      "whyItMatters": "The sale reflects strong competition among smart picture frame makers during the holiday shopping period.",
-      "whatToWatch": [
-        "When the sale ends"
-      ],
-      "questions": [],
-      "sources": [
-        {
-          "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
-          "url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
-          "publisher": "Wired",
-          "publishedAt": "2026-12-11T14:26:56.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T14:26:56.000Z",
-      "updatedAt": "2026-12-11T18:17:29.366Z",
-      "imageUrl": "https://media.wired.com/photos/6b1b0a2575ee0aa6863bb8aa/master/pass/The-Gift-I",
-      "badge": "Deal",
-      "trendScore": 53,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-a05dcba231",
-      "slug": "boox-palma-3-review-a-smartphone-sized-ereader-running-android",
-      "lane": "tech",
-      "title": "Boox Palma 3 review: a smartphone-sized ereader running Android",
-      "summary": "Engadget reviewed the Boox Palma 3, a smartphone-sized e-reader that runs Android. The review called the device snappy and versatile. Engadget published the review on December 11, 2026.",
-      "whyItMatters": "The device shows how e-reader makers blend Android app flexibility with e-ink hardware, widening the category beyond single-purpose readers.",
-      "whatToWatch": [
-        "Pricing and availability",
-        "Competing Android-based e-readers from other makers"
-      ],
-      "questions": [],
-      "sources": [
-        {
-          "title": "Boox Palma 3 review: A snappy smartphone-sized ereader with Android versatility",
-          "url": "https://www.engadget.com/2343173/boox-palma-3-review/",
-          "publisher": "Engadget",
-          "publishedAt": "2026-12-11T13:30:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T13:30:00.000Z",
-      "updatedAt": "2026-12-11T18:17:29.366Z",
-      "imageUrl": "https://www.engadget.com/img/gallery/boox-palma-3-review-a-snappy-smartphone-sized-ereader-with-android-versatility/l-intro-1796994691.jpg",
-      "badge": "Review",
-      "trendScore": 53,
-      "confidence": "low"
     }
   ]
 }
