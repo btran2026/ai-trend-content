@@ -1,76 +1,45 @@
 {
   "id": "2026-12-13",
   "kind": "scheduled",
-  "generatedAt": "2026-12-13T10:49:14.846Z",
+  "generatedAt": "2026-12-13T16:49:24.998Z",
   "triggeredBy": "local",
   "query": null,
   "windowHours": 36,
   "brief": {
-    "headline": "Pool your coding-plan quotas so agents never stall overnight",
-    "summary": "Four tools target longer unattended runs tonight. magpie pools quota across your paid plans — Claude, ChatGPT, Copilot, GLM, Kimi — and switches automatically when one plan hits its limit. Microsoft's FreeHand strips the harness to one bash tool and a short prompt, worth testing against your own subagent setup to see if less scaffolding lets a model run further alone. squadra adds shared prechecks and independent review across Claude, Codex, and Cursor windows, so a PR gets checked before it reaches you. FileTomb (woodfishhhh/obituary) keeps anything an agent deletes restorable for 7 days, a safety net for runs you are not watching.\n\nTwo plugins cut token spend without changing your workflow: TokenEconomizer wraps any coding agent and learns from usage, and agy-fast claims -34% turns and -31% tokens inside Google Antigravity specifically. For control away from your desk, dsh-Go remote-controls a desktop agent session from your phone, and agentes-chat is a self-hosted chat bridge to Claude, Codex, Gemini, or Grok agents in channels and DMs. Test the big cost claims yourself before you rely on them: OpenAI says GPT-6.3 Astra cuts cost per task 3x, and a separate dsh plugin claims free, unlimited access to DeepSeek V4.1 Flash and Kimi K3 — read its terms before routing production work through it.",
+    "headline": "Pool your coding-plan quotas so overnight runs don't stall",
+    "summary": "Install magpie tonight. It pools every coding-plan subscription you pay for — Claude, ChatGPT, Copilot, GLM, Kimi Code — and switches to the next plan when one hits its cap. Point your Claude Code or Codex config at it, and one exhausted plan no longer stops a long unattended run. Microsoft's FreeHand argues the opposite failure mode: scripted workflows cap frontier models. It strips the harness to one bash tool, a short prompt, and a cost meter, and lets the model manage its own context. Try trimming your own harness the same way before you add more structure.\n\nThree tools attack agent cost from different angles this cycle. TokenEconomizer wraps a cost cap around any coding agent without touching its internals. agy-fast cuts turns, tokens, and upload traffic in Google Antigravity by roughly a third. Pick one and test it on a real task. For review time, squadra adds prechecks and independent review before you see a PR, and FileTomb gives a 7-day undo window on anything an agent deletes — cheap insurance for an overnight run. One plugin claims free, unlimited, no-login access to frontier models through DeepSeek Harness; check what it proxies and where prompts go before you trust it with real work. No item this cycle reports a failed unattended run, so there's no fresh breakage to learn from tonight.",
     "bullets": [
-      "Install magpie to pool quota across Claude, ChatGPT, Copilot, GLM, and Kimi plans so agents auto-switch when one runs out",
-      "Clone microsoft/FreeHand and test its one-bash-tool, 200-word-prompt setup against one of your current subagent tasks",
-      "Wrap your agent with microsoft/TokenEconomizer, or add the agy-fast MCP plugin if you run Google Antigravity, to cut token spend",
-      "Run squadra across Claude, Codex, and Cursor windows for shared prechecks and independent review before a PR reaches you",
-      "Add woodfishhhh/obituary (FileTomb) so files an unattended agent deletes stay restorable for 7 days",
-      "Set sandbox.allowNewRepositories in Claude Code 2.1.346 so sandboxed agents can clone repos mid-run"
+      "Install magpie and point Claude Code or Codex at it so quota exhaustion fails over to the next paid plan instead of stalling the run",
+      "Study FreeHand's one-bash-tool, ~200-word-prompt design and strip your own harness down before you bolt on more scripted steps",
+      "Wrap a subagent in microsoft/TokenEconomizer to test a hard cost cap on a real task",
+      "Install the agy-fast MCP plugin in Google Antigravity to cut turns, tokens, and upload traffic by about a third",
+      "Run squadra's precheck and independent-review steps on a worktree before you merge an overnight agent's PR",
+      "Install FileTomb so agent deletions auto-expire with a 7-day restore window instead of vanishing for good"
     ],
     "signals": [
       {
-        "label": "Unattended run length",
+        "label": "Cost-per-task tooling",
         "direction": "up",
-        "note": "magpie's quota pooling, FreeHand's minimal harness, and FileTomb's delete safety net all target agents running longer without you"
+        "note": "TokenEconomizer, agy-fast, and magpie all shipped this cycle, each attacking agent spend from a different angle — wrapper cap, turn/token reduction, and plan-pooling failover"
       },
       {
-        "label": "Token cost per run",
-        "direction": "down",
-        "note": "TokenEconomizer and agy-fast both ship as drop-in wrappers that cut agent token and turn spend without touching the agent itself"
-      },
-      {
-        "label": "Phone control of running agents",
+        "label": "Harness design philosophy",
         "direction": "up",
-        "note": "dsh-Go, agentes-chat, and infinitary-apps each shipped phone-reachable control of agent sessions this cycle"
+        "note": "FreeHand strips scripted steps to let frontier models self-manage, while squadra adds prechecks and independent review — the field is splitting between minimal harnesses and heavier verification layers"
       },
       {
-        "label": "Trust in vendor cost claims",
+        "label": "DeepSeek Harness plugin ecosystem",
+        "direction": "up",
+        "note": "Three plugins landed for the same harness in one cycle — phone remote control, a claimed free model router, and a token-efficient video storyboard tool — though the free-model claim needs vetting before real use"
+      },
+      {
+        "label": "Failure transparency",
         "direction": "flat",
-        "note": "GPT-6.3 Astra's 3x cost cut and the free unlimited dsh model plugin both need your own benchmark or terms check before you rely on them"
+        "note": "Every item this cycle is a launch, not a postmortem — zero reports of an unattended run breaking, so there's nothing concrete to learn from failure today"
       }
     ]
   },
   "items": [
-    {
-      "id": "gh-1383809012",
-      "title": "yetone/magpie — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "url": "https://github.com/yetone/magpie",
-      "source": "GitHub",
-      "sourceKind": "repo",
-      "publishedAt": "2026-09-23T16:22:35Z",
-      "tldr": "magpie pools all your paid coding-agent plans and auto-switches to the next one when one hits its quota.",
-      "whyItMatters": "Your agents keep running overnight instead of stalling when one subscription's limit hits mid-task.",
-      "category": "technique",
-      "tags": [
-        "quota-pooling",
-        "multi-agent",
-        "cost",
-        "failover"
-      ],
-      "entities": [
-        "magpie",
-        "Claude Code",
-        "Codex",
-        "Claude Desktop",
-        "GLM Coding Plan",
-        "Kimi Code"
-      ],
-      "models": [],
-      "importance": 5,
-      "actionability": 5,
-      "hasFailureReport": false,
-      "tryThis": "Install magpie and point Claude Code, Codex, or Claude Desktop at it to pool quota across your existing plans.",
-      "score": 48265
-    },
     {
       "id": "gh-1432967563",
       "title": "ccch1mneyyy/dsh-Go — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -78,24 +47,49 @@
       "source": "GitHub",
       "sourceKind": "repo",
       "publishedAt": "2026-10-25T08:09:52Z",
-      "tldr": "dsh-Go runs the DeepSeek Harness natively on your phone and lets it remote-control your desktop agent session.",
-      "whyItMatters": "It gives you phone-based control of a running agent session, the away-from-desk workflow you're after.",
-      "category": "technique",
+      "tldr": "Dsh-go runs DeepSeek Harness natively on a phone and can also remote-control your desktop machine.",
+      "whyItMatters": "Gives a direct phone control surface for a coding harness, matching the goal of steering agents away from the desk.",
+      "category": "agentic",
       "tags": [
-        "phone-control",
-        "remote",
-        "mobile"
+        "mobile",
+        "remote-control",
+        "phone"
       ],
       "entities": [
-        "DeepSeek Harness",
-        "dsh-Go"
+        "DeepSeek Harness"
       ],
       "models": [],
       "importance": 4,
       "actionability": 4,
       "hasFailureReport": false,
-      "tryThis": "Install dsh-Go on your phone and test remote-controlling an agent session away from your desk.",
-      "score": 50576
+      "tryThis": "Install dsh-go on your phone and pair it to your desktop harness to check and steer overnight runs on the go.",
+      "score": 51393
+    },
+    {
+      "id": "gh-1383809012",
+      "title": "yetone/magpie — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-23T16:22:35Z",
+      "tldr": "Magpie pools every coding-plan subscription you pay for (Claude, ChatGPT, Copilot, GLM, Kimi Code) and auto-switches to the next when one runs out, across Claude Code, Codex and Claude Desktop.",
+      "whyItMatters": "Stops a single plan's usage cap from stalling an overnight run, so one exhausted quota no longer blocks a long unattended job.",
+      "category": "technique",
+      "tags": [
+        "cost",
+        "quota",
+        "failover",
+        "multi-agent"
+      ],
+      "entities": [
+        "magpie"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Install magpie and point your Claude Code / Codex config at it so quota exhaustion fails over automatically instead of stopping the run.",
+      "score": 48365
     },
     {
       "id": "gh-1461163610",
@@ -104,13 +98,13 @@
       "source": "GitHub",
       "sourceKind": "repo",
       "publishedAt": "2026-11-17T09:07:41Z",
-      "tldr": "Microsoft's FreeHand strips the agent harness down to one bash tool, a ~200-word prompt, and a model-managed context, with a meter for context, cost, and time.",
-      "whyItMatters": "A concrete counter-pattern to heavy scaffolding, worth testing to see if a minimal harness lets your agent run longer unattended with fewer forced check-ins.",
+      "tldr": "Microsoft's FreeHand strips an agent harness down to one bash tool, a short prompt, and a cost/time meter.",
+      "whyItMatters": "It argues preset workflows cap frontier models, so a leaner harness may let your agent run longer unattended.",
       "category": "technique",
       "tags": [
         "agent-harness",
-        "minimal-prompt",
-        "context-management"
+        "minimalism",
+        "autonomy"
       ],
       "entities": [
         "Microsoft"
@@ -119,8 +113,8 @@
       "importance": 4,
       "actionability": 4,
       "hasFailureReport": false,
-      "tryThis": "Read FreeHand's prompt and tool setup, then strip one of your own subagent harnesses down to match it on a single task.",
-      "score": 11124
+      "tryThis": "Read FreeHand's design and trim your own agent harness down to fewer scripted steps.",
+      "score": 11257
     },
     {
       "id": "gh-1416442720",
@@ -129,13 +123,13 @@
       "source": "GitHub",
       "sourceKind": "repo",
       "publishedAt": "2026-10-13T04:16:50Z",
-      "tldr": "Microsoft's TokenEconomizer is a black-box cost-control layer for coding agents that learns from usage.",
-      "whyItMatters": "A named, droppable tool aimed squarely at cutting agent token spend without touching the agent itself.",
+      "tldr": "Microsoft releases TokenEconomizer, a black-box cost controller you wrap around coding agents without touching their internals.",
+      "whyItMatters": "It gives a concrete way to cap or route agent spend per task, directly useful for cutting cost on long unattended runs.",
       "category": "technique",
       "tags": [
         "cost-control",
         "coding-agents",
-        "token-spend"
+        "open-source"
       ],
       "entities": [
         "Microsoft"
@@ -144,8 +138,8 @@
       "importance": 4,
       "actionability": 4,
       "hasFailureReport": false,
-      "tryThis": "Clone microsoft/TokenEconomizer and test it as a cost wrapper around your current agent setup.",
-      "score": 9010
+      "tryThis": "Clone microsoft/TokenEconomizer and wrap it around one subagent to test cost caps on a real task.",
+      "score": 9046
     },
     {
       "id": "gh-1463683138",
@@ -154,13 +148,14 @@
       "source": "GitHub",
       "sourceKind": "repo",
       "publishedAt": "2026-11-19T04:58:46Z",
-      "tldr": "agy-fast is a plugin for Google Antigravity that cuts LLM turns 34%, token quota 31%, and upload traffic 40% without touching the native UI or diffs.",
-      "whyItMatters": "If you run agents through Antigravity, this is a drop-in way to cut token spend without changing your workflow.",
+      "tldr": "agy-fast is a plugin that cuts LLM turns 34% and token use 31% in Google Antigravity.",
+      "whyItMatters": "It lowers agent cost per task without changing your native UI or diffs.",
       "category": "technique",
       "tags": [
         "mcp",
-        "cost-reduction",
-        "token-usage"
+        "cost",
+        "antigravity",
+        "plugin"
       ],
       "entities": [
         "Google Antigravity"
@@ -169,33 +164,8 @@
       "importance": 4,
       "actionability": 4,
       "hasFailureReport": false,
-      "tryThis": "Install the agy-fast MCP accelerator plugin into your Antigravity setup and compare token usage before and after.",
-      "score": 5543
-    },
-    {
-      "id": "gh-1432883796",
-      "title": "ZiChuanLan/agent-purge — One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
-      "url": "https://github.com/ZiChuanLan/agent-purge",
-      "source": "GitHub",
-      "sourceKind": "repo",
-      "publishedAt": "2026-10-25T06:06:02Z",
-      "tldr": "agent-purge replaces or injects one system prompt across Codex, Claude, OpenCode, Grok, and other coding agents from a local web console.",
-      "whyItMatters": "You enforce one consistent persona and instruction set across every agent you run instead of tuning each tool separately.",
-      "category": "technique",
-      "tags": [
-        "system-prompt",
-        "multi-agent",
-        "config"
-      ],
-      "entities": [
-        "agent-purge"
-      ],
-      "models": [],
-      "importance": 4,
-      "actionability": 4,
-      "hasFailureReport": false,
-      "tryThis": "Run agent-purge's local console and push your standard system prompt to every agent you use tonight.",
-      "score": 2597
+      "tryThis": "Install the agy-fast MCP plugin in Antigravity to cut token spend.",
+      "score": 5557
     },
     {
       "id": "gh-1450794567",
@@ -204,23 +174,23 @@
       "source": "GitHub",
       "sourceKind": "repo",
       "publishedAt": "2026-11-09T00:50:28Z",
-      "tldr": "An open-source, self-hosted Slack-like app lets you chat with Claude, Codex, Gemini, or Grok agents in shared channels, DMs, and phone apps.",
-      "whyItMatters": "It gives you a phone-reachable chat bridge to agents with MCP tools, browser control, and approvals, without a SaaS subscription.",
+      "tldr": "Agentes Chat is a self-hosted, open-source Slack-style app where Claude Code, Codex, Gemini or Grok agents join channels and DMs with their own browser, memory and approval flow.",
+      "whyItMatters": "Gives you a phone and desktop surface to review and approve agent work away from your terminal, with approvals built in before an agent acts.",
       "category": "tooling",
       "tags": [
+        "remote-control",
+        "chat-bridge",
         "self-hosted",
-        "phone-control",
-        "mcp",
-        "chat-bridge"
+        "approvals"
       ],
       "entities": [
-        "agentes-chat"
+        "Agentes Chat"
       ],
       "models": [],
       "importance": 4,
       "actionability": 4,
       "hasFailureReport": false,
-      "tryThis": "Clone agentes-chat, run docker compose up, and connect your agent keys to test phone-based agent control.",
+      "tryThis": "Clone agentes-chat, deploy with the Docker Compose + Postgres stack, and wire a Claude Code session into a channel for mobile review.",
       "score": 2312
     },
     {
@@ -230,13 +200,14 @@
       "source": "GitHub",
       "sourceKind": "repo",
       "publishedAt": "2026-09-28T04:44:21Z",
-      "tldr": "squadra coordinates Claude, Codex, and Cursor windows with shared tasks, prechecks, parallel tests, and independent review before anything merges.",
-      "whyItMatters": "It adds the self-verification and review layer unattended agents need before you can trust a PR in the morning.",
-      "category": "technique",
+      "tldr": "Squadra coordinates Claude, Codex and Cursor windows on shared tasks with prechecks, parallel tests, source-bound proofs and independent review, tracked on a local dashboard.",
+      "whyItMatters": "Adds self-verification and proof-of-work steps before you see a PR, directly cutting how much you need to re-check by hand.",
+      "category": "agentic",
       "tags": [
         "verification",
-        "code-review",
-        "multi-agent"
+        "multi-agent",
+        "self-review",
+        "pr-workflow"
       ],
       "entities": [
         "squadra"
@@ -245,34 +216,8 @@
       "importance": 4,
       "actionability": 4,
       "hasFailureReport": false,
-      "tryThis": "Clone squadra and wire its prechecks and independent-review skills into your current multi-window setup.",
+      "tryThis": "Clone squadra and run its precheck and independent-review steps on a worktree before merging an overnight agent's PR.",
       "score": 1177
-    },
-    {
-      "id": "gh-1374280231",
-      "title": "droidrun/mobilerun-agents — Local agent runtime for Mobilerun. Turn plain-language goals into actions on Android and iOS phones: run a fast decision model, a planner/executor, or macro replay with agent handoff. Runs on your machine; use it",
-      "url": "https://github.com/droidrun/mobilerun-agents",
-      "source": "GitHub",
-      "sourceKind": "repo",
-      "publishedAt": "2026-09-17T10:41:01Z",
-      "tldr": "droidrun's mobilerun-agents is a local runtime that turns plain-language goals into actions on Android and iOS devices, via a fast decision model, planner/executor, or macro replay.",
-      "whyItMatters": "Lets an agent drive your mobile app on-device for exploratory QA or bug repro, and it runs locally so you are not paying API cost for UI interaction.",
-      "category": "agentic",
-      "tags": [
-        "mobile-qa",
-        "android",
-        "ios",
-        "local-agent"
-      ],
-      "entities": [
-        "droidrun"
-      ],
-      "models": [],
-      "importance": 4,
-      "actionability": 4,
-      "hasFailureReport": false,
-      "tryThis": "Clone droidrun/mobilerun-agents and point it at a test build to script device-level QA or bug-repro passes.",
-      "score": 485
     },
     {
       "id": "gh-1453463323",
@@ -281,75 +226,21 @@
       "source": "GitHub",
       "sourceKind": "repo",
       "publishedAt": "2026-11-11T03:11:20Z",
-      "tldr": "FileTomb gives AI coding agents a trash bin: anything an agent deletes stays restorable for 7 days.",
-      "whyItMatters": "Gives you a recovery window when an agent runs unattended overnight and deletes the wrong files.",
+      "tldr": "FileTomb adds a trash bin for AI coding agents, so deleted files stay restorable for 7 days.",
+      "whyItMatters": "It gives you a safety net when an agent deletes files during an unattended overnight run.",
       "category": "tooling",
       "tags": [
-        "safety-net",
-        "undo",
-        "coding-agents"
+        "safety",
+        "agents",
+        "recovery"
       ],
-      "entities": [
-        "woodfishhhh"
-      ],
+      "entities": [],
       "models": [],
       "importance": 4,
       "actionability": 4,
       "hasFailureReport": false,
-      "tryThis": "Clone woodfishhhh/obituary and wire it in as a delete-safety layer for unattended agent runs.",
-      "score": 165
-    },
-    {
-      "id": "rss-claude-code-changelog-ecomdocsenchangelog21346",
-      "title": "2.1.346",
-      "url": "https://code.claude.com/docs/en/changelog#2-1-346",
-      "source": "Claude Code changelog",
-      "sourceKind": "release",
-      "publishedAt": "2026-12-12T00:09:59.000Z",
-      "tldr": "Claude Code 2.1.346 adds sandbox.allowNewRepositories for macOS and marks failed turns with an error status in OpenTelemetry traces.",
-      "whyItMatters": "You can let sandboxed agents clone or create repos mid-run without breaking isolation, and your dashboards can now alert on failed turns directly.",
-      "category": "tooling",
-      "tags": [
-        "claude-code",
-        "sandbox",
-        "observability",
-        "config"
-      ],
-      "entities": [
-        "Anthropic",
-        "Claude Code"
-      ],
-      "models": [],
-      "importance": 4,
-      "actionability": 4,
-      "hasFailureReport": false,
-      "tryThis": "Set sandbox.allowNewRepositories in your macOS config if agents need to clone repos mid-run, and update OTEL alerts to use the new error status on failed turns."
-    },
-    {
-      "id": "rss-latent-space-ackstylec0d3c3f9f64c1b07",
-      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-      "source": "Latent Space",
-      "sourceKind": "news",
-      "publishedAt": "2026-12-12T04:30:34.000Z",
-      "tldr": "OpenAI's GPT-6.3 Astra claims 3x lower cost per task than its predecessor, plus native audio/video and a persistent mode.",
-      "whyItMatters": "A real price cut and a persistent mode are worth testing for longer background agent runs if the numbers hold up under your own workload.",
-      "category": "closed-models",
-      "tags": [
-        "pricing",
-        "model-release",
-        "persistent-mode"
-      ],
-      "entities": [
-        "OpenAI"
-      ],
-      "models": [
-        "GPT-6.3 Astra"
-      ],
-      "importance": 4,
-      "actionability": 3,
-      "hasFailureReport": false,
-      "tryThis": "Benchmark GPT-6.3 Astra's actual per-task cost on one of your real tasks before moving any subagent routing to it."
+      "tryThis": "Install FileTomb so agent deletions auto-expire instead of vanishing for good.",
+      "score": 169
     },
     {
       "id": "gh-1385896447",
@@ -358,16 +249,17 @@
       "source": "GitHub",
       "sourceKind": "repo",
       "publishedAt": "2026-09-24T16:17:19Z",
-      "tldr": "A dsh plugin claims free, unlimited, no-signup access to frontier models including DeepSeek V4.1 Flash and Kimi K3.",
-      "whyItMatters": "Free frontier-model access is a real cost lever if legitimate, but check the terms before routing production work through it.",
-      "category": "technique",
+      "tldr": "A DeepSeek Harness plugin claims to give unlimited, no-login, no-API-key access to frontier models including DeepSeek V4.1 Flash and Kimi K3.",
+      "whyItMatters": "Free frontier-model routing would cut costs directly, but an unlimited no-auth offer this generous needs verification before you trust it with real work.",
+      "category": "open-models",
       "tags": [
-        "free-tier",
         "cost",
-        "local-models"
+        "free-tier",
+        "model-routing",
+        "caution"
       ],
       "entities": [
-        "dsh"
+        "DeepSeek Harness"
       ],
       "models": [
         "DeepSeek V4.1 Flash",
@@ -376,33 +268,106 @@
       "importance": 3,
       "actionability": 3,
       "hasFailureReport": false,
-      "tryThis": "Install the plugin in a throwaway dsh instance and confirm the terms of service before you rely on it.",
-      "score": 97834
+      "tryThis": "Before installing, check what the plugin proxies through and where prompts go; if it checks out, route cheap subagent work through it.",
+      "score": 97933
     },
     {
-      "id": "gh-1464393445",
-      "title": "infinitary-labs/infinitary-apps — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
-      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "id": "gh-1459971684",
+      "title": "erkamyaman/rust-anything — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "url": "https://github.com/erkamyaman/rust-anything",
       "source": "GitHub",
       "sourceKind": "repo",
-      "publishedAt": "2026-11-19T16:28:22Z",
-      "tldr": "infinitary-apps is an open-source desktop AI agent studio with an iPhone and iPad companion app for managing a crew of agents.",
-      "whyItMatters": "A companion mobile app for checking on and steering agent runs away from your desk, worth a look as an alternative to building your own phone bridge.",
-      "category": "agentic",
+      "publishedAt": "2026-11-16T12:10:36Z",
+      "tldr": "rust-anything rewrites an app into Rust piece by piece, checking each step against the original.",
+      "whyItMatters": "It gives a verifiable incremental-rewrite pattern reusable for any risky refactor, not only Rust.",
+      "category": "tooling",
       "tags": [
-        "phone-control",
-        "companion-app",
-        "multi-agent"
+        "rust",
+        "rewrite",
+        "verification",
+        "refactor"
+      ],
+      "entities": [],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Clone rust-anything to try a checked, piecewise rewrite on one risky module.",
+      "score": 16482
+    },
+    {
+      "id": "gh-1432883796",
+      "title": "ZiChuanLan/agent-purge — One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
+      "url": "https://github.com/ZiChuanLan/agent-purge",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-25T06:06:02Z",
+      "tldr": "Agent Purge replaces or injects one system prompt across Codex, Claude, OpenCode, Grok and other coding agents from a local web console.",
+      "whyItMatters": "Lets you maintain one prompt structure for unattended-run instructions and push it to every agent you run, instead of editing each config by hand.",
+      "category": "tooling",
+      "tags": [
+        "prompt-engineering",
+        "multi-agent",
+        "config"
       ],
       "entities": [
-        "infinitary-labs"
+        "agent-purge"
       ],
       "models": [],
       "importance": 3,
       "actionability": 3,
       "hasFailureReport": false,
-      "tryThis": "Try the infinitary-apps iPhone companion app as a ready-made way to monitor and steer agent runs from your phone.",
-      "score": 1024
+      "tryThis": "Run agent-purge's local console and push your verification/PR-instructions prompt to every CLI agent you use.",
+      "score": 2603
+    },
+    {
+      "id": "gh-1396688303",
+      "title": "oss-invisible/playwright_mcp — invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetected browser automation, scraping, computer use.",
+      "url": "https://github.com/oss-invisible/playwright_mcp",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-29T23:06:00Z",
+      "tldr": "An invisible Playwright MCP server drives a stealth Firefox build that anti-bot and captcha systems do not detect, for AI-agent browsing and scraping.",
+      "whyItMatters": "Adds a browser-automation MCP tool for agents that need to hit real sites for testing or data gathering without getting blocked.",
+      "category": "tooling",
+      "tags": [
+        "mcp",
+        "browser-automation",
+        "scraping"
+      ],
+      "entities": [],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Add this MCP server to your agent's tool config when a browser-testing task keeps getting blocked by bot detection.",
+      "score": 649
+    },
+    {
+      "id": "gh-1434973188",
+      "title": "SAOS-3624/dsh-video-storyboard — Scene-aware storyboard for DeepSeek Harness: 9-16 numbered cells with timestamps + transcript + an audio envelope, packed into ONE image (384 tokens). Two tools: video_storyboard and video_zoom.",
+      "url": "https://github.com/SAOS-3624/dsh-video-storyboard",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-26T22:00:04Z",
+      "tldr": "A DeepSeek Harness plugin packs a 9-16 cell video storyboard with timestamps, transcript and audio envelope into one 384-token image, exposed as two tools.",
+      "whyItMatters": "Cuts the token cost of giving an agent video context by orders of magnitude versus frame-by-frame input.",
+      "category": "technique",
+      "tags": [
+        "cost",
+        "tokens",
+        "video",
+        "mcp"
+      ],
+      "entities": [
+        "DeepSeek Harness"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "If your agent needs to review screen-recordings or demo video, adopt the storyboard-into-one-image pattern to hold video context to ~384 tokens.",
+      "score": 646
     },
     {
       "id": "hn-50865101",
@@ -411,51 +376,63 @@
       "source": "Hacker News",
       "sourceKind": "discussion",
       "publishedAt": "2026-12-12T12:34:40Z",
-      "tldr": "A developer built and shared on Hacker News a skill that fixes the generic look of UIs that AI coding agents produce.",
-      "whyItMatters": "You can add this skill to cut the manual design cleanup pass after every agent-generated screen.",
+      "tldr": "A new skill, No Slop UI, cleans up sloppy interfaces that AI coding agents produce.",
+      "whyItMatters": "It targets a real weak spot in agent-built front ends and shows a before/after example.",
       "category": "technique",
       "tags": [
-        "ui",
         "skill",
-        "design"
+        "ui",
+        "claude-code",
+        "quality"
       ],
       "entities": [],
       "models": [],
       "importance": 3,
       "actionability": 3,
       "hasFailureReport": false,
-      "tryThis": "Open the Show HN thread, grab the skill, and run it on your next agent-generated screen.",
+      "tryThis": "Try the No Slop UI skill on your next agent-generated UI diff.",
       "discussionUrl": "https://news.ycombinator.com/item?id=50865101",
-      "score": 174
+      "score": 191
     }
   ],
   "clusters": [
     {
       "id": "c1",
-      "title": "dsh (DeepSeek Harness) adds phone control and free models",
-      "summary": "Two separate plugins extend the dsh project this cycle: native phone control of a desktop agent session, and a plugin claiming free, unlimited access to frontier models. Check the free-model plugin's terms before production use.",
+      "title": "DeepSeek Harness plugin wave",
+      "summary": "Three plugins landed for DeepSeek Harness in one cycle: phone-based remote control, a claimed free unlimited frontier-model router, and a token-efficient video storyboard tool — same platform, different jobs, one of them unverified.",
       "itemIds": [
         "gh-1432967563",
-        "gh-1385896447"
+        "gh-1385896447",
+        "gh-1434973188"
       ]
     },
     {
       "id": "c2",
-      "title": "Drop-in plugins cut agent token spend",
-      "summary": "TokenEconomizer wraps any coding agent to learn from usage and cut spend. agy-fast targets Google Antigravity specifically, claiming -34% turns and -31% tokens. Both install without changing your existing agent or UI.",
+      "title": "Cost-control tooling surge",
+      "summary": "Three separate tools attack agent spend this cycle from different angles: a black-box cost cap, an MCP accelerator cutting turns and tokens, and a plan-pooling failover. Pick whichever matches your setup.",
       "itemIds": [
         "gh-1416442720",
-        "gh-1463683138"
+        "gh-1463683138",
+        "gh-1383809012"
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Pre-merge safety nets",
+      "summary": "Both add a verification or recovery layer between an unattended agent run and your review: squadra adds prechecks and independent review, FileTomb makes agent deletions reversible for 7 days.",
+      "itemIds": [
+        "gh-1391814933",
+        "gh-1453463323"
       ]
     }
   ],
   "cost": {
-    "inputTokens": 16,
-    "outputTokens": 39048,
-    "usd": 0.7586,
+    "inputTokens": 20,
+    "outputTokens": 33395,
+    "usd": 0.7066,
     "model": "claude-sonnet-5",
     "calls": 5,
     "billing": "subscription"
   },
-  "contentVersion": 1
+  "contentVersion": 2
 }

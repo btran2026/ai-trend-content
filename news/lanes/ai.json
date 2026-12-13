@@ -1,7 +1,7 @@
 {
   "lane": "ai",
-  "generatedAt": "2026-12-13T10:57:25.460Z",
-  "contentVersion": 79,
+  "generatedAt": "2026-12-13T16:56:41.371Z",
+  "contentVersion": 80,
   "stories": [
     {
       "id": "ai-tutorial-software-factory-seven-agents",
@@ -123,22 +123,53 @@
           "Record per-task runtime and token cost so expensive stages can be redesigned"
         ]
       },
-      "updatedAt": "2026-12-13T10:57:25.460Z"
+      "updatedAt": "2026-12-13T16:56:41.371Z"
+    },
+    {
+      "id": "ai-9b5140f983",
+      "slug": "proposal-floated-for-deterministic-bittorrent-infohashes-for-open-weig",
+      "lane": "ai",
+      "title": "Proposal Floated for Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "summary": "A post on Hacker News describes a method for generating deterministic BitTorrent infohashes for open-weight AI model files, which would let identical model releases be identified and verified consistently across torrent distributions. Only the post itself is available so far, with no confirmation of who built it or whether any model host has adopted it.",
+      "whyItMatters": "As more labs ship open-weight models, a standard way to verify and identify model files during peer-to-peer distribution could reduce tampering and confusion over which weights are authentic.",
+      "whatToWatch": [
+        "Whether any model hubs or hosting platforms pick up the scheme",
+        "Community discussion on Hacker News about feasibility and adoption"
+      ],
+      "questions": [
+        "Who is behind the proposal, and is it backed by any existing model repository?",
+        "Has any open-weight model actually been distributed this way yet?"
+      ],
+      "sources": [
+        {
+          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-13T14:26:20Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-13T14:26:20Z",
+      "updatedAt": "2026-12-13T16:56:41.371Z",
+      "imageUrl": "https://repository-images.githubusercontent.com/1414466549/6daf9d2a-46c7-48f3-9348-f645a75b48cf",
+      "badge": "Community",
+      "trendScore": 46,
+      "confidence": "low"
     },
     {
       "id": "ai-21cc8ca3bc",
       "slug": "no-slop-ui-launches-on-hacker-news",
       "lane": "ai",
-      "title": "\"No Slop UI\" Launches on Hacker News",
-      "summary": "A developer posted \"No Slop UI\" to Hacker News's Show HN section on December 12, 2026. The title suggests a tool that pushes back against generic, AI-generated interface design. The source gives no further detail on the tool's function or its creator.",
-      "whyItMatters": "The post reflects developer pushback against low-effort AI-generated design. This trend matters as AI tools change how developers build software.",
+      "title": "Show HN: Developer Launches 'No Slop UI' Against Generic AI-Generated Interfaces",
+      "summary": "A Hacker News \"Show HN\" post introduced a project called \"No Slop UI,\" positioned as a reaction to generic, formulaic interface designs often associated with AI code-generation tools. Beyond the post title, no further detail on its scope, maintainers, or feature set is confirmed yet.",
+      "whyItMatters": "It reflects a wider developer pushback against homogeneous, AI-generated front-end output as coding assistants become a bigger part of how interfaces get built.",
       "whatToWatch": [
-        "Reaction in the Hacker News comments",
-        "Whether the tool gains use beyond the post"
+        "Community reception and comment volume on the Hacker News thread",
+        "Whether the project is maintained and updated beyond its initial launch"
       ],
       "questions": [
-        "What does the tool actually do?",
-        "Who built it, and why?"
+        "Who built it, and what specifically distinguishes it from existing UI component libraries?",
+        "Is this a tool, a design guideline, or a component kit?"
       ],
       "sources": [
         {
@@ -150,75 +181,10 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-12T12:34:40Z",
-      "updatedAt": "2026-12-13T10:57:25.460Z",
-      "imageUrl": "https://no-slop-ui.dev/comparison.png?v=4",
-      "trendScore": 37,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-646aecf298",
-      "slug": "openai-releases-gpt-6-3-astra-for-its-11th-birthday",
-      "lane": "ai",
-      "title": "OpenAI Releases GPT-6.3 \"Astra\" for Its 11th Birthday",
-      "summary": "OpenAI released a new model called GPT-6.3, code-named Astra, according to a Latent Space report tied to the company's 11th birthday. The report says the model is smarter and cuts cost per task by three times versus its predecessor. It also adds native audio and video, strong 3D rendering, and a new persistent mode.",
-      "whyItMatters": "A flagship model with a lower task cost and native audio, video, and 3D support would pressure rival labs on both price and features.",
-      "whatToWatch": [
-        "Independent tests of the claimed 3x cost cut",
-        "Price or feature responses from rivals like Google and Anthropic",
-        "The rollout date for developers and consumers"
-      ],
-      "questions": [
-        "What does persistent mode let a user do?",
-        "Is the 3x cost cut an average, or a best case?",
-        "When does wide availability start?"
-      ],
-      "sources": [
-        {
-          "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-          "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-          "publisher": "Latent Space",
-          "publishedAt": "2026-12-12T04:30:34.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-12T04:30:34.000Z",
-      "updatedAt": "2026-12-13T10:57:25.460Z",
-      "imageUrl": "https://latent.space/og/card/post/ainews-template-substack-style-c0d3c3f9f64c1b07/5ef603a7cb5e7243b36be3e2a10139fab8d8978be15c287d8287093d29fb2b49.png",
-      "badge": "Release",
+      "updatedAt": "2026-12-13T16:56:41.371Z",
+      "imageUrl": "https://no-slop-ui.dev/comparison.png?v=5",
+      "badge": "Community",
       "trendScore": 32,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-d455134b35",
-      "slug": "trace-act-would-track-downloads-of-open-weight-ai-models",
-      "lane": "ai",
-      "title": "TRACE Act Would Track Downloads of Open-Weight AI Models",
-      "summary": "A Latent Space report describes a proposed law called the TRACE Act. The bill would track downloads of open-weight AI models. The report does not give the bill's sponsors, scope, or timeline.",
-      "whyItMatters": "Download tracking for open weights would give regulators new visibility into who uses open AI models, and could change how labs release them.",
-      "whatToWatch": [
-        "Release of the bill's full text",
-        "Reaction from open-weight model providers",
-        "Any committee vote or hearing date"
-      ],
-      "questions": [
-        "Which body would enforce the tracking rule?",
-        "Would the rule cover models already released?",
-        "How would it treat downloads from outside the US?"
-      ],
-      "sources": [
-        {
-          "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-          "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-          "publisher": "Latent Space",
-          "publishedAt": "2026-12-12T01:57:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-12T01:57:00.000Z",
-      "updatedAt": "2026-12-13T10:57:25.460Z",
-      "imageUrl": "https://latent.space/og/card/post/ainews-template-substack-style-02ee96225573512b/4be979b83a4bb33ce0fb0b38e98322574dd889644aef5b621cca163aea089d4e.png",
-      "badge": "Regulatory",
-      "trendScore": 24,
       "confidence": "low"
     }
   ]
