@@ -1,7 +1,7 @@
 {
   "lane": "ai",
-  "generatedAt": "2026-12-13T16:56:41.371Z",
-  "contentVersion": 80,
+  "generatedAt": "2026-12-13T22:58:50.745Z",
+  "contentVersion": 81,
   "stories": [
     {
       "id": "ai-tutorial-software-factory-seven-agents",
@@ -123,22 +123,87 @@
           "Record per-task runtime and token cost so expensive stages can be redesigned"
         ]
       },
-      "updatedAt": "2026-12-13T16:56:41.371Z"
+      "updatedAt": "2026-12-13T22:58:50.745Z"
+    },
+    {
+      "id": "ai-9509cdd83f",
+      "slug": "security-researchers-flag-live-ai-hulud-campaign-targeting-ai-agents",
+      "lane": "ai",
+      "title": "Security Researchers Flag Live 'AI Hulud' Campaign Targeting AI Agents",
+      "summary": "A security write-up describes an active malicious campaign, named AI Hulud, that targets AI agents. The report surfaced on Hacker News on December 13, 2026. Beyond the report itself, the scope and method of the campaign are not yet confirmed.",
+      "whyItMatters": "AI agents often hold system access and credentials. Attacks that target them pose a growing risk for any team that runs agents in production.",
+      "whatToWatch": [
+        "Confirmation from security vendors or AI providers",
+        "Details on which agent platforms or frameworks are affected",
+        "Any official response or fix"
+      ],
+      "questions": [
+        "Which AI agent platforms does this campaign target?",
+        "How many organizations has it affected so far?",
+        "Has any security firm confirmed the report?"
+      ],
+      "sources": [
+        {
+          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "url": "https://www.air.security/blog-posts/ai-hulud",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-13T18:47:49Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-13T18:47:49Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
+      "imageUrl": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1c6095f058bdc426ffef60_2026-12-11_1609_cage-against-machine-open-door_A-v1%20(1)_compressed.png",
+      "badge": "Security",
+      "trendScore": 51,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-d80592ee5e",
+      "slug": "estimate-ai-now-writes-a-public-internet-s-worth-of-text-every-15-days",
+      "lane": "ai",
+      "title": "Estimate: AI Now Writes a Public-Internet's Worth of Text Every 15 Days",
+      "summary": "An analysis shared on Hacker News on December 13, 2026, estimates that AI systems now generate text equal in volume to the entire public internet every 15 days. The claim speaks to the scale of AI-written content now flowing online. The method behind the estimate is not detailed beyond the post.",
+      "whyItMatters": "A flood of AI-generated text changes how readers, search engines, and platforms can judge what online content to trust.",
+      "whatToWatch": [
+        "Independent checks of the estimate",
+        "Responses from search engines or content platforms",
+        "Follow-up research on detecting AI-written text"
+      ],
+      "questions": [
+        "Who produced this estimate, and what method did they use?",
+        "How do they define the size of 'the public internet' as a baseline?"
+      ],
+      "sources": [
+        {
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-13T19:06:06Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-13T19:06:06Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
+      "imageUrl": "https://www.sid.ai/share.png",
+      "badge": "Analysis",
+      "trendScore": 48,
+      "confidence": "low"
     },
     {
       "id": "ai-9b5140f983",
       "slug": "proposal-floated-for-deterministic-bittorrent-infohashes-for-open-weig",
       "lane": "ai",
-      "title": "Proposal Floated for Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "summary": "A post on Hacker News describes a method for generating deterministic BitTorrent infohashes for open-weight AI model files, which would let identical model releases be identified and verified consistently across torrent distributions. Only the post itself is available so far, with no confirmation of who built it or whether any model host has adopted it.",
-      "whyItMatters": "As more labs ship open-weight models, a standard way to verify and identify model files during peer-to-peer distribution could reduce tampering and confusion over which weights are authentic.",
+      "title": "Developers Propose Deterministic BitTorrent Infohashes for Open-Weight AI Models",
+      "summary": "A project posted to Hacker News on December 13, 2026, proposes a way to generate deterministic BitTorrent infohashes for open-weight AI model files. The goal is to make open model weights easier to verify and share over peer-to-peer networks.",
+      "whyItMatters": "Reliable, verifiable distribution of open-weight models helps researchers and smaller developers who depend on open alternatives to closed AI systems.",
       "whatToWatch": [
-        "Whether any model hubs or hosting platforms pick up the scheme",
-        "Community discussion on Hacker News about feasibility and adoption"
+        "Whether open-weight model publishers adopt the method",
+        "Uptake within open-source AI communities"
       ],
       "questions": [
-        "Who is behind the proposal, and is it backed by any existing model repository?",
-        "Has any open-weight model actually been distributed this way yet?"
+        "Which organizations plan to adopt this standard, if any?",
+        "How does the method handle model updates or new versions?"
       ],
       "sources": [
         {
@@ -150,26 +215,56 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-13T14:26:20Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
-      "imageUrl": "https://repository-images.githubusercontent.com/1414466549/6daf9d2a-46c7-48f3-9348-f645a75b48cf",
-      "badge": "Community",
-      "trendScore": 46,
+      "updatedAt": "2026-12-13T22:58:50.745Z",
+      "trendScore": 44,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-4211699434",
+      "slug": "ai-agent-reportedly-cracks-hdmi-s-hdcp-2-x-encryption-using-keys-from-",
+      "lane": "ai",
+      "title": "AI Agent Reportedly Cracks HDMI's HDCP 2.x Encryption Using Keys From 303 Monitors",
+      "summary": "A report on Hacker News, dated December 12, 2026, says an AI agent cracked HDCP 2.x, the encryption that protects HDMI video signals, using keys pulled from 303 monitors. The account has not been independently confirmed beyond this report.",
+      "whyItMatters": "If confirmed, it shows AI agents can take on exploit-style security research once done mostly by hand, which raises questions for existing content-protection schemes.",
+      "whatToWatch": [
+        "Independent confirmation of the claim",
+        "Any response from HDMI licensing authorities",
+        "Follow-up detail on the method used"
+      ],
+      "questions": [
+        "Who ran this research, and has it been reviewed by others?",
+        "Does this enable practical piracy, or is it a research demonstration?"
+      ],
+      "sources": [
+        {
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-12T21:18:38Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T21:18:38Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
+      "imageUrl": "https://mlq.ai/media/news_images/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models.jpg",
+      "badge": "Security",
+      "trendScore": 35,
       "confidence": "low"
     },
     {
       "id": "ai-21cc8ca3bc",
       "slug": "no-slop-ui-launches-on-hacker-news",
       "lane": "ai",
-      "title": "Show HN: Developer Launches 'No Slop UI' Against Generic AI-Generated Interfaces",
-      "summary": "A Hacker News \"Show HN\" post introduced a project called \"No Slop UI,\" positioned as a reaction to generic, formulaic interface designs often associated with AI code-generation tools. Beyond the post title, no further detail on its scope, maintainers, or feature set is confirmed yet.",
-      "whyItMatters": "It reflects a wider developer pushback against homogeneous, AI-generated front-end output as coding assistants become a bigger part of how interfaces get built.",
+      "title": "Show HN: 'No Slop UI' Pushes Back on AI-Generated Interface Clutter",
+      "summary": "A developer posted a project called 'No Slop UI' to Hacker News on December 12, 2026. The post targets interfaces built with AI-generated code. Few details beyond the post itself are available.",
+      "whyItMatters": "The project reflects a developer pushback against low-quality, AI-generated code and design, as AI coding tools see wider use.",
       "whatToWatch": [
-        "Community reception and comment volume on the Hacker News thread",
-        "Whether the project is maintained and updated beyond its initial launch"
+        "Community reaction on Hacker News",
+        "Whether other developer tools adopt a similar approach"
       ],
       "questions": [
-        "Who built it, and what specifically distinguishes it from existing UI component libraries?",
-        "Is this a tool, a design guideline, or a component kit?"
+        "What specific problems does the tool solve?",
+        "How does it detect or prevent 'slop' output?"
       ],
       "sources": [
         {
@@ -181,10 +276,9 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-12T12:34:40Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
       "imageUrl": "https://no-slop-ui.dev/comparison.png?v=5",
-      "badge": "Community",
-      "trendScore": 32,
+      "trendScore": 27,
       "confidence": "low"
     }
   ]

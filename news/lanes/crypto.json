@@ -1,22 +1,23 @@
 {
   "lane": "crypto",
-  "generatedAt": "2026-12-13T16:56:41.371Z",
-  "contentVersion": 226,
+  "generatedAt": "2026-12-13T22:58:50.745Z",
+  "contentVersion": 227,
   "stories": [
     {
       "id": "crypto-a82e2b4801",
       "slug": "bitcoin-cryptographer-new-signature-scheme-must-be-the-network-s-top-p",
       "lane": "crypto",
-      "title": "Bitcoin cryptographer says the move to quantum-safe signatures must be Bitcoin's top priority",
-      "summary": "A Bitcoin cryptographer told The Block that shifting to new signature cryptography must be Bitcoin's top priority. The call comes as CryptoSlate examined a 340,526 BTC move that it said revealed little about intent to sell, and as CoinDesk reported bitcoin rebounding toward $48,000 near the end of a nine-week slide.",
-      "whyItMatters": "Quantum-safe upgrades and large wallet movements both shape confidence in bitcoin's long-term security and near-term price direction.",
+      "title": "Bitcoin Cryptographer Says Shifting to New Signature Cryptography Must Be Bitcoin's Top Priority",
+      "summary": "A bitcoin cryptographer said moving the network to new signature cryptography \"has to be Bitcoin's top priority,\" according to The Block. The comment comes as CryptoSlate reports that a transfer of 340,526 BTC may say little about any intent to sell, and as CoinDesk reports bitcoin rebounding toward $48,000, closing in on snapping a nine-week losing streak.",
+      "whyItMatters": "A shift in bitcoin's core signature cryptography would be one of the most significant protocol changes in its history, and it directly affects how securely held coins stay over time.",
       "whatToWatch": [
-        "Whether Bitcoin developers set a concrete timeline for a signature-scheme upgrade.",
-        "Whether the $48,000 level holds and the nine-week decline ends."
+        "Whether developers propose a concrete timeline for new signature cryptography.",
+        "Whether bitcoin holds above $48,000 and snaps its nine-week slide.",
+        "Further detail on who moved the 340,526 BTC and why."
       ],
       "questions": [
-        "Who moved the 340,526 BTC, and why?",
-        "What process would Bitcoin need to adopt a new signature scheme?"
+        "What specific threat is driving the call for new signature cryptography?",
+        "Was the 340,526 BTC move tied to security concerns or a planned sale?"
       ],
       "sources": [
         {
@@ -40,26 +41,27 @@
       ],
       "sourceCount": 3,
       "publishedAt": "2026-12-12T13:38:00.000Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
       "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2232628936-scaled.jpg",
-      "badge": "Technical",
-      "trendScore": 77,
+      "badge": "Security",
+      "trendScore": 72,
       "confidence": "high"
     },
     {
       "id": "crypto-4f4c742f6c",
       "slug": "ethereum-s-quantum-resistance-plan-could-sideline-smaller-validators-f",
       "lane": "crypto",
-      "title": "Ethereum's 25-day staking queue flips from entries to exits",
-      "summary": "CoinDesk reports that Ethereum's roughly 25-day staking wait, once filled mostly with validators entering, now consists mainly of validators leaving. CryptoSlate separately reports that a proposed quantum-resistance upgrade could leave smaller validators without a vote on transaction finality.",
-      "whyItMatters": "A swing toward exits signals a change in validator sentiment, and the quantum proposal raises fairness questions among validators.",
+      "title": "Ethereum's 25-Day Staking Queue Flips From an Entry Wait to an Exit Wait",
+      "summary": "Ethereum's roughly 25-day staking queue, once backed up with validators waiting to get in, has flipped to being backed up with validators waiting to get out, CoinDesk reports. Separately, CryptoSlate reports that a proposed quantum-resistance upgrade could leave smaller validators without a vote on transaction finality.",
+      "whyItMatters": "A growing exit queue signals a shift in validator sentiment, and the quantum proposal raises governance questions about who gets a voice in future network security decisions.",
       "whatToWatch": [
-        "Whether the exit queue keeps growing or starts to reverse.",
-        "How Ethereum developers address smaller validators' voting rights in the quantum proposal."
+        "Whether the exit queue keeps growing or levels off.",
+        "More detail on how the quantum proposal would affect smaller validators' voting rights.",
+        "Community response to the proposal."
       ],
       "questions": [
-        "Why are validators choosing to exit now?",
-        "Which validators count as \"smaller\" under the proposal?"
+        "What is driving validators to exit staking now rather than add more stake?",
+        "Will smaller validators push back on losing a vote over finality?"
       ],
       "sources": [
         {
@@ -77,25 +79,52 @@
       ],
       "sourceCount": 2,
       "publishedAt": "2026-12-12T22:10:42.000Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
       "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/c357579ddef2051b405b9e89f8525dd02709081d-5760x3240.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "badge": "Technical",
-      "trendScore": 73,
+      "badge": "Analysis",
+      "trendScore": 68,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-be94d9b84a",
+      "slug": "bitcoin-s-security-scare-raises-questions-for-wall-street-s-tokenized-",
+      "lane": "crypto",
+      "title": "Bitcoin's Security Scare Raises Questions for Wall Street's Tokenized Stocks",
+      "summary": "CoinDesk reports that a recent bitcoin security scare is raising questions about the security assumptions behind Wall Street's tokenized stock products. The available report does not detail the scare itself or specific vulnerabilities in tokenized equities, framing the issue as an open question rather than a confirmed incident.",
+      "whyItMatters": "If a security concern tied to bitcoin applies more broadly, it could raise doubts about the growing market for blockchain-based versions of traditional securities.",
+      "whatToWatch": [
+        "Whether tokenized-stock issuers comment on their own security safeguards.",
+        "Further reporting on which platforms, if any, could be exposed."
+      ],
+      "questions": [
+        "Does the risk actually extend to tokenized stock platforms, or is the link mainly conceptual?"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+          "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+          "publisher": "CoinDesk",
+          "publishedAt": "2026-12-13T17:32:11.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-13T17:32:11.000Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
+      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/be30d7c1804ae78079b75be8a2edf84e557ed699-5932x3955.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "badge": "Analysis",
+      "trendScore": 66,
       "confidence": "medium"
     },
     {
       "id": "crypto-0ffc771475",
       "slug": "how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase",
       "lane": "crypto",
-      "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
-      "summary": "CryptoSlate explains that a Bitcoin ETF can show a recorded inflow without making a new market purchase of bitcoin. The report focuses on the mechanism itself; it does not name a specific ETF or size the effect.",
-      "whyItMatters": "Readers who track ETF flow data as a demand signal should know the headline inflow numbers can be misleading.",
-      "whatToWatch": [
-        "Further reporting on which ETFs show this pattern and how often."
-      ],
+      "title": "How a Bitcoin ETF Can Post an Inflow Without Buying New Bitcoin",
+      "summary": "CryptoSlate explains a mechanic behind bitcoin ETF flow data: a fund can record a net inflow on a given day without its issuer making a new market purchase of bitcoin. The piece is an explainer of fund mechanics rather than a report tied to a specific incident.",
+      "whyItMatters": "Understanding this mechanic helps readers avoid overreading daily ETF flow headlines, which are closely watched as a proxy for institutional bitcoin demand.",
+      "whatToWatch": [],
       "questions": [
-        "What exact mechanism allows an inflow without a purchase?",
-        "How much should this change how flow data is interpreted?"
+        "How often do reported daily inflows diverge from an issuer's actual new bitcoin purchases?"
       ],
       "sources": [
         {
@@ -107,25 +136,25 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-13T13:15:39.000Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
       "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-fund-wrapper.webp",
       "badge": "Explainer",
-      "trendScore": 64,
+      "trendScore": 59,
       "confidence": "low"
     },
     {
       "id": "crypto-17c8d3950d",
       "slug": "rare-bitcoin-collectibles-linked-to-30-million-in-transfers-amid-quant",
       "lane": "crypto",
-      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-      "summary": "CoinDesk reports that rare bitcoin collectibles are tied to $30 million in transfers, a development the outlet connects to the ongoing debate over bitcoin's quantum-resistance plans. The report gives limited detail on what moved or who was behind it.",
-      "whyItMatters": "Large, unexplained movements of early or collectible bitcoin add uncertainty to a debate that already touches the asset's core security.",
+      "title": "Rare Bitcoin Collectibles Linked to $30 Million in Transfers Amid Quantum Debate",
+      "summary": "CoinDesk reports that rare bitcoin collectibles have been linked to roughly $30 million in transfers, a move occurring alongside the broader debate over bitcoin's signature-cryptography upgrade path. The available reporting does not specify who moved the funds or why.",
+      "whyItMatters": "Movements of historically notable bitcoin holdings often raise questions about custody, security, or dormant-wallet activity, especially during a period of heightened debate over the network's cryptography.",
       "whatToWatch": [
-        "Whether more detail emerges on who moved the collectibles and why."
+        "Whether the identities behind the transfers become known.",
+        "Any explicit link drawn between this move and the signature-cryptography debate."
       ],
       "questions": [
-        "What qualifies as a \"rare bitcoin collectible\" here?",
-        "Is the timing tied to the quantum-signature debate, or coincidental?"
+        "Were these transfers precautionary, such as a move to a different address type, or something else?"
       ],
       "sources": [
         {
@@ -137,23 +166,23 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-13T15:31:17.000Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
       "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/d2e26e94f92a0b6e99a1098fe43ace61b21ebd35-630x454.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "trendScore": 60,
+      "trendScore": 55,
       "confidence": "medium"
     },
     {
       "id": "crypto-9458fc752e",
       "slug": "what-hash-based-signatures-are-and-why-crypto-is-eyeing-them-for-a-qua",
       "lane": "crypto",
-      "title": "What hash-based signatures are, and why crypto is eyeing them for a quantum fix",
-      "summary": "Decrypt explains hash-based signatures, a decades-old cryptographic method, as a possible \"back to basics\" answer to crypto's quantum-computing risk. The piece lays out the concept rather than reporting a specific adoption decision.",
-      "whyItMatters": "Hash-based signatures sit inside the same quantum-resistance debate now shaping Bitcoin's and Ethereum's technical roadmaps.",
+      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "summary": "Decrypt published an explainer on hash-based signatures, a decades-old cryptographic technique being revisited as a possible quantum-resistant fix for blockchains including bitcoin. The piece arrives amid a wider industry debate over preparing cryptocurrencies for future quantum-computing threats.",
+      "whyItMatters": "Hash-based signatures are one of the leading candidates for post-quantum security, so how they work matters for anyone trying to follow upgrade proposals.",
       "whatToWatch": [
         "Whether any major blockchain formally proposes adopting hash-based signatures."
       ],
       "questions": [
-        "What trade-offs do hash-based signatures carry against current signature schemes?"
+        "How would switching to hash-based signatures affect transaction size and fees?"
       ],
       "sources": [
         {
@@ -165,24 +194,146 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-13T15:01:03.000Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
       "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png@png",
       "badge": "Explainer",
-      "trendScore": 60,
+      "trendScore": 55,
       "confidence": "low"
+    },
+    {
+      "id": "crypto-cc7ac009ee",
+      "slug": "saylor-hints-at-another-bitcoin-buy-as-strategy-s-strc-buybacks-top-2-",
+      "lane": "crypto",
+      "title": "Saylor Hints at Another Bitcoin Buy as Strategy's STRC Buybacks Top $2 Billion This Quarter",
+      "summary": "The Block reports that Michael Saylor has hinted at another bitcoin purchase, while Strategy's buybacks of its STRC preferred shares have topped $2 billion for the quarter. The report ties the two together as signs of the company's continued bitcoin-accumulation strategy.",
+      "whyItMatters": "Strategy remains one of the largest corporate holders of bitcoin, so its buying and buyback activity can shape market sentiment.",
+      "whatToWatch": [
+        "Confirmation of Strategy's next disclosed bitcoin purchase.",
+        "Whether STRC buybacks continue at the current pace."
+      ],
+      "questions": [
+        "Is the current buyback pace sustainable given Strategy's existing debt and preferred-share obligations?"
+      ],
+      "sources": [
+        {
+          "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+          "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-13T19:49:19.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-13T19:49:19.000Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809455-1-scaled.jpg",
+      "badge": "Markets",
+      "trendScore": 53,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-fbc10acd9b",
+      "slug": "blockchain-bank-n3xt-bets-on-full-reserve-banking-as-ai-raises-bank-ru",
+      "lane": "crypto",
+      "title": "Blockchain Bank N3XT Bets on Full-Reserve Banking as AI Raises Bank-Run Risk",
+      "summary": "CoinDesk reports that blockchain-based bank N3XT is pursuing a full-reserve banking model, arguing that AI-driven speed could make traditional bank runs unfold faster. Under this approach, deposits would be fully backed rather than lent out as in conventional fractional-reserve banking.",
+      "whyItMatters": "A full-reserve model is a direct challenge to how traditional banking operates, and the AI-speed argument reflects growing concern about how fast digital bank runs can now happen.",
+      "whatToWatch": [
+        "Regulatory response to a blockchain-based full-reserve bank.",
+        "Whether N3XT gains customer or institutional traction."
+      ],
+      "questions": [
+        "How does N3XT plan to generate revenue without lending out deposits?",
+        "Which regulators would oversee a bank structured this way?"
+      ],
+      "sources": [
+        {
+          "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+          "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+          "publisher": "CoinDesk",
+          "publishedAt": "2026-12-13T17:56:09.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-13T17:56:09.000Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
+      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/529bca0429dd58d74ed5af749ac6b629b6aecccf-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "trendScore": 52,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-e81bedaff7",
+      "slug": "crypto-exchanges-publish-billions-in-liquidations-but-keep-their-own-e",
+      "lane": "crypto",
+      "title": "Crypto Exchanges Publish Billions in Liquidations but Keep Their Own Earnings Secret",
+      "summary": "CryptoSlate reports that while crypto exchanges routinely disclose billions of dollars in user liquidation data, most keep their own earnings largely undisclosed. The piece contrasts the transparency exchanges demand of the market with the opacity around their own finances.",
+      "whyItMatters": "Earnings opacity makes it harder for traders and regulators to assess exchange health and potential conflicts of interest, a concern sharpened by past exchange collapses.",
+      "whatToWatch": [
+        "Whether any major exchange moves toward voluntary financial disclosure.",
+        "Regulatory pressure for exchange transparency requirements."
+      ],
+      "questions": [
+        "Which exchanges face the most pressure to disclose earnings?"
+      ],
+      "sources": [
+        {
+          "title": "Crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
+          "url": "https://cryptoslate.com/who-gets-money-crypto-liquidations/",
+          "publisher": "CryptoSlate",
+          "publishedAt": "2026-12-13T17:30:03.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-13T17:30:03.000Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
+      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/crypto-liquidation-collateral-sieve.webp",
+      "badge": "Analysis",
+      "trendScore": 52,
+      "confidence": "low"
+    },
+    {
+      "id": "crypto-38fe9cee1c",
+      "slug": "sanctioned-russian-firm-a7-swapped-moscow-cash-for-tether-s-usdt-in-10",
+      "lane": "crypto",
+      "title": "Sanctioned Russian Firm A7 Swapped Moscow Cash for Tether's USDT in $10 Billion Scheme: FT",
+      "summary": "The Block, citing the Financial Times, reports that sanctioned Russian firm A7 used Tether's USDT to swap Moscow cash in a scheme totaling roughly $10 billion. The report ties stablecoin use to sanctions evasion.",
+      "whyItMatters": "It is a concrete example of how dollar-pegged stablecoins can be used to route around sanctions, adding pressure on Tether and regulators to tighten compliance.",
+      "whatToWatch": [
+        "Any response or denial from Tether.",
+        "Potential regulatory or sanctions action tied to the scheme.",
+        "Further FT reporting on A7's operations."
+      ],
+      "questions": [
+        "What compliance checks does Tether use to flag sanctioned counterparties, and did they fail here?"
+      ],
+      "sources": [
+        {
+          "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+          "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-13T17:01:42.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-13T17:01:42.000Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1450792323-scaled.jpg",
+      "badge": "Regulatory",
+      "trendScore": 51,
+      "confidence": "medium"
     },
     {
       "id": "crypto-a4e63042fb",
       "slug": "australian-pm-to-raise-cyberattack-wave-with-ai-leaders-at-g-20",
       "lane": "crypto",
-      "title": "Australia's PM to raise cyberattack wave with AI leaders at G-20",
-      "summary": "Cointelegraph reports that Australia's prime minister plans to discuss a wave of cyberattacks with AI company leaders at the G-20. The report does not tie the discussion directly to crypto markets.",
-      "whyItMatters": "Government-level talks on cybersecurity and AI can shape future rules that touch digital-asset infrastructure.",
+      "title": "Australian PM to Raise Cyberattack Wave With AI Leaders at G-20",
+      "summary": "Cointelegraph reports that Australia's prime minister plans to discuss a recent wave of cyberattacks with AI company leaders at the G-20. The available report does not specify a direct crypto angle, though cyberattacks and AI-driven threats increasingly intersect with digital-asset security.",
+      "whyItMatters": "Government-level attention to AI-enabled cyberattacks could shape future policy that touches exchange and custody security standards.",
       "whatToWatch": [
-        "Any outcomes or commitments announced from the G-20 discussion."
+        "Any outcomes or commitments from the G-20 discussion.",
+        "Whether crypto-specific security measures come up."
       ],
       "questions": [
-        "Does the discussion cover crypto-specific cyberattacks, or cybersecurity broadly?"
+        "Are the cyberattacks in question targeting crypto infrastructure specifically, or a broader set of institutions?"
       ],
       "sources": [
         {
@@ -194,24 +345,25 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-13T10:11:00.000Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
       "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg",
       "badge": "Regulatory",
-      "trendScore": 55,
+      "trendScore": 50,
       "confidence": "medium"
     },
     {
       "id": "crypto-6a4e888f82",
       "slug": "testing-a-used-bitcoin-mining-rig-now-costs-more-than-the-rig-is-worth",
       "lane": "crypto",
-      "title": "Testing a used Bitcoin mining rig can now cost more than the machine is worth",
-      "summary": "CryptoSlate reports that testing a used Bitcoin mining rig can now cost more than the machine's wholesale price. The finding points to thinning margins in the secondary market for mining hardware.",
-      "whyItMatters": "Rising test costs relative to hardware value signal pressure on miner economics and the resale market for equipment.",
+      "title": "Testing a Used Bitcoin Mining Rig Can Now Cost More Than the Machine's Resale Value",
+      "summary": "CryptoSlate reports that the cost of testing a used bitcoin mining rig can now exceed the machine's wholesale resale price. The report points to this as a sign of how thin margins have become in the secondary mining-hardware market.",
+      "whyItMatters": "It signals tightening economics across the bitcoin mining industry, which affects miner profitability and hashrate growth more broadly.",
       "whatToWatch": [
-        "Whether used-rig prices adjust downward to reflect testing costs."
+        "Whether secondary-market rig prices keep falling.",
+        "Any effect on network hashrate as miners offload older hardware."
       ],
       "questions": [
-        "What is driving up testing costs?"
+        "Is this squeeze driven mainly by bitcoin's price, energy costs, or newer hardware making older rigs obsolete?"
       ],
       "sources": [
         {
@@ -223,162 +375,11 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-13T08:30:56.000Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
+      "updatedAt": "2026-12-13T22:58:50.745Z",
       "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-miner-freight.webp",
-      "badge": "Markets",
-      "trendScore": 55,
+      "badge": "Analysis",
+      "trendScore": 50,
       "confidence": "low"
-    },
-    {
-      "id": "crypto-f7057576f5",
-      "slug": "loopscale-pauses-two-solana-vaults-after-the-hylo-exploit",
-      "lane": "crypto",
-      "title": "Loopscale pauses two Solana vaults after the Hylo exploit",
-      "summary": "CryptoSlate reports that Loopscale paused two vaults on Solana as a precaution following the exploit at Hylo. The move points to contagion risk between connected Solana lending and yield protocols.",
-      "whyItMatters": "Protocol-to-protocol contagion after a hack shows how quickly linked DeFi risk can spread across Solana.",
-      "whatToWatch": [
-        "Whether Loopscale reopens the paused vaults.",
-        "Whether other protocols connected to Hylo take similar precautions."
-      ],
-      "questions": [
-        "How exposed were the paused vaults to Hylo specifically?"
-      ],
-      "sources": [
-        {
-          "title": "Why Loopscale paused two Solana vaults after the Hylo attack",
-          "url": "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/",
-          "publisher": "CryptoSlate",
-          "publishedAt": "2026-12-13T15:15:58.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-13T15:15:58.000Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
-      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/hylo-linked-vault-pause.webp",
-      "badge": "Incident",
-      "trendScore": 51,
-      "confidence": "low"
-    },
-    {
-      "id": "crypto-1e415b9d56",
-      "slug": "hylo-offers-10-bounty-to-recover-funds-after-9-86m-solana-exploit",
-      "lane": "crypto",
-      "title": "Hylo offers 10% bounty to recover funds after $9.86 million Solana exploit",
-      "summary": "Cointelegraph reports that Hylo suffered a $9.86 million exploit on Solana and has offered the attacker a 10% bounty to return the funds. Protocols commonly use this tactic to recover stolen assets without pursuing legal action.",
-      "whyItMatters": "The exploit and its fallout, including Loopscale's vault pause, test Solana DeFi's security and incident response.",
-      "whatToWatch": [
-        "Whether the attacker accepts the bounty offer.",
-        "Whether Hylo identifies the vulnerability that was exploited."
-      ],
-      "questions": [
-        "How was the exploit carried out?",
-        "Will Hylo pursue other recovery options if the bounty is rejected?"
-      ],
-      "sources": [
-        {
-          "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-          "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-13T07:07:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-13T07:07:00.000Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg",
-      "badge": "Incident",
-      "trendScore": 48,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-8910a850e3",
-      "slug": "babylon-bitcoin-staking-deposits-plunge-92-in-17-days-as-kraken-exits",
-      "lane": "crypto",
-      "title": "Babylon's bitcoin staking deposits fall 92% in 17 days as Kraken exits",
-      "summary": "CoinDesk reports that deposits into bitcoin staking protocol Babylon dropped 92% over 17 days, coinciding with Kraken's exit from the platform. The decline marks a sharp reversal for a protocol that had positioned itself as a pioneer in bitcoin staking.",
-      "whyItMatters": "A major exchange's exit and a near-wipeout of deposits raise doubts about real demand for bitcoin staking products.",
-      "whatToWatch": [
-        "Whether other exchanges or custodians follow Kraken's exit.",
-        "Whether Babylon's deposits stabilize or keep falling."
-      ],
-      "questions": [
-        "Why did Kraken exit Babylon specifically?"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-          "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-12T18:55:27.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-12T18:55:27.000Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
-      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/cb619930240c7401164695bdba87f4519a2cc7cf-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "badge": "Markets",
-      "trendScore": 48,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-2f35fc6853",
-      "slug": "sports-betting-linked-to-rises-in-us-bankruptcy-and-suicide-report-say",
-      "lane": "crypto",
-      "title": "Sports betting linked to rises in US bankruptcy and suicide, report says",
-      "summary": "Cointelegraph cites a report linking sports betting to increases in bankruptcy and suicide in the US. The supplied title does not indicate whether the data covers crypto-based betting platforms.",
-      "whyItMatters": "Crypto-linked betting and prediction markets face similar scrutiny as regulators study gambling's social harms.",
-      "whatToWatch": [
-        "Whether regulators cite this data in future gambling or betting-platform rules."
-      ],
-      "questions": [
-        "Does the data include crypto-based sports betting platforms, or only traditional ones?"
-      ],
-      "sources": [
-        {
-          "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-          "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-13T12:15:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-13T12:15:00.000Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg",
-      "badge": "Regulatory",
-      "trendScore": 47,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-5aabf08c21",
-      "slug": "bitcoin-miner-picks-up-1-1m-in-misplaced-btc-after-apparent-transfer-e",
-      "lane": "crypto",
-      "title": "Bitcoin miner receives $1.1 million in misplaced BTC after apparent transfer error",
-      "summary": "CoinDesk reports that a bitcoin miner received $1.1 million in bitcoin after an apparent transfer error by another party. The report does not specify who sent the funds or whether they will be returned.",
-      "whyItMatters": "Irreversible transfer errors on bitcoin highlight the risks of its finality for both individuals and institutions.",
-      "whatToWatch": [
-        "Whether the sender requests the funds back.",
-        "Whether the miner's intentions become known."
-      ],
-      "questions": [
-        "Who sent the funds, and was the error ever explained?",
-        "Is the miner under any obligation to return them?"
-      ],
-      "sources": [
-        {
-          "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-          "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-12T17:43:48.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-12T17:43:48.000Z",
-      "updatedAt": "2026-12-13T16:56:41.371Z",
-      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/15569874f2b9412edcf4f48704e5bbfac7d33fe1-2500x1560.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "badge": "Markets",
-      "trendScore": 47,
-      "confidence": "medium"
     }
   ]
 }
