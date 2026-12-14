@@ -1,0 +1,500 @@
+{
+  "id": "2026-12-14",
+  "kind": "scheduled",
+  "generatedAt": "2026-12-14T22:34:13.740Z",
+  "triggeredBy": "local",
+  "query": null,
+  "windowHours": 36,
+  "brief": {
+    "headline": "Pool your coding plans so quota limits never stall overnight runs",
+    "summary": "Two tools fix the top overnight failure: a stalled agent after quota runs out. Magpie pools quota across every coding plan you pay for and switches automatically when one runs dry. Sno Station hands an in-progress task from Claude Code to Codex or Cursor using the same memory, the moment a limit hits, so the new agent picks up where the last one stopped. Separately, Microsoft's FreeHand strips the harness down to one bash tool, a 200-word prompt, and a live meter for context and cost — the bet is that preset workflows help weak models but cap frontier ones. Swap it into one subagent tonight and compare run length.\n\nFor cost, wrap microsoft/TokenEconomizer around your cheapest repeated subagent task to cut token spend automatically. Route offline command lookups to lxask, a 1.5B model that runs on 1GB RAM with no GPU and no API key. Squadra and rust-anything both build in prechecks, parallel tests, and independent review, so you wake up to a reviewable PR instead of a raw diff. Away from your desk, OpenAI's Skydive lets ChatGPT operate your Mac by voice, and agentes-chat gives you a self-hosted, phone-reachable console to approve agent work. One caution: AI Hulud is an active campaign targeting AI agents and their supply chains right now — check your MCP servers and skills against its indicators.",
+    "bullets": [
+      "Install magpie or Sno Station so a quota limit hands work off instead of stalling an overnight run",
+      "Swap one subagent to microsoft/FreeHand's one-bash-tool, 200-word-prompt harness and compare run length",
+      "Wrap microsoft/TokenEconomizer around your cheapest repeated subagent task to cut token spend",
+      "Route offline command lookups to arxhr007/lxask, a 1.5B model needing 1GB RAM and no GPU",
+      "Add dagoSte/squadra's prechecks and independent-review step to shrink morning PR review time",
+      "Install woodfishhhh/obituary (FileTomb) before your next overnight run for a 7-day undo on deleted files"
+    ],
+    "signals": [
+      {
+        "label": "Unattended-run insurance",
+        "direction": "up",
+        "note": "Magpie and Sno Station both ship quota-failover or agent-handoff this cycle, treating a stalled overnight run as a solved problem."
+      },
+      {
+        "label": "Harness minimalism",
+        "direction": "up",
+        "note": "FreeHand argues preset workflows cap frontier models; strips the harness to one tool and one prompt instead of adding scaffolding."
+      },
+      {
+        "label": "Phone and voice control",
+        "direction": "up",
+        "note": "Skydive, agentes-chat, and infinitary-apps all shipped phone or voice control of agent work this cycle."
+      },
+      {
+        "label": "Agent supply-chain risk",
+        "direction": "up",
+        "note": "AI Hulud is actively targeting MCP servers and skills right now; only indicators to check, no shipped fix yet."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "gh-1461163610",
+      "title": "microsoft/FreeHand — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for ",
+      "url": "https://github.com/microsoft/FreeHand",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-17T09:07:41Z",
+      "tldr": "Microsoft's FreeHand strips the agent harness down to one bash tool, a 200-word prompt, and a live meter for context, cost, and time.",
+      "whyItMatters": "Removing preset workflows lets a frontier model manage its own context longer, so it runs unattended without getting stuck.",
+      "category": "technique",
+      "tags": [
+        "agent-harness",
+        "unattended-agents",
+        "context-management"
+      ],
+      "entities": [
+        "Microsoft"
+      ],
+      "models": [],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Clone microsoft/FreeHand and swap it in for one subagent to compare unattended run length.",
+      "score": 11781
+    },
+    {
+      "id": "gh-1432652736",
+      "title": "arxhr007/lxask — Offline Linux command assistant: a 1.5B model on your machine (About 1 GB disk, 1 GB RAM, no GPU, ~2 s per answer) that checks every command against the man pages and tldr. No cloud, no API key. Rust + llama.cpp. Optional o",
+      "url": "https://github.com/arxhr007/lxask",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-24T22:40:34Z",
+      "tldr": "lxask is an offline Linux command assistant that runs a 1.5B model locally through Rust and llama.cpp, using about 1GB RAM and no GPU.",
+      "whyItMatters": "It is a concrete, working example of routing cheap, repetitive lookups to a tiny local model instead of paying API costs.",
+      "category": "technique",
+      "tags": [
+        "local-models",
+        "llama-cpp",
+        "cost",
+        "offline"
+      ],
+      "entities": [
+        "llama.cpp"
+      ],
+      "models": [],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Clone arxhr007/lxask and run it to see a 1.5B model answer command questions fully offline on CPU.",
+      "score": 313
+    },
+    {
+      "id": "gh-1383809012",
+      "title": "yetone/magpie — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-23T16:22:35Z",
+      "tldr": "Magpie pools quota across every coding-plan subscription you pay for (Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code) and auto-switches when one runs out, inside Claude Code, Codex or Claude Desktop.",
+      "whyItMatters": "Stops an overnight unattended run from stalling just because one provider's quota got hit.",
+      "category": "technique",
+      "tags": [
+        "quota",
+        "failover",
+        "cost",
+        "multi-provider"
+      ],
+      "entities": [
+        "Magpie"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Install magpie and register your paid plans so it fails over automatically mid-run.",
+      "score": 48712
+    },
+    {
+      "id": "gh-1459971684",
+      "title": "erkamyaman/rust-anything — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-16T12:10:36Z",
+      "tldr": "rust-anything rewrites an app piece by piece into Rust, and checks each piece against the original before it moves on.",
+      "whyItMatters": "This incremental, self-checking rewrite loop is a working model for a long unattended task that verifies itself and leaves you a reviewable result.",
+      "category": "technique",
+      "tags": [
+        "incremental-rewrite",
+        "self-verification",
+        "technique"
+      ],
+      "entities": [],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone erkamyaman/rust-anything and run it against one module to see the check-as-you-go loop.",
+      "score": 16755
+    },
+    {
+      "id": "gh-1416442720",
+      "title": "microsoft/TokenEconomizer — Experience-Driven Black-Box Cost Control for Coding Agents",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-13T04:16:50Z",
+      "tldr": "Microsoft's TokenEconomizer is a black-box cost controller you wrap around coding agents, driven by past run experience.",
+      "whyItMatters": "You can cut token spend on routine subagent work without rewriting prompts or switching models by hand.",
+      "category": "tooling",
+      "tags": [
+        "cost-control",
+        "token-usage",
+        "coding-agents"
+      ],
+      "entities": [
+        "Microsoft"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone microsoft/TokenEconomizer and wrap it around your cheapest, most repetitive subagent task first.",
+      "score": 9145
+    },
+    {
+      "id": "gh-1432883796",
+      "title": "ZiChuanLan/agent-purge — One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
+      "url": "https://github.com/ZiChuanLan/agent-purge",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-25T06:06:02Z",
+      "tldr": "Agent-purge replaces or injects one system prompt across Codex, Claude, OpenCode, Grok and other coding agents from a local web console.",
+      "whyItMatters": "Lets you maintain one consistent prompt structure or persona across every agent harness instead of separate configs per tool.",
+      "category": "tooling",
+      "tags": [
+        "system-prompt",
+        "multi-agent",
+        "config"
+      ],
+      "entities": [
+        "agent-purge"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Run agent-purge's local console to push one system prompt to all your installed coding agents.",
+      "score": 2625
+    },
+    {
+      "id": "gh-1450794567",
+      "title": "agentes-chat/agentes-chat — Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, rou",
+      "url": "https://github.com/agentes-chat/agentes-chat",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-09T00:50:28Z",
+      "tldr": "Agentes Chat is a self-hosted, open-source Slack-style workspace where Claude, Codex, Gemini and Grok agents work alongside you in channels and DMs, with MCP tools, approvals and phone apps.",
+      "whyItMatters": "Gives you a phone and web interface to steer, approve, and check on unattended agent work away from your desk.",
+      "category": "agentic",
+      "tags": [
+        "remote-control",
+        "phone",
+        "self-hosted",
+        "mcp"
+      ],
+      "entities": [
+        "agentes-chat"
+      ],
+      "models": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Grok"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone agentes-chat and deploy it with Docker Compose to run and approve agent work from your phone.",
+      "score": 2327
+    },
+    {
+      "id": "gh-1391814933",
+      "title": "dagoSte/squadra — Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track",
+      "url": "https://github.com/dagoSte/squadra",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-28T04:44:21Z",
+      "tldr": "Squadra coordinates Claude, Codex and Cursor windows on shared tasks with prechecks, parallel tests, source-bound proofs and independent review built in.",
+      "whyItMatters": "Adds automated self-verification and an independent review pass before you see the PR, directly cutting your morning review time.",
+      "category": "agentic",
+      "tags": [
+        "verification",
+        "review",
+        "multi-agent",
+        "parallel-tests"
+      ],
+      "entities": [
+        "squadra"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone dagoSte/squadra and wire its prechecks and independent-review step into your current agent workflow.",
+      "score": 1065
+    },
+    {
+      "id": "gh-1376838660",
+      "title": "sno-ai/sno-station — When Claude Code hits its usage limit, Codex picks the task up from the same memory. Sno Station puts Codex, Claude Code, Cursor, Hermes Agent and OpenClaw on one squad: they hand work to each other and review each othe",
+      "url": "https://github.com/sno-ai/sno-station",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-19T06:55:24Z",
+      "tldr": "Sno Station hands an in-progress task from Claude Code to Codex, Cursor, Hermes Agent or OpenClaw, sharing the same memory, the moment it hits a usage limit.",
+      "whyItMatters": "Removes the \"agent stopped because quota ran out\" failure mode during a long unattended overnight run.",
+      "category": "agentic",
+      "tags": [
+        "handoff",
+        "quota",
+        "multi-agent",
+        "overnight"
+      ],
+      "entities": [
+        "Sno Station",
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Hermes Agent",
+        "OpenClaw"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Install Sno Station and add your coding agents to one squad so they pick up each other's work on quota limits.",
+      "score": 1033
+    },
+    {
+      "id": "gh-1374280231",
+      "title": "droidrun/mobilerun-agents — Local agent runtime for Mobilerun. Turn plain-language goals into actions on Android and iOS phones: run a fast decision model, a planner/executor, or macro replay with agent handoff. Runs on your machine; use it",
+      "url": "https://github.com/droidrun/mobilerun-agents",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-17T10:41:01Z",
+      "tldr": "Droidrun ships a local agent runtime that turns plain-language goals into actions on Android and iOS phones.",
+      "whyItMatters": "You can drive and check your own app on-device with an agent, instead of hand-writing UI test scripts.",
+      "category": "tooling",
+      "tags": [
+        "mobile",
+        "agent-testing",
+        "automation"
+      ],
+      "entities": [
+        "Droidrun"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone droidrun/mobilerun-agents and point it at a real user flow in your app's build.",
+      "score": 486
+    },
+    {
+      "id": "gh-1453463323",
+      "title": "woodfishhhh/obituary — FileTomb (文件墓碑, formerly Obituary) — the trash bin & lifespan guard for AI coding agents. Files AI agents leave behind expire on their own; anything they delete stays restorable for 7 days.",
+      "url": "https://github.com/woodfishhhh/obituary",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-11T03:11:20Z",
+      "tldr": "FileTomb adds a recoverable trash bin for files that AI coding agents create, change, or delete.",
+      "whyItMatters": "It gives you a 7-day undo window after an unattended agent deletes or overwrites something. That protects overnight runs from silent data loss.",
+      "category": "tooling",
+      "tags": [
+        "agent-safety",
+        "unattended-agents",
+        "rollback"
+      ],
+      "entities": [],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone woodfishhhh/obituary and install it before your next unattended overnight agent run.",
+      "score": 177
+    },
+    {
+      "id": "rss-openai-penaicomindexmeetskydive",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "sourceKind": "lab",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "tldr": "OpenAI launches Skydive, letting ChatGPT see and operate your Mac in real time from typed or voice instructions.",
+      "whyItMatters": "It is a shipped voice-driven remote-control option for agent work, worth testing against your current away-from-desk setup.",
+      "category": "agentic",
+      "tags": [
+        "remote-control",
+        "voice",
+        "computer-use",
+        "mac"
+      ],
+      "entities": [
+        "OpenAI",
+        "Skydive"
+      ],
+      "models": [
+        "ChatGPT"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Run a routine Mac task through Skydive by voice tonight and compare it to your current remote workflow."
+    },
+    {
+      "id": "hn-50879674",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-13T18:47:49Z",
+      "tldr": "A live malicious campaign named AI Hulud is actively targeting AI coding agents and their supply chains.",
+      "whyItMatters": "Your unattended agents, skills, and MCP servers are an attack surface, and this campaign is active now.",
+      "category": "technique",
+      "tags": [
+        "security",
+        "supply-chain",
+        "malware",
+        "agents"
+      ],
+      "entities": [
+        "AI Hulud"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Read the AI Hulud report and check your installed MCP servers, skills, and npm packages against its indicators.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50879674",
+      "score": 105
+    },
+    {
+      "id": "gh-1464393445",
+      "title": "infinitary-labs/infinitary-apps — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-19T16:28:22Z",
+      "tldr": "Infinitary Labs released an open-source desktop app that runs a crew of AI agents, with an iPhone and iPad companion app.",
+      "whyItMatters": "The companion app lets you start and check on agent runs from your phone, away from your desk.",
+      "category": "tooling",
+      "tags": [
+        "mobile-control",
+        "agent-orchestration",
+        "remote"
+      ],
+      "entities": [
+        "Infinitary Labs"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Clone infinitary-labs/infinitary-apps and pair the iPhone companion to one running agent.",
+      "score": 1294
+    },
+    {
+      "id": "hn-50893397",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-14T17:25:06Z",
+      "tldr": "Grad is an open-source post-training stack for fine-tuning small open-weight models on your own production LLM traces, beating larger models on narrowly scoped tasks.",
+      "whyItMatters": "Gives a concrete path to replace an expensive frontier-model call with a cheap local model trained on the exact task you keep repeating.",
+      "category": "technique",
+      "tags": [
+        "fine-tuning",
+        "cost",
+        "open-weights",
+        "traces"
+      ],
+      "entities": [
+        "Grad"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Pull Grad and fine-tune a small model on logged traces from one narrow repeated agent task, then compare cost against your current model.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50893397",
+      "score": 124
+    },
+    {
+      "id": "rss-claude-updates-deupdatesdevversion21347",
+      "title": "Claude Code v2.1.347",
+      "url": "https://www.claudeupdates.dev/version/2.1.347",
+      "source": "Claude Updates",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-14T19:54:54.000Z",
+      "tldr": "Claude Code v2.1.347 ships 109 changes: 20 added, 7 improved, 62 fixed, 20 changed.",
+      "whyItMatters": "You run Claude Code as your primary unattended harness nightly, so fixes here can change hook, permission or subagent behavior you rely on.",
+      "category": "tooling",
+      "tags": [
+        "changelog",
+        "update",
+        "claude-code"
+      ],
+      "entities": [
+        "Claude Code"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Update Claude Code and skim the changelog for hook, permission or subagent fixes before your next unattended run."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "c1",
+      "title": "Quota failover for overnight runs",
+      "summary": "Magpie pools subscription quota across providers; Sno Station hands a task between agents on shared memory. Both stop a run from stalling when one provider's limit hits.",
+      "itemIds": [
+        "gh-1383809012",
+        "gh-1376838660"
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Phone and voice control away from the desk",
+      "summary": "Skydive, agentes-chat, and infinitary-apps all ship this cycle to let you steer or approve agent work from a phone or by voice.",
+      "itemIds": [
+        "rss-openai-penaicomindexmeetskydive",
+        "gh-1450794567",
+        "gh-1464393445"
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Self-checking loops before the PR lands",
+      "summary": "Squadra and rust-anything both build prechecks, parallel verification, and independent review into the run, so the result is already checked when you wake up.",
+      "itemIds": [
+        "gh-1391814933",
+        "gh-1459971684"
+      ]
+    }
+  ],
+  "cost": {
+    "inputTokens": 18,
+    "outputTokens": 48037,
+    "usd": 0.9408,
+    "model": "claude-sonnet-5",
+    "calls": 6,
+    "billing": "subscription"
+  },
+  "contentVersion": 1
+}
