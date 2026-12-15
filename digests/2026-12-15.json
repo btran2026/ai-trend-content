@@ -1,0 +1,496 @@
+{
+  "id": "2026-12-15",
+  "kind": "scheduled",
+  "generatedAt": "2026-12-15T17:03:40.189Z",
+  "triggeredBy": "local",
+  "query": null,
+  "windowHours": 36,
+  "brief": {
+    "headline": "Claude Code 2.1.347: rm guard, eval-builder, auto-mode keys",
+    "summary": "Update to Claude Code 2.1.347 tonight. It adds /eval-builder to test review changes against past PRs. It adds ctrl+x y/o to clear auto-mode blocks without stopping the run. It also blocks rm from wiping your home folder or disk. Pair it with FileTomb: it keeps agent-deleted files restorable for 7 days and expires agent-created scratch files on its own.\n\nTwo tools stop a run from dying at a usage limit. Magpie pools your Claude, Copilot, GLM, and Kimi plans and switches when one runs out. Sno Station hands the task to Codex or Cursor with the same memory the moment you hit a limit, and the agents review each other's code. For cost, wrap TokenEconomizer around a long subagent to cap spend, and check the LLM Memory Calculator before you buy hardware for local routing. To steer a run from your phone, use agentes-chat (self-hosted, Docker Compose) or the infinitary-apps iPhone and iPad companion.",
+    "bullets": [
+      "Update to Claude Code 2.1.347 for /eval-builder, ctrl+x y/o, and the new rm guard",
+      "Clone woodfishhhh/obituary (FileTomb) and wire it into agent hooks before your next overnight run",
+      "Install magpie to pool your Claude, Copilot, GLM, and Kimi plans with automatic failover",
+      "Set up Sno Station so Codex or Cursor takes over from Claude Code on a rate limit, not a crash",
+      "Wrap microsoft/TokenEconomizer around a long-running subagent to cap token spend",
+      "Run candidate local models through the LLM Memory Calculator before buying routing hardware"
+    ],
+    "signals": [
+      {
+        "label": "Unattended-run safety nets",
+        "direction": "up",
+        "note": "Claude Code's rm guard and FileTomb's 7-day undo both shipped this cycle. Destructive-action recovery is becoming standard kit for overnight runs."
+      },
+      {
+        "label": "Usage-limit handoff",
+        "direction": "up",
+        "note": "Magpie and Sno Station both treat a plan limit as a handoff, not a stop. Pooled subscriptions and squad handoff are converging."
+      },
+      {
+        "label": "Minimal scaffolding over preset workflows",
+        "direction": "up",
+        "note": "FreeHand strips the harness to one tool and a self-managed context. It argues rigid workflows cap how long a frontier model runs unattended."
+      },
+      {
+        "label": "Local model cost offload",
+        "direction": "flat",
+        "note": "Grad fine-tunes small models on your own traces. The LLM Memory Calculator sizes hardware first. Both are still DIY, not turnkey."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "gh-1383809012",
+      "title": "yetone/magpie — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-23T16:22:35Z",
+      "tldr": "Magpie pools every coding-agent plan you already pay for and switches to the next one when one runs out.",
+      "whyItMatters": "You chain the subscriptions you already own across Claude Code, Codex, and other agents instead of buying backup capacity.",
+      "category": "tooling",
+      "tags": [
+        "cost",
+        "failover",
+        "multi-agent",
+        "quota"
+      ],
+      "entities": [
+        "magpie"
+      ],
+      "models": [],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Install magpie and point your agent config at it so it fails over between your Claude, Copilot, GLM, and Kimi plans automatically.",
+      "score": 49091
+    },
+    {
+      "id": "rss-claude-code-changelog-ecomdocsenchangelog21347",
+      "title": "2.1.347",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-347",
+      "source": "Claude Code changelog",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-15T00:09:59.000Z",
+      "tldr": "Claude Code 2.1.347 adds /eval-builder to test /code-review changes against past PRs, ctrl+x y/o shortcuts to override auto-mode blocks, an account-switch confirmation prompt, and a guard against rm on your home folder or disk.",
+      "whyItMatters": "Direct changes to the exact harness he runs tonight: a way to validate REVIEW.md edits, faster override of auto-mode stops, and a safety net against destructive unattended commands.",
+      "category": "tooling",
+      "tags": [
+        "claude-code",
+        "changelog",
+        "auto-mode"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "models": [
+        "Claude Code"
+      ],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Update to 2.1.347, try /eval-builder against your past PRs, and use ctrl+x y/o to handle auto-mode blocks instead of stopping the run."
+    },
+    {
+      "id": "gh-1459971684",
+      "title": "erkamyaman/rust-anything — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-16T12:10:36Z",
+      "tldr": "rust-anything rewrites an app into Rust piece by piece. It checks each step against the original. It covers TypeScript, Python, Go, Java, Swift, and more.",
+      "whyItMatters": "It is a verify-as-you-go pattern for incremental agent rewrites. Use it as a model for any large unattended refactor you queue overnight.",
+      "category": "technique",
+      "tags": [
+        "rewrite",
+        "verification",
+        "rust",
+        "incremental-refactor"
+      ],
+      "entities": [
+        "erkamyaman"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone erkamyaman/rust-anything. Run it against one small module of a non-critical app first.",
+      "score": 16877
+    },
+    {
+      "id": "gh-1461163610",
+      "title": "microsoft/FreeHand — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for ",
+      "url": "https://github.com/microsoft/FreeHand",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-17T09:07:41Z",
+      "tldr": "Microsoft's FreeHand strips an agent harness to one bash tool, a 200-word prompt, and model-managed context. It adds a live meter for context, cost, and time.",
+      "whyItMatters": "It is a minimal-scaffolding pattern. Copy it to stop a rigid preset workflow from capping how long a frontier model can run unattended.",
+      "category": "technique",
+      "tags": [
+        "agent-harness",
+        "minimal-scaffolding",
+        "context-management",
+        "cost-meter"
+      ],
+      "entities": [
+        "Microsoft"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone microsoft/FreeHand. Compare one current agent workflow against its one-tool, self-managed setup.",
+      "score": 12187
+    },
+    {
+      "id": "gh-1416442720",
+      "title": "microsoft/TokenEconomizer — Experience-Driven Black-Box Cost Control for Coding Agents",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-13T04:16:50Z",
+      "tldr": "Microsoft open-sources TokenEconomizer, a black-box cost controller for coding agents.",
+      "whyItMatters": "Lets you cap or route token spend on agent runs without touching the agent's internals, directly addressing runaway unattended-session cost.",
+      "category": "tooling",
+      "tags": [
+        "cost-control",
+        "coding-agents",
+        "open-source"
+      ],
+      "entities": [
+        "Microsoft"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone microsoft/TokenEconomizer and wrap it around a long-running subagent to see what it caps.",
+      "score": 9259
+    },
+    {
+      "id": "gh-1463683138",
+      "title": "INK-Q/agy-fast — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-19T04:58:46Z",
+      "tldr": "agy-fast is an MCP accelerator plugin for Google Antigravity. It cuts LLM turns by 34%, token use by 31%, and upload traffic by 40%. It does not change the UI or diffs.",
+      "whyItMatters": "It cuts agent cost without changing your workflow, if you use Antigravity's MCP stack.",
+      "category": "technique",
+      "tags": [
+        "mcp",
+        "cost",
+        "antigravity",
+        "token-reduction"
+      ],
+      "entities": [
+        "Google Antigravity",
+        "INK-Q"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Install INK-Q/agy-fast as a plugin in your Antigravity setup. Compare token use before and after.",
+      "score": 5728
+    },
+    {
+      "id": "gh-1450794567",
+      "title": "agentes-chat/agentes-chat — Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, rou",
+      "url": "https://github.com/agentes-chat/agentes-chat",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-09T00:50:28Z",
+      "tldr": "Agentes Chat is an open-source, self-hosted Slack alternative where you and your AI agents share channels and DMs.",
+      "whyItMatters": "You get phone and desktop control over agent runs, with approvals and memory, without a vendor chat platform in the way.",
+      "category": "tooling",
+      "tags": [
+        "chat-bridge",
+        "remote-control",
+        "self-hosted",
+        "mcp"
+      ],
+      "entities": [
+        "agentes-chat"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Deploy it with Docker Compose and Postgres, connect Claude Code through MCP, and approve runs from the phone app.",
+      "score": 2334
+    },
+    {
+      "id": "gh-1376838660",
+      "title": "sno-ai/sno-station — When Claude Code hits its usage limit, Codex picks the task up from the same memory. Sno Station puts Codex, Claude Code, Cursor, Hermes Agent and OpenClaw on one squad: they hand work to each other and review each othe",
+      "url": "https://github.com/sno-ai/sno-station",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-19T06:55:24Z",
+      "tldr": "Sno Station hands a task from Claude Code to Codex or Cursor, with the same memory, the moment you hit a usage limit.",
+      "whyItMatters": "An overnight run keeps going past a rate limit instead of stopping, and the agents also review each other's code.",
+      "category": "tooling",
+      "tags": [
+        "failover",
+        "multi-agent",
+        "continuity",
+        "code-review"
+      ],
+      "entities": [
+        "Sno Station"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Set up Sno Station locally and order your squad so Codex takes over from Claude Code on limit, not on crash.",
+      "score": 1033
+    },
+    {
+      "id": "gh-1453463323",
+      "title": "woodfishhhh/obituary — FileTomb (文件墓碑, formerly Obituary) — the trash bin & lifespan guard for AI coding agents. Files AI agents leave behind expire on their own; anything they delete stays restorable for 7 days.",
+      "url": "https://github.com/woodfishhhh/obituary",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-11T03:11:20Z",
+      "tldr": "FileTomb is a trash bin and lifespan guard for AI coding agents. Files an agent creates expire on their own. Files it deletes stay restorable for 7 days.",
+      "whyItMatters": "It gives you an undo safety net for unattended overnight runs, so a bad delete will not cost you the morning.",
+      "category": "technique",
+      "tags": [
+        "safety-net",
+        "unattended-agents",
+        "undo",
+        "hooks"
+      ],
+      "entities": [
+        "woodfishhhh"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone woodfishhhh/obituary. Wire it into your agent hooks before your next unattended run.",
+      "score": 180
+    },
+    {
+      "id": "hn-50890206",
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "url": "https://github.com/gnawbit/tabretake",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-14T14:10:09Z",
+      "tldr": "TabRetake re-records app demo videos from a JSON script, or a one-line prompt to Codex or Claude Code, using Playwright and FFmpeg instead of manual re-recording.",
+      "whyItMatters": "A reusable pattern for having an agent regenerate reviewable artifacts (demo videos, screenshots) on every change instead of doing it by hand.",
+      "category": "technique",
+      "tags": [
+        "playwright",
+        "ffmpeg",
+        "automation"
+      ],
+      "entities": [],
+      "models": [
+        "Codex",
+        "Claude Code"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone TabRetake and point it at your app's demo JSON, or tell Claude Code in one sentence to re-record it after a UI change.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50890206",
+      "score": 51
+    },
+    {
+      "id": "gh-1464393445",
+      "title": "infinitary-labs/infinitary-apps — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-19T16:28:22Z",
+      "tldr": "infinitary-apps is an open-source desktop AI agent studio. It ships an iPhone and iPad companion app.",
+      "whyItMatters": "It gives you a concrete way to check on or steer agents from a phone or tablet, away from your desk.",
+      "category": "tooling",
+      "tags": [
+        "remote-control",
+        "mobile-companion",
+        "agent-studio"
+      ],
+      "entities": [
+        "infinitary-labs"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Clone infinitary-labs/infinitary-apps. Pair the iPhone or iPad companion with one running agent.",
+      "score": 1389
+    },
+    {
+      "id": "gh-1374280231",
+      "title": "droidrun/mobilerun-agents — Local agent runtime for Mobilerun. Turn plain-language goals into actions on Android and iOS phones: run a fast decision model, a planner/executor, or macro replay with agent handoff. Runs on your machine; use it",
+      "url": "https://github.com/droidrun/mobilerun-agents",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-17T10:41:01Z",
+      "tldr": "Mobilerun ships a local agent runtime. It turns plain-language goals into actions on Android and iOS devices, for running and comparing phone agents.",
+      "whyItMatters": "You can script agent-driven checks against your own mobile app, instead of running manual QA passes.",
+      "category": "tooling",
+      "tags": [
+        "mobile",
+        "qa",
+        "agent-runtime",
+        "android-ios"
+      ],
+      "entities": [
+        "Mobilerun",
+        "droidrun"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Clone droidrun/mobilerun-agents. Point its planner at a build of your app for one scripted QA pass.",
+      "score": 486
+    },
+    {
+      "id": "gh-1432652736",
+      "title": "arxhr007/lxask — Offline Linux command assistant: a 1.5B model on your machine (About 1 GB disk, 1 GB RAM, no GPU, ~2 s per answer) that checks every command against the man pages and tldr. No cloud, no API key. Rust + llama.cpp. Optional o",
+      "url": "https://github.com/arxhr007/lxask",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-24T22:40:34Z",
+      "tldr": "lxask is an offline 1.5B-parameter CLI assistant that checks every Linux command against man pages before you run it, no GPU or cloud required.",
+      "whyItMatters": "A concrete example of a near-zero-cost local model (about 1GB RAM, Rust + llama.cpp) doing safety validation on commands, the same class of guardrail his agents need.",
+      "category": "technique",
+      "tags": [
+        "local-model",
+        "llama.cpp",
+        "safety"
+      ],
+      "entities": [
+        "arxhr007"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Clone arxhr007/lxask and run it locally to vet risky shell commands before your agent executes them.",
+      "score": 320
+    },
+    {
+      "id": "hn-50893397",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-14T17:25:06Z",
+      "tldr": "Grad is an open-source post-training stack that fine-tunes small open-weight models on your own logged LLM traces.",
+      "whyItMatters": "You can turn a repeated narrow subagent task into a cheap local model instead of paying frontier prices for it every time.",
+      "category": "tooling",
+      "tags": [
+        "post-training",
+        "cost",
+        "open-weight",
+        "distillation"
+      ],
+      "entities": [
+        "Grad"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Clone Grad, feed it traces from one repetitive subagent task, and compare the resulting small model against your current router tier.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50893397",
+      "score": 214
+    },
+    {
+      "id": "hn-50891904",
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-14T16:01:18Z",
+      "tldr": "A community LLM Memory Calculator tool estimates RAM/VRAM needed to run a given model locally.",
+      "whyItMatters": "Lets him check hardware fit before deciding which subagent work to route to a local model instead of paying API cost.",
+      "category": "technique",
+      "tags": [
+        "local-model",
+        "hardware",
+        "cost"
+      ],
+      "entities": [],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Run your candidate local models through the calculator before buying hardware or committing to a routing setup.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50891904",
+      "score": 148
+    },
+    {
+      "id": "rss-openai-penaicomindexmeetskydive",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "sourceKind": "lab",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "tldr": "OpenAI launches Skydive. It lets ChatGPT see and control your Mac screen from voice or typed instructions.",
+      "whyItMatters": "You get a voice-driven computer-use agent for Mac tasks, a new pattern for supervising an agent in real time.",
+      "category": "agentic",
+      "tags": [
+        "computer-use",
+        "voice-control",
+        "mac",
+        "agentic"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Turn on Skydive in ChatGPT. Test it on one real Mac task with voice instructions."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "c1",
+      "title": "Agents hand off work at a usage limit",
+      "summary": "Magpie pools the coding-plan subscriptions you already pay for and switches when one runs dry. Sno Station passes the task to Codex or Cursor with the same memory the moment you hit a limit. Both stop a rate limit from ending the run.",
+      "itemIds": [
+        "gh-1383809012",
+        "gh-1376838660"
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Guardrails against destructive unattended actions",
+      "summary": "Claude Code 2.1.347 now blocks rm from hitting your home folder or disk. FileTomb separately makes agent-deleted files restorable for 7 days and expires agent-created scratch files on its own. Both target the same 3am mistake.",
+      "itemIds": [
+        "rss-claude-code-changelog-ecomdocsenchangelog21347",
+        "gh-1453463323"
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Phone control over agents away from the desk",
+      "summary": "agentes-chat is a self-hosted Slack-alternative where you approve agent runs from channels and DMs. infinitary-apps ships the same idea as an iPhone and iPad companion to a desktop agent studio. Both move approvals off the desktop.",
+      "itemIds": [
+        "gh-1450794567",
+        "gh-1464393445"
+      ]
+    }
+  ],
+  "cost": {
+    "inputTokens": 16,
+    "outputTokens": 43018,
+    "usd": 0.8283,
+    "model": "claude-sonnet-5",
+    "calls": 6,
+    "billing": "subscription"
+  },
+  "contentVersion": 1
+}

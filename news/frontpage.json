@@ -1,794 +1,760 @@
 {
-  "generatedAt": "2026-12-14T22:43:47.763Z",
-  "contentVersion": 246,
+  "generatedAt": "2026-12-15T17:12:32.691Z",
+  "contentVersion": 247,
   "lanes": {
     "crypto": [
       {
-        "id": "crypto-26d0fcf7af",
-        "slug": "etherscan-discloses-server-breach-linked-to-microsoft-vulnerabilities",
+        "id": "crypto-8e414cac2e",
+        "slug": "redstone-securitize-test-post-quantum-signatures-for-tokenized-fund-da",
         "lane": "crypto",
-        "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-        "summary": "Etherscan disclosed that attackers exploited two Microsoft security flaws to breach some of its servers. The block explorer is one of the most widely used tools for viewing Ethereum transactions and wallet activity. Neither report specifies what data, if any, was taken.",
-        "whyItMatters": "Etherscan is a trusted reference point for verifying on-chain activity, so a breach of its servers raises concerns about data integrity and user trust.",
+        "title": "RedStone, Securitize Test Post-Quantum Signatures for Tokenized Fund Data on Ethereum",
+        "summary": "RedStone and Securitize are testing post-quantum signatures for data feeds tied to BlackRock's BUIDL fund and other tokenized funds on Ethereum. The test targets the oracle data that underpins these tokenized real-world assets. It is an early-stage trial, not a production rollout.",
+        "whyItMatters": "Tokenized funds depend on trusted data feeds, so quantum-resistant signatures protect that infrastructure as the asset class grows.",
         "whatToWatch": [
-          "Further disclosure on the scope of exposed data",
-          "Whether Etherscan confirms any user or API data was accessed",
-          "Patch status for the exploited Microsoft flaws"
+          "Results of the test",
+          "Timeline for any broader rollout",
+          "Whether other oracle providers adopt similar signatures"
         ],
         "questions": [
-          "What data, if any, did attackers actually access?",
-          "Were API keys or user account details exposed?"
+          "What is the timeline for production use?",
+          "Will other data providers follow with similar standards?"
         ],
         "sources": [
           {
-            "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-            "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-            "publisher": "Cointelegraph",
-            "publishedAt": "2026-12-14T20:08:57.000Z"
-          },
-          {
-            "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
-            "url": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+            "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+            "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
             "publisher": "The Block",
-            "publishedAt": "2026-12-14T10:24:52.000Z"
+            "publishedAt": "2026-12-15T13:35:02.000Z"
           }
         ],
-        "sourceCount": 2,
-        "publishedAt": "2026-12-14T10:24:52.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TX9FYYN64P6AMBG3Y7JB3Q/hi-top-hacks-so-far.png",
-        "badge": "Security",
-        "trendScore": 77,
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T13:35:02.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2247056224-e1797332932881.jpg",
+        "badge": "Infrastructure",
+        "trendScore": 68,
         "confidence": "medium"
       },
       {
-        "id": "crypto-a0932e6f92",
-        "slug": "bitcoin-bounces-off-its-lows-but-history-suggests-a-full-recovery-coul",
+        "id": "crypto-171d3490dc",
+        "slug": "vitalik-buterin-proposes-160-bit-security-target-to-make-ethereum-ai-p",
         "lane": "crypto",
-        "title": "Bitcoin bounces off its lows, but history suggests a full recovery could take months",
-        "summary": "Bitcoin has bounced from recent lows, but CoinDesk notes that past recoveries of this kind historically took months to play out. CryptoSlate reports bitcoin short positions have roughly tripled, though it points to two potential catalysts that could work against short sellers. Separately, a single bitcoin block processed 11,423 transactions, the most since 2015, while generating only $80 in fees.",
-        "whyItMatters": "A tripling of short interest and a slow-recovery pattern both suggest continued volatility rather than a quick return to prior highs.",
+        "title": "Vitalik Buterin Proposes 160-Bit Security Target to Make Ethereum 'AI-Proof'",
+        "summary": "Ethereum co-founder Vitalik Buterin proposed raising the network's security target to 160 bits. He argued Ethereum needs a stronger cryptographic margin as AI systems grow more capable. The proposal is an early suggestion, not an adopted upgrade.",
+        "whyItMatters": "Security-margin proposals from Ethereum's co-founder often shape the protocol roadmap years ahead, affecting wallets and addresses across the ecosystem.",
         "whatToWatch": [
-          "Whether the cited catalysts materialize and pressure short positions",
-          "How the fee market behaves if transaction volume stays high"
+          "Core developer discussion of the proposal",
+          "Whether a formal EIP follows",
+          "Pushback on migration costs for existing addresses"
         ],
         "questions": [
-          "What are the two catalysts CryptoSlate references?",
-          "Does the unusually low-fee, high-transaction block reflect a lasting fee-market shift?"
+          "What is the migration path for existing addresses?",
+          "How soon could this actually be implemented?"
         ],
         "sources": [
           {
-            "title": "Bitcoin shorts have tripled, but two catalysts could turn the tables on the bears",
-            "url": "https://cryptoslate.com/bitcoin-shorts-have-tripled-but-two-catalysts-could-turn-the-tables-on-the-bears/",
-            "publisher": "CryptoSlate",
-            "publishedAt": "2026-12-14T19:10:08.000Z"
+            "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+            "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+            "publisher": "The Block",
+            "publishedAt": "2026-12-15T07:20:59.000Z"
           },
           {
-            "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
-            "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
-            "publisher": "CoinDesk",
-            "publishedAt": "2026-12-14T15:09:46.000Z"
-          },
-          {
-            "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-            "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
-            "publisher": "CoinDesk",
-            "publishedAt": "2026-12-14T07:54:15.000Z"
+            "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+            "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+            "publisher": "Cointelegraph",
+            "publishedAt": "2026-12-15T05:38:11.000Z"
           }
         ],
         "sourceCount": 2,
-        "publishedAt": "2026-12-14T07:54:15.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/944363f4f174aa846c82fe3ee5a0bfb52091ae75-1920x1030.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-        "badge": "Analysis",
+        "publishedAt": "2026-12-15T05:38:11.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/getty-buterin-scaled-e1797318205728.jpg",
+        "badge": "Technical",
         "trendScore": 66,
         "confidence": "medium"
       },
       {
-        "id": "crypto-59666cd39b",
-        "slug": "uk-launches-inquiry-into-stablecoins-digital-pound-and-tokenization",
+        "id": "crypto-8ca008eca8",
+        "slug": "chainlink-expands-real-time-nyse-stock-and-etf-data-to-70-blockchains",
         "lane": "crypto",
-        "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-        "summary": "UK authorities have opened an inquiry covering stablecoins, a potential digital pound, and asset tokenization. Cointelegraph's report is the only source so far, and details on scope and process are limited.",
-        "whyItMatters": "UK policy on stablecoins and a digital pound could shape rules for issuers and exchanges operating in one of the largest financial markets in Europe.",
+        "title": "Chainlink Expands Real-Time NYSE Stock and ETF Data to 70+ Blockchains",
+        "summary": "Chainlink has extended its oracle network to deliver real-time NYSE stock and ETF price data across more than 70 blockchains. The expansion lets on-chain applications reference traditional equity prices directly. It builds on Chainlink's existing data-feed infrastructure already used across DeFi.",
+        "whyItMatters": "Reliable on-chain access to traditional market data is a building block for tokenized stocks, perps, and cross-asset DeFi products.",
         "whatToWatch": [
-          "Who is leading the inquiry and its submission deadline",
-          "Any early policy signals on stablecoin or digital pound design"
+          "Which protocols integrate the feeds first",
+          "Whether data accuracy holds up during high volatility"
         ],
         "questions": [
-          "Which body is running the inquiry, and what is its timeline?",
-          "How does this relate to the Bank of England's prior digital pound work?"
+          "How is the data sourced and verified for accuracy?"
         ],
         "sources": [
           {
-            "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-            "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-            "publisher": "Cointelegraph",
-            "publishedAt": "2026-12-14T13:00:03.000Z"
+            "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+            "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+            "publisher": "The Block",
+            "publishedAt": "2026-12-15T13:31:02.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T13:00:03.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T89CTWX5TX8K38KFX6R8BE/hi-a-list-of-most-prominent-fiat-backed-stablecoins-uk-2.jpg",
-        "badge": "Regulatory",
+        "publishedAt": "2026-12-15T13:31:02.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/nyse-scaled-e1797310558223.jpg",
+        "badge": "Infrastructure",
         "trendScore": 63,
         "confidence": "medium"
       },
       {
-        "id": "crypto-0bc796a8e9",
-        "slug": "strategy-s-5-billion-buyback-could-cut-strc-shares-in-circulation-by-h",
+        "id": "crypto-ac3b1d6da8",
+        "slug": "ethereum-staking-exit-queue-outpaces-entries-4-to-1-after-market-sello",
         "lane": "crypto",
-        "title": "Strategy's $5 billion buyback could cut STRC shares in circulation by half",
-        "summary": "Strategy, the bitcoin-holding company led by Michael Saylor, is running a $5 billion buyback program that CryptoSlate says could leave only about half of its original STRC preferred shares outstanding. The report is based on a single source with limited detail on timing.",
-        "whyItMatters": "Changes to Strategy's preferred-share structure affect the capital it can raise to keep buying bitcoin, a key driver of corporate bitcoin demand.",
+        "title": "Ethereum Staking Exit Queue Outpaces Entries 4-to-1 After Market Selloff",
+        "summary": "Ethereum's staking queue has shifted sharply toward exits, with validators leaving outnumbering those entering by more than four to one. The shift follows a broad market selloff. It suggests stakers are de-risking or need liquidity as prices fall.",
+        "whyItMatters": "A heavy exit queue signals stress in the staking market and can affect ETH's effective circulating supply and validator economics.",
         "whatToWatch": [
-          "The pace at which STRC shares are retired",
-          "Whether the buyback affects Strategy's bitcoin purchase cadence"
+          "Whether the exit-to-entry ratio normalizes",
+          "Further ETH price moves",
+          "Any change in staking yields"
         ],
         "questions": [
-          "What is driving the size of this buyback?",
-          "How does it change Strategy's overall leverage?"
+          "Is this driven mainly by large institutional stakers or broad retail exits?"
         ],
         "sources": [
           {
-            "title": "Strategy’s $5 billion buyback spree could leave half its original STRC shares in circulation",
-            "url": "https://cryptoslate.com/strategys-5-billion-buyback-spree-could-leave-half-its-original-strc-shares-in-circulation/",
-            "publisher": "CryptoSlate",
-            "publishedAt": "2026-12-14T21:20:06.000Z"
+            "title": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+            "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+            "publisher": "The Block",
+            "publishedAt": "2026-12-15T12:03:46.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T21:20:06.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/strategy-share-return-loop.webp",
-        "badge": "Corporate",
-        "trendScore": 61,
-        "confidence": "low"
+        "publishedAt": "2026-12-15T12:03:46.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238606977-scaled.jpg",
+        "badge": "Markets",
+        "trendScore": 62,
+        "confidence": "medium"
       },
       {
         "id": "crypto-6d7cc9b079",
         "slug": "bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-fro",
         "lane": "crypto",
-        "title": "Bitcoin's forced selling is over, says analyst who called the crash from $126,000",
-        "summary": "An analyst who previously predicted bitcoin's crash from $126,000 now says forced selling has ended, according to CoinDesk. The call comes as bitcoin snapped a nine-week losing streak with a near-3% gain. Cointelegraph also reports that holders moved $30 billion out of quantum-vulnerable addresses in the past week.",
-        "whyItMatters": "An end to forced selling would remove a major source of downward price pressure, while the quantum-vulnerable address migration points to growing security concerns among large holders.",
+        "title": "Bitcoin Slides to $44,000 as Equities Selloff and Tax-Loss Selling Combine",
+        "summary": "Bitcoin fell to around $44,000, pressured by a broader equities selloff and year-end tax-loss harvesting. One analyst who previously called the decline from $126,000 says the forced-selling phase of the move may now be over. The price remains well below its prior highs.",
+        "whyItMatters": "The drawdown shows crypto trading increasingly in step with risk assets, and year-end tax flows can amplify moves beyond fundamentals.",
         "whatToWatch": [
-          "Whether the losing-streak reversal holds in coming weeks",
-          "Continued movement of funds out of quantum-vulnerable addresses"
+          "Whether selling pressure eases after year-end",
+          "Direction of the broader equities market",
+          "Signs of a bitcoin price rebound"
         ],
         "questions": [
-          "What specifically counts as \"forced selling\" here—liquidations, margin calls, or something else?",
-          "What triggered the sudden focus on quantum-vulnerable addresses now?"
+          "Is the 'forced selling is over' call reliable, or just one analyst's view?"
         ],
         "sources": [
+          {
+            "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+            "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+            "publisher": "The Block",
+            "publishedAt": "2026-12-15T08:38:32.000Z"
+          },
           {
             "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
             "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
             "publisher": "CoinDesk",
             "publishedAt": "2026-12-14T06:29:54.000Z"
-          },
-          {
-            "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-            "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-            "publisher": "Cointelegraph",
-            "publishedAt": "2026-12-14T02:25:13.000Z"
-          },
-          {
-            "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-            "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-            "publisher": "Cointelegraph",
-            "publishedAt": "2026-12-14T00:02:43.000Z"
           }
         ],
         "sourceCount": 2,
-        "publishedAt": "2026-12-14T00:02:43.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/930abf9d2e281974b1e1d32960ddaec705148b13-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-        "badge": "Analysis",
+        "publishedAt": "2026-12-14T06:29:54.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1403389740-scaled.jpg",
+        "badge": "Markets",
+        "trendScore": 62,
+        "confidence": "medium"
+      },
+      {
+        "id": "crypto-af75840c1f",
+        "slug": "zama-brings-confidential-tokens-to-bnb-chain-targets-2027-mainnet-laun",
+        "lane": "crypto",
+        "title": "Zama Brings Confidential Tokens to BNB Chain, Targets 2027 Mainnet Launch",
+        "summary": "Zama, known for confidential computing technology on Ethereum, is expanding to BNB Chain with confidential token functionality. The company is targeting a mainnet launch in 2027. The move takes Zama beyond its original single-chain focus toward multi-chain privacy infrastructure.",
+        "whyItMatters": "On-chain privacy for tokens and transactions remains a gap in public blockchains, and multi-chain support could broaden adoption.",
+        "whatToWatch": [
+          "Progress toward the 2027 mainnet target",
+          "Any testnet milestones before launch",
+          "Other chains Zama may add"
+        ],
+        "questions": [
+          "What does 'confidential tokens' mean technically: full encryption or selective disclosure?"
+        ],
+        "sources": [
+          {
+            "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
+            "url": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+            "publisher": "The Block",
+            "publishedAt": "2026-12-15T11:05:02.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T11:05:02.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2122332814.jpg",
+        "badge": "Technical",
         "trendScore": 61,
         "confidence": "medium"
       },
       {
-        "id": "crypto-22576def75",
-        "slug": "us-disrupts-akira-ransomware-network-after-3m-usdt-seizure",
+        "id": "crypto-45aecc9388",
+        "slug": "share-of-bitcoin-supply-held-at-a-loss-hits-11-year-high",
         "lane": "crypto",
-        "title": "US disrupts Akira ransomware network after $3M USDT seizure",
-        "summary": "US authorities disrupted the Akira ransomware network following the seizure of $3 million in USDT linked to the group, per Cointelegraph. The report does not specify how the funds were tracked or which platform held them.",
-        "whyItMatters": "The action shows law enforcement increasingly using stablecoin transaction tracing to disrupt ransomware operations, a recurring theme in crypto's illicit-finance scrutiny.",
+        "title": "Share of Bitcoin Supply Held at a Loss Hits 11-Year High",
+        "summary": "The share of bitcoin's circulating supply sitting at an unrealized loss has reached its highest level in 11 years, per on-chain data. The metric rose as bitcoin erased what would have been its first weekly gain since October. It shows how deep and prolonged the recent drawdown has been for holders.",
+        "whyItMatters": "A high share of supply underwater has historically coincided with capitulation phases and can signal shifting investor sentiment.",
         "whatToWatch": [
-          "Any follow-up arrests or indictments tied to the network",
-          "Additional seizures connected to the same group"
+          "Whether the metric keeps climbing",
+          "Any stabilization in bitcoin's price"
         ],
         "questions": [
-          "Which exchange or platform held the seized USDT?",
-          "How much of Akira's total funds remain unrecovered?"
+          "How does this level compare with prior cycle bottoms?"
         ],
         "sources": [
           {
-            "title": "US disrupts Akira ransomware network following $3M USDT seizure",
-            "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-            "publisher": "Cointelegraph",
-            "publishedAt": "2026-12-14T21:27:06.000Z"
+            "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+            "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+            "publisher": "The Block",
+            "publishedAt": "2026-12-15T16:05:02.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T21:27:06.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V2D95A1XHZEEPNNJPMX02J/hi-china-exit-scam-1.png",
-        "badge": "Enforcement",
+        "publishedAt": "2026-12-15T16:05:02.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1472939339-e1797349355177.jpg",
+        "badge": "Analysis",
         "trendScore": 60,
         "confidence": "medium"
       },
       {
-        "id": "crypto-d7b2dbfda5",
-        "slug": "massachusetts-top-court-reopens-door-for-state-to-halt-kalshi-sports-c",
+        "id": "crypto-af9d977c7d",
+        "slug": "buterin-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
         "lane": "crypto",
-        "title": "Massachusetts' top court reopens door for state to halt Kalshi sports contracts",
-        "summary": "Massachusetts' highest court issued a ruling that upholds, or reopens, the state's ability to block Kalshi's sports-related prediction contracts, according to Cointelegraph and CoinDesk. The case touches on the broader fight over whether federally regulated event contracts can override state gambling law.",
-        "whyItMatters": "Prediction markets like Kalshi increasingly overlap with crypto trading platforms, and this ruling could influence how other states handle similar federal-versus-state disputes.",
+        "title": "Buterin: Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+        "summary": "Vitalik Buterin said Ethereum should raise its cryptographic security target to 160 bits. He cited concerns that advancing AI could eventually threaten current encryption assumptions. The proposal is a suggestion at this stage, not a formal upgrade.",
+        "whyItMatters": "Buterin's technical proposals often set the direction for Ethereum's long-term roadmap, including wallet and protocol design.",
         "whatToWatch": [
-          "Whether Kalshi appeals the ruling further",
-          "How other states react or file similar challenges"
+          "Developer community reaction to the proposal",
+          "Whether a formal upgrade proposal follows"
         ],
         "questions": [
-          "Will Kalshi take this to federal court?",
-          "Does this ruling set a precedent other states are likely to follow?"
+          "How urgent is the AI-related threat he describes, and over what timeframe?"
         ],
         "sources": [
           {
-            "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-            "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-            "publisher": "Cointelegraph",
-            "publishedAt": "2026-12-14T22:29:25.000Z"
-          },
+            "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+            "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+            "publisher": "Decrypt",
+            "publishedAt": "2026-12-15T11:50:46.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T11:50:46.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png@png",
+        "badge": "Technical",
+        "trendScore": 58,
+        "confidence": "low"
+      },
+      {
+        "id": "crypto-2f8ebe6327",
+        "slug": "gemini-says-it-may-sell-bitcoin-to-cover-redemptions-on-proposed-yield",
+        "lane": "crypto",
+        "title": "Gemini Says It May Sell Bitcoin to Cover Redemptions on Proposed Yield Product",
+        "summary": "Gemini disclosed it may need to sell bitcoin holdings to meet redemption requests on a proposed $50 million retail yield product. The disclosure flags a potential liquidity risk built into the product's structure. Full terms and the product's current status were not detailed.",
+        "whyItMatters": "Redemption mechanics that rely on selling underlying crypto can create forced-selling pressure and expose risks in retail yield products.",
+        "whatToWatch": [
+          "Whether the product launches as proposed",
+          "Any regulatory review of the structure",
+          "Redemption activity once the product is live"
+        ],
+        "questions": [
+          "What are the product's specific terms?",
+          "How large is the redemption risk in practice?"
+        ],
+        "sources": [
           {
-            "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
-            "url": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
+            "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+            "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
             "publisher": "CoinDesk",
-            "publishedAt": "2026-12-14T16:45:07.000Z"
+            "publishedAt": "2026-12-15T17:03:53.000Z"
           }
         ],
-        "sourceCount": 2,
-        "publishedAt": "2026-12-14T16:45:07.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg",
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T17:03:53.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/f93a68faff56e9b07fbb81cf8ad37ba84d47c186-4920x2768.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
         "badge": "Regulatory",
-        "trendScore": 59,
+        "trendScore": 56,
         "confidence": "medium"
       },
       {
-        "id": "crypto-dfccc09979",
-        "slug": "trezor-says-more-customer-data-has-been-exposed",
+        "id": "crypto-c737483ac0",
+        "slug": "coinbase-launches-us-stock-perpetual-futures-with-57-listings",
         "lane": "crypto",
-        "title": "Trezor says more customer data has been exposed",
-        "summary": "Bitcoin wallet maker Trezor disclosed that additional customer data has been exposed, according to Decrypt. The report gives limited detail on the cause or scale of this latest exposure.",
-        "whyItMatters": "Hardware wallet makers hold sensitive customer information, and repeated exposures raise phishing and privacy risks for self-custody users.",
+        "title": "Coinbase Launches US Stock Perpetual Futures With 57 Listings",
+        "summary": "Coinbase has launched perpetual futures on individual US stocks, including JPMorgan, Visa, and Tesla, with 57 listings at launch. The product gives traders leveraged, derivative exposure to equities through Coinbase's platform. It extends the exchange's push into derivative and tokenized equity products.",
+        "whyItMatters": "Stock perps on a major crypto exchange blur the line between crypto and traditional equity trading and raise new regulatory questions.",
         "whatToWatch": [
-          "Trezor's full disclosure of what data was exposed",
-          "Whether affected customers are notified directly"
+          "Regulatory response to the launch",
+          "Trading volumes on the new listings",
+          "Whether more stocks get added"
         ],
         "questions": [
-          "What caused this latest exposure?",
-          "Is it connected to a previous Trezor data incident?"
+          "What regulatory framework governs these US stock perps?"
         ],
         "sources": [
           {
-            "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-            "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-            "publisher": "Decrypt",
-            "publishedAt": "2026-12-14T17:46:03.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T17:46:03.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/trezor-safe-7-decrypt-style-gID_7.jpg@png",
-        "badge": "Security",
-        "trendScore": 58,
-        "confidence": "low"
-      },
-      {
-        "id": "crypto-67a160de10",
-        "slug": "strategy-buys-another-500-bitcoin-for-24-million-as-btc-snaps-losing-s",
-        "lane": "crypto",
-        "title": "Strategy buys another 500 bitcoin for $24 million as BTC snaps losing streak",
-        "summary": "Michael Saylor's Strategy acquired another 500 bitcoin for about $24 million, according to The Block. The purchase came as bitcoin ended a nine-week losing streak.",
-        "whyItMatters": "Continued accumulation shows Strategy holding to its bitcoin strategy despite a rough recent stretch for the asset, a signal watched as a gauge of corporate treasury demand.",
-        "whatToWatch": [
-          "Strategy's next disclosed purchase and its running total holdings",
-          "Whether bitcoin's price trend continues to improve"
-        ],
-        "questions": [
-          "Will Strategy's purchase pace pick back up from recent levels?"
-        ],
-        "sources": [
-          {
-            "title": "‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
-            "url": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
+            "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+            "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
             "publisher": "The Block",
-            "publishedAt": "2026-12-14T13:08:05.000Z"
+            "publishedAt": "2026-12-15T16:00:00.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T13:08:05.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302328486-scaled.jpg",
-        "badge": "Corporate",
-        "trendScore": 58,
+        "publishedAt": "2026-12-15T16:00:00.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2249757135-scaled.jpg",
+        "badge": "Product",
+        "trendScore": 55,
         "confidence": "medium"
       },
       {
-        "id": "crypto-7724dc0831",
-        "slug": "influencer-s-plan-to-unmask-satoshi-nakamoto-falls-through",
+        "id": "crypto-b2215f42b7",
+        "slug": "bitcoin-fell-below-44-000-while-options-on-blackrock-s-bitcoin-etf-wer",
         "lane": "crypto",
-        "title": "Influencer's plan to 'unmask' Satoshi Nakamoto falls through",
-        "summary": "An influencer known as Clavicular, associated with \"looksmaxxing\" content, had reportedly planned to reveal the identity of bitcoin creator Satoshi Nakamoto, but Decrypt reports the reveal did not happen. Details on what was planned or why it fell apart are thin.",
-        "whyItMatters": "Satoshi's identity remains one of crypto's enduring open questions, and claims like this one recur periodically without verified evidence.",
+        "title": "Bitcoin Fell Below $44,000 While Options on BlackRock's Bitcoin ETF Were Closed",
+        "summary": "Bitcoin dropped below $44,000 during a window when Nasdaq's options market for BlackRock's spot bitcoin ETF was closed. The timing meant some traders could not hedge or react to the move through that venue. It adds to a volatile stretch for bitcoin this week.",
+        "whyItMatters": "Gaps in derivatives market availability during sharp price moves can amplify volatility and complicate risk management for ETF-linked traders.",
         "whatToWatch": [
-          "Whether any follow-up claim or evidence surfaces"
+          "Options market hours going forward",
+          "Whether this gap recurs during volatile sessions"
         ],
         "questions": [
-          "What stopped the planned reveal?",
-          "Was there any actual evidence behind the claim?"
+          "Why were the options closed at that time, and could that be avoided?"
         ],
         "sources": [
           {
-            "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-            "url": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-            "publisher": "Decrypt",
-            "publishedAt": "2026-12-14T22:36:03.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T22:36:03.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/Homem-Pensativo-em-Estilo-Pop-Art-gID_7.png@png",
-        "trendScore": 57,
-        "confidence": "low"
-      },
-      {
-        "id": "crypto-0913dc9073",
-        "slug": "what-happens-to-your-kyc-passport-photo-after-you-move-bitcoin-off-an-",
-        "lane": "crypto",
-        "title": "What happens to your KYC passport photo after you move bitcoin off an exchange?",
-        "summary": "CryptoSlate examines a common question for crypto users: once someone withdraws bitcoin from an exchange, what happens to the passport images and other identity documents collected during KYC onboarding. The piece looks at how exchanges handle retention of that data, though specifics on policy and duration are limited in the single source.",
-        "whyItMatters": "Mandatory KYC leaves sensitive identity documents with exchanges indefinitely, a growing privacy concern as more users move toward self-custody.",
-        "whatToWatch": [
-          "Any regulatory guidance on exchange data retention limits",
-          "Exchange policy changes on deleting KYC documents"
-        ],
-        "questions": [
-          "How long do exchanges typically retain KYC documents?",
-          "Do any regulations require deletion after account closure?"
-        ],
-        "sources": [
-          {
-            "title": "If I move my Bitcoin off an exchange what happens to the photos of my passport used for KYC?",
-            "url": "https://cryptoslate.com/i-can-move-my-bitcoin-off-an-exchange-who-still-has-a-copy-of-my-passport/",
+            "title": "Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed",
+            "url": "https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/",
             "publisher": "CryptoSlate",
-            "publishedAt": "2026-12-14T22:20:12.000Z"
+            "publishedAt": "2026-12-15T15:00:10.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T22:20:12.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-passport-kyc-exchange.webp",
-        "badge": "Explainer",
-        "trendScore": 57,
+        "publishedAt": "2026-12-15T15:00:10.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-options-night-shutter.webp",
+        "badge": "Markets",
+        "trendScore": 55,
         "confidence": "low"
       },
       {
-        "id": "crypto-dd8cd9bc2b",
-        "slug": "drift-s-150-million-recovery-plan-collapses-as-successor-exchange-shut",
+        "id": "crypto-ec6f7954df",
+        "slug": "bank-of-england-keeps-40-billion-cap-in-final-uk-stablecoin-rules",
         "lane": "crypto",
-        "title": "Drift's $150 million recovery plan collapses as successor exchange shuts down",
-        "summary": "A $150 million recovery plan tied to Drift has fallen apart after the exchange meant to carry it out shut down, according to Cointelegraph. The single source does not detail what the original incident was or who is affected.",
-        "whyItMatters": "The collapse is a setback for anyone relying on the plan to recover funds, and it highlights the risk of depending on a single successor platform to execute a recovery.",
+        "title": "Bank of England Keeps £40 Billion Cap in Final UK Stablecoin Rules",
+        "summary": "The Bank of England has finalized its UK stablecoin framework and kept the proposed £40 billion cap. The cap limits how much individual stablecoin issuers can hold or issue under the new regime. The decision gives regulatory certainty to issuers operating in the UK.",
+        "whyItMatters": "The cap shapes how large stablecoin issuers can scale in the UK and signals the Bank's cautious stance on systemic risk.",
         "whatToWatch": [
-          "Whether an alternative recovery path is proposed",
-          "Response from affected users or creditors"
+          "Issuer responses to the final rules",
+          "The implementation timeline",
+          "How the UK cap compares with EU and US stablecoin rules"
         ],
         "questions": [
-          "Why did the successor exchange shut down?",
-          "What recourse, if any, remains for those owed funds?"
+          "Which issuers are most affected by the cap?",
+          "How will they adjust their UK operations?"
         ],
         "sources": [
           {
-            "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-            "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-            "publisher": "Cointelegraph",
-            "publishedAt": "2026-12-14T18:18:19.000Z"
+            "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+            "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+            "publisher": "The Block",
+            "publishedAt": "2026-12-15T15:10:47.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T18:18:19.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TKQBJ2KWSEVWP3KHXG2MJC/hi-who-will-launch-altcoins-futures-not-cme-nft.png",
-        "badge": "Incident",
-        "trendScore": 57,
+        "publishedAt": "2026-12-15T15:10:47.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2287611511-scaled.jpg",
+        "badge": "Regulatory",
+        "trendScore": 54,
         "confidence": "medium"
       }
     ],
     "markets": [
       {
-        "id": "markets-9c11de0989",
-        "slug": "stock-market-selloff-nears-a-critical-breaking-point-analysts-warn",
+        "id": "markets-424beffce4",
+        "slug": "pfizer-s-80-billion-deal-spree-leads-to-a-soft-2027-forecast",
         "lane": "markets",
-        "title": "Stock-market selloff nears a critical breaking point, analysts warn",
-        "summary": "Analysts say the current stock-market selloff is approaching a critical breaking point. They see few signs of an imminent rebound. The warning adds to a string of cautious notes about the market's direction.",
-        "whyItMatters": "A reader tracking this market needs to know if stocks are near a bottom or if more losses are ahead.",
+        "title": "Pfizer's $80 billion deal spree leads to a soft 2027 forecast",
+        "summary": "Pfizer issued a weak outlook for 2027. The company expects a $5 billion hit from patent expirations on older drugs. The soft forecast comes after Pfizer spent about $80 billion on deals to find its next blockbuster.",
+        "whyItMatters": "Investors want proof that Pfizer's heavy deal spending will produce new revenue before older drugs lose patent protection.",
         "whatToWatch": [
-          "Watch for a change in analyst sentiment",
-          "Watch key technical support levels",
-          "Watch trading volume for signs of capitulation"
+          "Pfizer's full 2027 guidance and how shares react",
+          "Progress on new drugs from recent Pfizer acquisitions",
+          "Which Pfizer products face patent losses first"
         ],
         "questions": [
-          "What specific signal would mark the breaking point?",
-          "Which sectors are most at risk if the selloff continues?"
+          "Which of Pfizer's $80 billion in deals will offset the coming patent losses?"
         ],
         "sources": [
           {
-            "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-            "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+            "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+            "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
             "publisher": "MarketWatch Top Stories",
-            "publishedAt": "2026-12-14T21:52:00.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T21:52:00.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://images.mktw.net/im-66911073",
-        "badge": "Analysis",
-        "trendScore": 65,
-        "confidence": "medium"
-      },
-      {
-        "id": "markets-9b5e180696",
-        "slug": "oracle-beats-earnings-estimates-as-cloud-revenue-jumps-80",
-        "lane": "markets",
-        "title": "Oracle beats earnings estimates as cloud revenue jumps 80%",
-        "summary": "Oracle beat Wall Street's earnings and guidance expectations. Cloud revenue grew 80% in the quarter. The company also announced new cloud deals, and its shares jumped in response.",
-        "whyItMatters": "Strong Oracle cloud growth signals continued demand for AI and cloud infrastructure, a key theme for tech investors.",
-        "whatToWatch": [
-          "Watch for details on the new cloud deals",
-          "Watch Oracle's capital-spending plans next quarter",
-          "Watch how rivals AWS, Azure, and Google Cloud respond"
-        ],
-        "questions": [
-          "Can Oracle sustain an 80% cloud growth rate?",
-          "How much of the growth comes from AI-related contracts?"
-        ],
-        "sources": [
-          {
-            "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-            "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-            "publisher": "CNBC Markets",
-            "publishedAt": "2026-12-14T22:31:57.000Z"
+            "publishedAt": "2026-12-15T16:43:00.000Z"
           },
           {
-            "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-            "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
-            "publisher": "MarketWatch Top Stories",
-            "publishedAt": "2026-12-14T21:30:00.000Z"
+            "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+            "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+            "publisher": "CNBC Markets",
+            "publishedAt": "2026-12-15T15:45:20.000Z"
           }
         ],
         "sourceCount": 2,
-        "publishedAt": "2026-12-14T21:30:00.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://images.mktw.net/im-49193114",
+        "publishedAt": "2026-12-15T15:45:20.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://images.mktw.net/im-66520235",
         "badge": "Earnings",
         "trendScore": 64,
         "confidence": "medium"
       },
       {
-        "id": "markets-73173dea97",
-        "slug": "failed-stroke-prevention-drug-trial-shakes-biopharma-stocks",
+        "id": "markets-b40846b337",
+        "slug": "10-year-treasury-yield-rises-after-hot-core-producer-prices",
         "lane": "markets",
-        "title": "Failed stroke-prevention drug trial shakes biopharma stocks",
-        "summary": "A stroke-prevention drug failed in trials. The failure was called \"stunning\" and it hit several biopharma stocks. Investors are now reassessing related companies' pipelines.",
-        "whyItMatters": "A single trial failure can drag down an entire biopharma sub-sector, so a reader with exposure should take note.",
+        "title": "10-year Treasury yield rises after hot core producer prices",
+        "summary": "The 10-year Treasury yield ticked higher after November's core producer price index came in higher than expected. Bond markets moved quickly on the data. The reading adds to questions about the pace of inflation.",
+        "whyItMatters": "Treasury yields set borrowing costs across the economy, so a hotter inflation reading can push up rates on mortgages and other loans and pressure stock valuations.",
         "whatToWatch": [
-          "Watch for which companies face the biggest stock hits",
-          "Watch for any regulatory follow-up",
-          "Watch whether the sell-off spreads to other biopharma names"
+          "The next consumer price index report for confirmation of the trend",
+          "Fed officials' comments on the producer price data"
         ],
         "questions": [
-          "Which drug and company failed the trial?",
-          "How many stocks are affected, and by how much?"
+          "Will the core PPI strength show up in consumer prices too?"
         ],
         "sources": [
           {
-            "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
-            "url": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
-            "publisher": "MarketWatch Top Stories",
-            "publishedAt": "2026-12-14T21:13:00.000Z"
+            "title": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
+            "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+            "publisher": "CNBC Markets",
+            "publishedAt": "2026-12-15T14:30:21.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T21:13:00.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://images.mktw.net/im-90514584",
-        "badge": "Biotech",
-        "trendScore": 60,
+        "publishedAt": "2026-12-15T14:30:21.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108312527-17798923302026-05-27t143006z_1015615798_rc2phlagzktl_rtrmadp_0_usa-stocks.jpeg?v=1779892354&w=1920&h=1080",
+        "trendScore": 64,
         "confidence": "medium"
       },
       {
-        "id": "markets-142736f52d",
-        "slug": "st-louis-fed-s-musalem-says-a-few-more-rate-hikes-may-be-needed",
+        "id": "markets-6aacfa2527",
+        "slug": "sweden-s-omx-stockholm-30-falls-1-35-at-the-close",
         "lane": "markets",
-        "title": "St. Louis Fed's Musalem says a few more rate hikes may be needed",
-        "summary": "St. Louis Fed President Alberto Musalem said the Fed may need a few more rate hikes to control inflation. His comments add to the debate over how much further the Fed will tighten.",
-        "whyItMatters": "The Fed's rate path drives bond yields and equity valuations, so any hawkish signal moves markets.",
+        "title": "Sweden's OMX Stockholm 30 falls 1.35% at the close",
+        "summary": "Swedish stocks fell at the close of trading. The OMX Stockholm 30 index dropped 1.35% on the day. The report did not give a specific cause for the decline.",
+        "whyItMatters": "Moves in European benchmarks like Stockholm's offer a read on broader risk appetite among global investors.",
         "whatToWatch": [
-          "Watch other Fed officials' comments for agreement or pushback",
-          "Watch upcoming inflation data",
-          "Watch the next FOMC meeting for a decision"
+          "Whether the decline continues into the next session"
         ],
         "questions": [
-          "How many hikes does Musalem have in mind, and over what period?",
-          "Do other FOMC members share his view?"
+          "What drove the drop in Swedish stocks?"
         ],
         "sources": [
           {
-            "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-            "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-            "publisher": "CNBC Markets",
-            "publishedAt": "2026-12-14T14:31:33.000Z"
+            "title": "Sweden stocks lower at close of trade; OMX Stockholm 30 down 1.35%",
+            "url": "https://www.investing.com/news/stock-market-news/sweden-stocks-lower-at-close-of-trade-omx-stockholm-30-down-135-5087972",
+            "publisher": "Investing.com",
+            "publishedAt": "2026-12-16T01:00:30.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T14:31:33.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108570163-1797258588060-25_58-Alberto_Musalem_SQUAWK_BOX_261214-y130mxf.jpg?v=1797258704&w=1920&h=1080",
-        "badge": "Fed",
+        "publishedAt": "2026-12-16T01:00:30.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://content-media.investing.com/news/Sweden_800x533_L_1629201651.jpg",
+        "trendScore": 62,
+        "confidence": "low"
+      },
+      {
+        "id": "markets-9b39dadea7",
+        "slug": "australia-s-central-bank-sells-almost-half-its-gold-reserves-as-the-do",
+        "lane": "markets",
+        "title": "Australia's central bank sells almost half its gold reserves as the dollar strengthens",
+        "summary": "The Reserve Bank of Australia sold close to half of its gold reserves. A strong U.S. dollar weighed on gold's appeal as a reserve asset. The sale marks a significant shift in the central bank's reserve holdings.",
+        "whyItMatters": "Large central bank gold sales signal how major holders view currency risk and reserve strategy during a period of dollar strength.",
+        "whatToWatch": [
+          "Whether other central banks make similar reserve adjustments",
+          "Gold prices' reaction to large sovereign sales"
+        ],
+        "questions": [
+          "What assets will the Reserve Bank hold in place of the gold it sold?"
+        ],
+        "sources": [
+          {
+            "title": "Australian regulators urge financial firms to bolster cyber defences as attacks mount",
+            "url": "https://www.investing.com/news/stock-market-news/australian-regulators-urge-financial-firms-to-bolster-cyber-defences-as-attacks-mount-5086330",
+            "publisher": "Investing.com",
+            "publishedAt": "2026-12-16T00:54:46.000Z"
+          },
+          {
+            "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+            "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+            "publisher": "CNBC Markets",
+            "publishedAt": "2026-12-15T12:45:08.000Z"
+          }
+        ],
+        "sourceCount": 2,
+        "publishedAt": "2026-12-15T12:45:08.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE09C_L.jpg",
         "trendScore": 59,
         "confidence": "medium"
       },
       {
-        "id": "markets-75483e82e2",
-        "slug": "why-this-stock-market-correction-still-hasn-t-hit-bottom",
+        "id": "markets-a912cc8063",
+        "slug": "canada-s-inflation-cools-to-2-4-raising-odds-of-a-rate-pause",
         "lane": "markets",
-        "title": "Why this stock-market correction still hasn't hit bottom",
-        "summary": "A new analysis argues the current stock-market correction has further to fall. It finds few signs of the capitulation that usually marks a bottom.",
-        "whyItMatters": "Investors deciding whether to buy the dip need a read on whether the worst is over.",
+        "title": "Canada's inflation cools to 2.4%, raising odds of a rate pause",
+        "summary": "Canada's annual inflation rate slowed to 2.4%. The cooler reading raises the odds that the Bank of Canada pauses further rate hikes, at least for now. The data give policymakers more room before their next move.",
+        "whyItMatters": "The inflation path shapes Canadian borrowing costs and the loonie, and offers a read on how rate cycles are evolving across North America.",
         "whatToWatch": [
-          "Watch for signs of investor capitulation",
-          "Watch upcoming Fed commentary",
-          "Watch how corporate earnings hold up into year-end"
+          "The Bank of Canada's next rate decision",
+          "Whether inflation keeps cooling in coming months"
         ],
         "questions": [
-          "What would count as the bottom by this analysis's own measure?"
+          "Could inflation reaccelerate and force the Bank of Canada to resume hikes?"
         ],
         "sources": [
           {
-            "title": "Why this stock-market correction still hasn’t hit bottom",
-            "url": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
-            "publisher": "MarketWatch Top Stories",
-            "publishedAt": "2026-12-14T21:59:00.000Z"
+            "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+            "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+            "publisher": "CNBC Markets",
+            "publishedAt": "2026-12-15T13:43:57.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T21:59:00.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://images.mktw.net/im-32521715",
+        "publishedAt": "2026-12-15T13:43:57.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108570781-1797332647165-gettyimages-2301881578-CANADA_BOC.jpeg?v=1797332703&w=1920&h=1080",
+        "trendScore": 58,
+        "confidence": "medium"
+      },
+      {
+        "id": "markets-9b7fdb3852",
+        "slug": "lakers-accuse-charter-of-possible-theft-as-it-threatens-to-end-tv-deal",
+        "lane": "markets",
+        "title": "Lakers accuse Charter of possible 'theft' as it threatens to end TV deal",
+        "summary": "The Los Angeles Lakers sent a letter accusing Charter Communications of possible theft. The accusation follows Charter's threat to shut down its TV deal with the team. CNBC reviewed the letter.",
+        "whyItMatters": "Carriage disputes between pay-TV operators and sports teams affect Charter's subscriber revenue and teams' media rights income, a closely watched part of media economics.",
+        "whatToWatch": [
+          "Whether the TV deal is shut down or renegotiated",
+          "Any formal response from Charter to the Lakers' letter"
+        ],
+        "questions": [
+          "What specifically does the Lakers' letter allege Charter did?"
+        ],
+        "sources": [
+          {
+            "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
+            "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
+            "publisher": "CNBC Markets",
+            "publishedAt": "2026-12-15T16:53:22.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T16:53:22.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108570972-1797346889682-gettyimages-2303430572-1576970-sp-nba-cup-lakers-trail-blazers-10-gmf.jpeg?v=1797346956&w=1920&h=1080",
+        "badge": "Breaking",
+        "trendScore": 56,
+        "confidence": "medium"
+      },
+      {
+        "id": "markets-18aca20dd0",
+        "slug": "cramer-says-nvidia-must-act-after-the-stock-hits-a-1-year-low",
+        "lane": "markets",
+        "title": "Cramer says Nvidia must act after the stock hits a 1-year low",
+        "summary": "Nvidia shares fell to a one-year low. Jim Cramer laid out what he thinks the company needs to do in response, according to CNBC. The comments come as investors reassess the chipmaker's run.",
+        "whyItMatters": "Nvidia is a bellwether for the AI trade, so a one-year low and prominent commentary on it will shape how investors read sentiment across chip stocks.",
+        "whatToWatch": [
+          "Nvidia's response and any public statements following the decline",
+          "Whether the stock stabilizes or falls further"
+        ],
+        "questions": [
+          "What drove Nvidia down to a one-year low?",
+          "What exactly does Cramer say Nvidia should do now?"
+        ],
+        "sources": [
+          {
+            "title": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
+            "url": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html",
+            "publisher": "CNBC Markets",
+            "publishedAt": "2026-12-15T16:49:18.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T16:49:18.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108565063-1796422733490-gettyimages-2307622710-nvidia_banking_TW_028_120326.jpeg?v=1796768857&w=1920&h=1080",
+        "badge": "Analysis",
+        "trendScore": 56,
+        "confidence": "medium"
+      },
+      {
+        "id": "markets-52bc2d807e",
+        "slug": "wholesale-prices-fell-0-1-in-november-but-core-prices-rose-0-4",
+        "lane": "markets",
+        "title": "Wholesale prices fell 0.1% in November, but core prices rose 0.4%",
+        "summary": "The producer price index fell 0.1% overall in November. Core prices, which exclude food and energy, rose 0.4% in the same month. The mixed report shows underlying inflation pressure even as the headline figure eased.",
+        "whyItMatters": "Producer prices feed into the Fed's inflation outlook and shape expectations for consumer prices and the path of interest rates.",
+        "whatToWatch": [
+          "The upcoming consumer price index release",
+          "Fed commentary on inflation ahead of its next meeting"
+        ],
+        "questions": [
+          "Will the core producer price strength carry over into consumer prices?"
+        ],
+        "sources": [
+          {
+            "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+            "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+            "publisher": "CNBC Markets",
+            "publishedAt": "2026-12-15T15:45:12.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T15:45:12.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108271207-1772224948785-gettyimages-2263925271-anotherday188758885_us001rot.jpeg?v=1776171767&w=1920&h=1080",
+        "trendScore": 55,
+        "confidence": "medium"
+      },
+      {
+        "id": "markets-cccefa613d",
+        "slug": "analyst-names-broadcom-top-chip-pick-as-anthropic-and-openai-spending-",
+        "lane": "markets",
+        "title": "Analyst names Broadcom top chip pick as Anthropic and OpenAI spending surges",
+        "summary": "An analyst named Broadcom as a top pick among chip stocks. The call cites enormous spending by AI developers Anthropic and OpenAI. It points to Broadcom's exposure to custom AI chip demand.",
+        "whyItMatters": "Broadcom's position in custom AI chips makes it a direct beneficiary of heavy capital spending by leading AI labs, a key theme for the broader AI trade.",
+        "whatToWatch": [
+          "Broadcom's next earnings report for AI-related revenue detail",
+          "Further analyst calls on AI infrastructure spending"
+        ],
+        "questions": [
+          "How much of Broadcom's order backlog ties directly to Anthropic and OpenAI?"
+        ],
+        "sources": [
+          {
+            "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+            "url": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
+            "publisher": "MarketWatch Top Stories",
+            "publishedAt": "2026-12-15T15:28:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T15:28:00.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://images.mktw.net/im-35353496",
         "badge": "Analysis",
         "trendScore": 55,
         "confidence": "medium"
       },
       {
-        "id": "markets-51d4a9521c",
-        "slug": "boeing-s-turnaround-hits-turbulence-over-an-engine-fix",
+        "id": "markets-b5b72b6bc9",
+        "slug": "oracle-s-earnings-beat-seen-as-good-news-for-the-ai-trade",
         "lane": "markets",
-        "title": "Boeing's turnaround hits turbulence over an engine fix",
-        "summary": "Boeing's recovery plan is running into trouble. An engine fix now threatens the company's planned ramp-up in cash flow.",
-        "whyItMatters": "Boeing is a bellwether industrial stock, and its cash-flow recovery is central to its debt-reduction plans.",
+        "title": "Oracle's earnings beat seen as good news for the AI trade",
+        "summary": "Oracle topped earnings expectations. Commentators say the beat could support broader confidence in the AI trade. The result comes as markets look for proof that AI-related spending is paying off.",
+        "whyItMatters": "Oracle's cloud infrastructure business is tied closely to AI workload demand, making its results a read on how durable AI spending really is.",
         "whatToWatch": [
-          "Watch for a timeline on the engine fix",
-          "Watch for any update to delivery or cash-flow guidance",
-          "Watch the stock's reaction in coming sessions"
+          "Oracle's cloud revenue growth in coming quarters",
+          "Other software and cloud companies' earnings for similar AI-driven trends"
         ],
         "questions": [
-          "Which engine or aircraft program is affected?",
-          "How large is the expected cash-flow hit?"
+          "How much of Oracle's beat came specifically from AI-related cloud demand?"
         ],
         "sources": [
           {
-            "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
-            "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
+            "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+            "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
             "publisher": "MarketWatch Top Stories",
-            "publishedAt": "2026-12-14T21:39:00.000Z"
+            "publishedAt": "2026-12-15T15:23:00.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T21:39:00.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://images.mktw.net/im-44020216",
-        "trendScore": 55,
+        "publishedAt": "2026-12-15T15:23:00.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://images.mktw.net/im-08642920",
+        "badge": "Earnings",
+        "trendScore": 54,
         "confidence": "medium"
       },
       {
-        "id": "markets-82a6cea3bf",
-        "slug": "stellantis-shares-fall-as-automaker-cuts-north-american-production",
+        "id": "markets-673031899e",
+        "slug": "openai-s-altman-and-brockman-push-to-shape-washington-s-ai-rules",
         "lane": "markets",
-        "title": "Stellantis shares fall as automaker cuts North American production",
-        "summary": "Stellantis stock fell after the automaker said it will cut North American production. The company wants to reduce inventories and costs.",
-        "whyItMatters": "The cut points to softer demand or an inventory glut in the auto sector, a signal worth tracking across other automakers.",
+        "title": "OpenAI's Altman and Brockman push to shape Washington's AI rules",
+        "summary": "OpenAI CEO Sam Altman and co-founder Greg Brockman are working to influence how Washington regulates artificial intelligence, according to CNBC. The push comes as policymakers consider new AI rules.",
+        "whyItMatters": "The shape of federal AI regulation will affect compliance costs and competitive dynamics for OpenAI and rival AI companies, with knock-on effects for AI-related stocks.",
         "whatToWatch": [
-          "Watch for which plants or models are affected",
-          "Watch whether other automakers announce similar cuts",
-          "Watch upcoming monthly sales data"
+          "Any AI legislation or rules proposed in Washington",
+          "Positions taken by other AI companies on the regulation push"
         ],
         "questions": [
-          "How many jobs or shifts are affected by the cuts?"
+          "What specific rules are Altman and Brockman pushing for or against?"
         ],
         "sources": [
           {
-            "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-            "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+            "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+            "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
             "publisher": "CNBC Markets",
-            "publishedAt": "2026-12-14T21:18:33.000Z"
+            "publishedAt": "2026-12-15T14:43:24.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T21:18:33.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108570204-1797262110018-gettyimages-1233378761-DET038.jpeg?v=1797267384&w=1920&h=1080",
-        "trendScore": 55,
+        "publishedAt": "2026-12-15T14:43:24.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108300112-1777566927137-gettyimages-2273248179-MUSK_ALTMAN_TRIAL.jpeg?v=1777566981&w=1920&h=1080",
+        "badge": "Regulatory",
+        "trendScore": 54,
         "confidence": "medium"
       },
       {
-        "id": "markets-2c2f61d361",
-        "slug": "options-traders-bet-on-a-big-swing-in-oracle-shares-around-earnings",
+        "id": "markets-a8a40bb60d",
+        "slug": "rep-suzan-delbene-buys-charlotte-bonds-sells-tarrant-county-debt",
         "lane": "markets",
-        "title": "Options traders bet on a big swing in Oracle shares around earnings",
-        "summary": "Options traders positioned for a large move in Oracle stock ahead of its earnings report. The pricing reflected high uncertainty over the results.",
-        "whyItMatters": "Options pricing shows how much volatility the market expects, a useful gauge for anyone holding or trading Oracle around earnings.",
+        "title": "Rep. Suzan DelBene buys Charlotte bonds, sells Tarrant County debt",
+        "summary": "U.S. Representative Suzan DelBene bought Charlotte municipal bonds and sold Tarrant County debt, per a disclosure reported by Investing.com. Details on the size and timing of the trades are limited.",
+        "whyItMatters": "Disclosures of lawmakers' trades draw scrutiny from investors watching for conflicts of interest and offer a small window into municipal bond activity.",
         "whatToWatch": [
-          "Watch whether Oracle's actual move matched the implied swing",
-          "Watch options activity ahead of the next earnings date"
+          "Any further disclosures of DelBene's trading activity"
         ],
         "questions": [
-          "Which strike prices and expirations did traders favor?"
+          "What prompted the shift from Tarrant County debt to Charlotte bonds?",
+          "How large were the trades?"
         ],
         "sources": [
           {
-            "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
-            "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
-            "publisher": "CNBC Markets",
-            "publishedAt": "2026-12-14T19:34:37.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T19:34:37.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108570372-1797274246771-gettyimages-2292353692-logos.jpeg?v=1797274272&w=1920&h=1080",
-        "badge": "Analysis",
-        "trendScore": 53,
-        "confidence": "medium"
-      },
-      {
-        "id": "markets-ddb834a602",
-        "slug": "doordash-stockholders-approve-share-issuance-for-instacart-merger",
-        "lane": "markets",
-        "title": "DoorDash stockholders approve share issuance for Instacart merger",
-        "summary": "DoorDash stockholders approved a share issuance needed to complete the company's merger with Instacart. The vote clears a key hurdle for the deal.",
-        "whyItMatters": "The merger would combine two major food-delivery platforms, reshaping competition in the sector.",
-        "whatToWatch": [
-          "Watch for the deal's closing date",
-          "Watch for any remaining regulatory approvals",
-          "Watch for combined-company guidance after close"
-        ],
-        "questions": [
-          "When is the merger expected to close?"
-        ],
-        "sources": [
-          {
-            "title": "Doordash stockholders approve share issuance for Instacart merger",
-            "url": "https://www.investing.com/news/sec-filings/doordash-stockholders-approve-share-issuance-for-instacart-merger-93CH-5086015",
+            "title": "Suzan DelBene buys Charlotte bonds, sells Tarrant County debt",
+            "url": "https://www.investing.com/news/company-news/suzan-delbene-buys-charlotte-bonds-sells-tarrant-county-debt-93CH-5087975",
             "publisher": "Investing.com",
-            "publishedAt": "2026-12-15T06:17:33.000Z"
+            "publishedAt": "2026-12-16T01:03:05.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-15T06:17:33.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://content-media.investing.com/news/DoorDash_800x533_L_1606839883.jpg",
-        "badge": "M&A",
+        "publishedAt": "2026-12-16T01:03:05.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://content-media.investing.com/news/LYNXMPEM3S10Z_1200_L.jpg",
         "trendScore": 52,
         "confidence": "low"
-      },
-      {
-        "id": "markets-eb4f53bb0b",
-        "slug": "judge-dismisses-criminal-leak-case-against-james-comey",
-        "lane": "markets",
-        "title": "Judge dismisses criminal leak case against James Comey",
-        "summary": "A judge dismissed the criminal leak case against former FBI Director James Comey. The dismissal ends the case in its current form.",
-        "whyItMatters": "The outcome removes a source of legal and political uncertainty tied to a high-profile federal case.",
-        "whatToWatch": [
-          "Watch for whether prosecutors appeal the dismissal",
-          "Watch for any Justice Department response"
-        ],
-        "questions": [
-          "Will prosecutors appeal the ruling?"
-        ],
-        "sources": [
-          {
-            "title": "Judge dismisses criminal leak case against James Comey",
-            "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-            "publisher": "CNBC Markets",
-            "publishedAt": "2026-12-14T22:42:01.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T22:42:01.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108231156-17640110462025-11-24t174930z_656884731_rc243ia2k146_rtrmadp_0_usa-trump-comey.jpeg?v=1764011086&w=1920&h=1080",
-        "badge": "Legal",
-        "trendScore": 51,
-        "confidence": "medium"
-      },
-      {
-        "id": "markets-405b08c48f",
-        "slug": "apple-delays-ai-listening-features-for-apple-watch",
-        "lane": "markets",
-        "title": "Apple delays AI listening features for Apple Watch",
-        "summary": "Apple delayed new AI listening features planned for the Apple Watch. The company said the delay lets it \"address feedback.\"",
-        "whyItMatters": "The delay raises questions about Apple's pace on AI features, a factor investors watch closely for the stock.",
-        "whatToWatch": [
-          "Watch for a new target launch date",
-          "Watch for competitor smartwatch AI announcements"
-        ],
-        "questions": [
-          "What specific feedback prompted the delay?",
-          "What is the new expected launch date?"
-        ],
-        "sources": [
-          {
-            "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-            "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-            "publisher": "CNBC Markets",
-            "publishedAt": "2026-12-14T22:27:41.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T22:27:41.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108360783-1788982536486-gettyimages-2293832143-train0827.jpeg?v=1788982572&w=1920&h=1080",
-        "trendScore": 51,
-        "confidence": "medium"
-      },
-      {
-        "id": "markets-f0ee1a81b2",
-        "slug": "new-social-security-proposal-would-raise-taxes-and-boost-benefits-for-",
-        "lane": "markets",
-        "title": "New Social Security proposal would raise taxes and boost benefits for the most vulnerable",
-        "summary": "A new proposal would raise Social Security taxes. In exchange, it would increase benefits for the \"most vulnerable\" recipients.",
-        "whyItMatters": "Social Security changes affect retirement income and household spending, both relevant to the broader economic outlook.",
-        "whatToWatch": [
-          "Watch for the full proposal details",
-          "Watch for reaction in Congress",
-          "Watch for any official cost estimate"
-        ],
-        "questions": [
-          "Who is behind the proposal?",
-          "How much would taxes rise, and for whom?"
-        ],
-        "sources": [
-          {
-            "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
-            "url": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
-            "publisher": "MarketWatch Top Stories",
-            "publishedAt": "2026-12-14T22:12:00.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T22:12:00.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://images.mktw.net/im-27791473",
-        "badge": "Policy",
-        "trendScore": 51,
-        "confidence": "medium"
       }
     ],
     "ai": [
@@ -912,22 +878,173 @@
             "Record per-task runtime and token cost so expensive stages can be redesigned"
           ]
         },
-        "updatedAt": "2026-12-14T22:43:47.763Z"
+        "updatedAt": "2026-12-15T17:12:32.691Z"
+      },
+      {
+        "id": "ai-a4534d5435",
+        "slug": "google-deepmind-shares-new-data-on-how-scientists-use-ai",
+        "lane": "ai",
+        "title": "Google DeepMind shares new data on how scientists use AI",
+        "summary": "Google DeepMind published new data on how scientists use AI in their work. The data looks at real usage patterns, not assumptions about adoption. Our source gives only the headline, so the report's details are not yet known.",
+        "whyItMatters": "Real usage data helps readers judge actual AI adoption in science, apart from hype.",
+        "whatToWatch": [
+          "Release of the full report and its data points",
+          "Reaction from the research community"
+        ],
+        "questions": [
+          "What specific data does the report include?",
+          "Which scientific fields show the most AI use?"
+        ],
+        "sources": [
+          {
+            "title": "How scientists really use AI, according to new data",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+            "publisher": "Google DeepMind",
+            "publishedAt": "2026-12-15T15:00:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
+        "badge": "Analysis",
+        "trendScore": 53,
+        "confidence": "medium"
+      },
+      {
+        "id": "ai-6276ecf027",
+        "slug": "openai-data-ai-use-is-accelerating-but-the-gap-between-companies-is-gr",
+        "lane": "ai",
+        "title": "OpenAI data: AI use is accelerating, but the gap between companies is growing",
+        "summary": "OpenAI published data showing that AI use is speeding up across companies. At the same time, a gap is widening between companies that use AI well and those that lag behind. The report frames this gap as a competitive divide inside the enterprise market.",
+        "whyItMatters": "This gap could decide which companies win or lose in the AI era, a central question for the competitive landscape.",
+        "whatToWatch": [
+          "Which industries show the largest adoption gap",
+          "Follow-up reports on enterprise AI strategy"
+        ],
+        "questions": [
+          "What separates the leading companies from the laggards?",
+          "Does the gap come from tooling, budget, or strategy?"
+        ],
+        "sources": [
+          {
+            "title": "AI use is accelerating. So is the gap between companies.",
+            "url": "https://openai.com/index/enterprise-ai-in-2027",
+            "publisher": "OpenAI",
+            "publishedAt": "2026-12-15T06:00:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T06:00:00.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
+        "badge": "Analysis",
+        "trendScore": 51,
+        "confidence": "medium"
+      },
+      {
+        "id": "ai-9a14ba0981",
+        "slug": "hacker-news-debates-is-heavy-ai-use-making-people-dumber",
+        "lane": "ai",
+        "title": "Hacker News debates: Is heavy AI use making people \"dumber\"?",
+        "summary": "A popular Hacker News thread asks how to stop \"getting dumber\" from heavy AI tool use. The post sparked a wide debate among developers and other readers. It is a community discussion, not a study, so no formal data backs the claims.",
+        "whyItMatters": "The debate shows real unease among AI power users about skill loss and dependence on AI tools.",
+        "whatToWatch": [
+          "Whether the debate leads to any formal research on the topic"
+        ],
+        "questions": [
+          "Is there real evidence of skill decline from AI use?",
+          "What do experts say about this kind of cognitive offloading?"
+        ],
+        "sources": [
+          {
+            "title": "Ask HN: How do I stop getting dumber",
+            "url": "https://news.ycombinator.com/item?id=50906074",
+            "publisher": "Hacker News",
+            "publishedAt": "2026-12-15T15:26:14Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T15:26:14Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "trendScore": 48,
+        "confidence": "low"
+      },
+      {
+        "id": "ai-09d7cfbf63",
+        "slug": "perplexity-adds-browser-control-to-its-agent-api",
+        "lane": "ai",
+        "title": "Perplexity adds browser control to its Agent API",
+        "summary": "Perplexity added a browser capability to its Agent API. The feature lets AI agents interact with web pages directly as part of an agent workflow. This puts Perplexity among the AI companies building browser-based agent tools.",
+        "whyItMatters": "Browser-capable agents are a key race in making AI agents useful for real-world tasks.",
+        "whatToWatch": [
+          "Developer uptake of the new API",
+          "Competing browser-agent tools from rival companies"
+        ],
+        "questions": [
+          "How does this compare to other companies' browser agents?",
+          "What are the pricing or access limits?"
+        ],
+        "sources": [
+          {
+            "title": "Perplexity: The Browser in the Agent API",
+            "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+            "publisher": "Hacker News",
+            "publishedAt": "2026-12-15T15:13:59Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T15:13:59Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "badge": "Product",
+        "trendScore": 47,
+        "confidence": "low"
+      },
+      {
+        "id": "ai-2d99a31436",
+        "slug": "nubank-will-launch-an-mcp-server-for-ai-agents",
+        "lane": "ai",
+        "title": "Nubank will launch an MCP server for AI agents",
+        "summary": "Brazilian digital bank Nubank said it will provide a Model Context Protocol (MCP) server. The server will let AI agents connect to Nubank's systems. This brings a major financial institution into the emerging MCP standard for agent connectivity.",
+        "whyItMatters": "A major bank adopting MCP shows the protocol moving from developer tooling into mainstream financial use.",
+        "whatToWatch": [
+          "Nubank's launch timeline and the server's scope",
+          "Other banks or fintechs that may follow"
+        ],
+        "questions": [
+          "What specific Nubank services will the server expose?",
+          "What security safeguards will protect agent access?"
+        ],
+        "sources": [
+          {
+            "title": "Brazil's Nubank will provide an MCP server for AI agents",
+            "url": "https://nu-mcp.nubank.com.br/?lang=en",
+            "publisher": "Hacker News",
+            "publishedAt": "2026-12-15T01:24:02Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T01:24:02Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://nu-mcp.nubank.com.br/assets/social/nubank-para-ias.png",
+        "badge": "Enterprise",
+        "trendScore": 42,
+        "confidence": "low"
       },
       {
         "id": "ai-6b47347d51",
         "slug": "openai-asks-is-insurance-the-answer",
         "lane": "ai",
-        "title": "OpenAI asks: is insurance the answer?",
-        "summary": "OpenAI published a post titled \"Is insurance the answer?\" on December 14. The title frames insurance as a possible tool for an AI-related problem, but no further detail on the content was available.",
-        "whyItMatters": "Insurance is one of the tools the industry may use to manage AI risk and liability. A move by OpenAI to raise the topic is worth tracking.",
+        "title": "OpenAI post asks: \"Is insurance the answer?\" for AI risk",
+        "summary": "OpenAI published a piece titled \"Is insurance the answer?\" The piece explores insurance as a tool for managing AI-related risk. Our source gives only the title, so the specific argument is not yet clear.",
+        "whyItMatters": "Insurance could become part of how the industry and regulators handle AI liability and risk.",
         "whatToWatch": [
-          "Follow-up detail from OpenAI on what problem the post addresses.",
-          "Any concrete insurance products or partnerships that follow."
+          "The full content of OpenAI's post",
+          "Any concrete insurance proposals that follow"
         ],
         "questions": [
-          "What AI risk does OpenAI want insurance to cover?",
-          "Is this a policy position or a product announcement?"
+          "What kind of AI risk would insurance cover?",
+          "Who would underwrite or regulate such policies?"
         ],
         "sources": [
           {
@@ -939,10 +1056,10 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-14T18:00:00.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
         "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
-        "badge": "Analysis",
-        "trendScore": 56,
+        "badge": "Policy",
+        "trendScore": 41,
         "confidence": "medium"
       },
       {
@@ -950,13 +1067,15 @@
         "slug": "openai-introduces-skydive",
         "lane": "ai",
         "title": "OpenAI introduces \"Skydive\"",
-        "summary": "OpenAI published a post titled \"Meet Skydive\" on December 14. The post names a new project called Skydive, but no detail on its purpose or form was available.",
-        "whyItMatters": "A new named OpenAI project can signal a product or research direction worth tracking, even before its scope is clear.",
+        "summary": "OpenAI introduced a new offering called \"Skydive.\" Our source gives only the title of the announcement, so the product's purpose and features are not yet clear.",
+        "whyItMatters": "New OpenAI launches often reshape developer and enterprise tooling, so early details are worth tracking.",
         "whatToWatch": [
-          "More detail on what Skydive is and what it does."
+          "Official details and documentation on Skydive",
+          "Early developer reactions and use cases"
         ],
         "questions": [
-          "Is Skydive a product, a model, or an internal tool?"
+          "What problem does Skydive solve?",
+          "Is Skydive built for consumers or developers?"
         ],
         "sources": [
           {
@@ -968,24 +1087,56 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-14T18:00:00.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
         "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
-        "trendScore": 56,
+        "badge": "Product",
+        "trendScore": 41,
         "confidence": "medium"
+      },
+      {
+        "id": "ai-4ce22417a0",
+        "slug": "report-openai-s-skydive-makes-realtime-computer-use-10x-26x-faster",
+        "lane": "ai",
+        "title": "Report: OpenAI's Skydive makes Realtime Computer Use 10x-26x faster",
+        "summary": "A Latent Space AI news roundup reported that OpenAI's new Skydive offering delivers 10x to 26x faster performance for Realtime Computer Use tasks. The claim points to a large speed jump for AI agents that operate computer interfaces in real time.",
+        "whyItMatters": "Faster computer-use agents could make AI automation of everyday software tasks far more practical.",
+        "whatToWatch": [
+          "Independent benchmarks that test the speed claim",
+          "Wider rollout details for Skydive"
+        ],
+        "questions": [
+          "What workload produced the 10x-26x figure?",
+          "How does this compare to rival computer-use agents?"
+        ],
+        "sources": [
+          {
+            "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+            "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+            "publisher": "Latent Space",
+            "publishedAt": "2026-12-15T07:03:53.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T07:03:53.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://latent.space/og/card/post/ainews-template-substack-style-6ccd999f58f86e89/11881c3d9ce1a3fe8d1413daa3d11c39b3861f589a37af9472d3c80180f95590.png",
+        "badge": "Analysis",
+        "trendScore": 39,
+        "confidence": "low"
       },
       {
         "id": "ai-596894ac2d",
         "slug": "openai-and-norad-team-up-again-on-norad-tracks-santa",
         "lane": "ai",
-        "title": "OpenAI and NORAD team up again on NORAD Tracks Santa",
-        "summary": "OpenAI and NORAD announced a renewed partnership on \"NORAD Tracks Santa,\" the annual holiday program that lets the public follow Santa's route. The announcement came on December 14, building on past editions of the program.",
-        "whyItMatters": "The partnership puts OpenAI's technology in front of a mass consumer audience, extending its reach beyond developers and enterprise customers.",
+        "title": "OpenAI and NORAD team up again on \"NORAD Tracks Santa\"",
+        "summary": "OpenAI partnered with NORAD again this year to add AI features to the \"NORAD Tracks Santa\" holiday tradition. The partnership brings AI elements to the long-running Santa-tracking program.",
+        "whyItMatters": "It is a small but visible sign of AI reaching mainstream holiday traditions and public-facing partnerships.",
         "whatToWatch": [
-          "The tracker going live around December 24.",
-          "What new features OpenAI adds to this year's edition."
+          "Public and family reaction to the new AI features",
+          "Whether the partnership continues next year"
         ],
         "questions": [
-          "What specific AI capability does OpenAI contribute to the tracker this year?"
+          "What specific AI features were added this year?"
         ],
         "sources": [
           {
@@ -997,26 +1148,25 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-14T20:00:00.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
         "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
-        "badge": "Partnership",
-        "trendScore": 53,
+        "trendScore": 37,
         "confidence": "medium"
       },
       {
         "id": "ai-a23d8ac84e",
         "slug": "show-hn-grad-an-open-source-post-training-stack-for-developers",
         "lane": "ai",
-        "title": "Show HN: Grad, an open-source post-training stack for developers",
-        "summary": "A developer posted \"Grad,\" an open-source post-training stack, on Hacker News. The project targets developers who want to fine-tune or adapt open models themselves.",
-        "whyItMatters": "Open post-training tools lower the barrier for smaller teams to customize models, feeding the broader shift toward open-weight AI infrastructure.",
+        "title": "Open-source \"Grad\" post-training stack launches for developers",
+        "summary": "A developer released \"Grad,\" an open-source post-training stack, in a Show HN post. The tool lets developers run post-training steps on their own models.",
+        "whyItMatters": "Open-source post-training tools lower the barrier for smaller teams to customize models without a large lab.",
         "whatToWatch": [
-          "Community reaction and adoption on GitHub.",
-          "Further releases or documentation from the maintainers."
+          "Community adoption and contributions on GitHub",
+          "Comparisons with existing post-training frameworks"
         ],
         "questions": [
-          "How mature is the stack, and who maintains it?",
-          "What models does it currently support?"
+          "Which models and training methods does Grad support?",
+          "Who built it, and why?"
         ],
         "sources": [
           {
@@ -1028,347 +1178,64 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-14T17:25:06Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://opengraph.githubassets.com/5dd1057c55c7eb55c2368abc9212f2c9eb38d8637d330802c6ec0b597641c85f/Gradiated/grad",
-        "badge": "Open Source",
-        "trendScore": 51,
-        "confidence": "low"
-      },
-      {
-        "id": "ai-f41a806832",
-        "slug": "a-look-at-3-million-open-weight-models-and-what-s-inside-one",
-        "lane": "ai",
-        "title": "A look at 3 million open-weight models — and what's inside one",
-        "summary": "A new post discusses the open-weight model ecosystem, citing a count of roughly 3 million open-weight models and examining the contents of one example. The methodology behind the count was not detailed in the title.",
-        "whyItMatters": "The scale and makeup of the open-weight model ecosystem shapes how much choice and duplication exists for teams building on open models.",
-        "whatToWatch": [
-          "Whether other sources verify or dispute the 3 million figure."
-        ],
-        "questions": [
-          "What counts as a distinct \"open-weight model\" in this tally?",
-          "How was the count produced?"
-        ],
-        "sources": [
-          {
-            "title": "3M open-weight models, and what's inside one",
-            "url": "https://ngrok.com/blog/open-weight-models",
-            "publisher": "Hacker News",
-            "publishedAt": "2026-12-14T17:23:32Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T17:23:32Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://ngrok.com/blog-assets/images/2026-12-14-open-weight-models/social.png",
-        "badge": "Analysis",
-        "trendScore": 44,
-        "confidence": "low"
-      },
-      {
-        "id": "ai-2e3ba02254",
-        "slug": "agentjam-yc-w25-launches-to-let-ai-agents-talk-to-each-other-on-the-we",
-        "lane": "ai",
-        "title": "AgentJam (YC W25) launches to let AI agents talk to each other on the web",
-        "summary": "AgentJam, a startup backed by Y Combinator's W25 batch, launched on Hacker News with a Launch HN post. It describes a way for a user's AI agent to communicate with other agents across the web.",
-        "whyItMatters": "As companies deploy more autonomous agents, a common way for agents to find and talk to each other could shape how agent ecosystems connect.",
-        "whatToWatch": [
-          "Uptake by other agent platforms or frameworks.",
-          "Any move toward a shared standard for agent-to-agent communication."
-        ],
-        "questions": [
-          "What protocol does AgentJam use, and is it open?",
-          "How does it handle trust and safety between unfamiliar agents?"
-        ],
-        "sources": [
-          {
-            "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-            "url": "https://agentjam.com",
-            "publisher": "Hacker News",
-            "publishedAt": "2026-12-14T15:50:47Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T15:50:47Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://agentjam.com/opengraph-image?fbcb77629a2d624f",
-        "badge": "Launch",
-        "trendScore": 43,
-        "confidence": "low"
-      },
-      {
-        "id": "ai-c9dcbd0168",
-        "slug": "show-hn-pomar-a-small-fast-compiling-systems-programming-language",
-        "lane": "ai",
-        "title": "Show HN: Pomar, a small, fast-compiling systems programming language",
-        "summary": "A developer posted \"Pomar,\" a new systems programming language, on Hacker News, describing it as small and fast to compile. No further detail beyond the headline was available.",
-        "whyItMatters": "This is general developer tooling news rather than a core AI industry development, though lean build tools can matter to teams building AI infrastructure.",
-        "whatToWatch": [
-          "Whether the project gains adoption or further releases."
-        ],
-        "questions": [
-          "What problem does Pomar solve that existing systems languages don't?"
-        ],
-        "sources": [
-          {
-            "title": "Show HN: Pomar – Small, fast compiling, system programming language",
-            "url": "https://bbodi.github.io/pomarlang/",
-            "publisher": "Hacker News",
-            "publishedAt": "2026-12-14T15:18:16Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T15:18:16Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://bbodi.github.io/pomarlang/assets/og.png",
-        "trendScore": 43,
-        "confidence": "low"
-      },
-      {
-        "id": "ai-9c6dcac455",
-        "slug": "at-coderabbit-a-designer-builds-software-with-codex",
-        "lane": "ai",
-        "title": "At CodeRabbit, a designer builds software with Codex",
-        "summary": "OpenAI published a customer story about CodeRabbit, describing how a designer there uses Codex to turn ideas directly into working software. The piece was published December 14.",
-        "whyItMatters": "The story supports OpenAI's push to show Codex working for non-engineers, widening the market it competes for against other coding assistants.",
-        "whatToWatch": [
-          "More customer stories from OpenAI pushing Codex adoption.",
-          "Any data OpenAI shares on non-engineer usage of Codex."
-        ],
-        "questions": [
-          "How common is this kind of use among OpenAI's broader customer base?"
-        ],
-        "sources": [
-          {
-            "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-            "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-            "publisher": "OpenAI",
-            "publishedAt": "2026-12-14T00:00:00.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T00:00:00.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
-        "badge": "Case study",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://opengraph.githubassets.com/36836722768d89be9254567753a40bbc15f7372024413a4c1719d571de9bda0c/Gradiated/grad",
+        "badge": "Release",
         "trendScore": 36,
-        "confidence": "medium"
-      },
-      {
-        "id": "ai-b4412a3613",
-        "slug": "canonical-employee-departs-to-support-open-source-in-namibia",
-        "lane": "ai",
-        "title": "Canonical employee departs to support open source in Namibia",
-        "summary": "A Canonical employee announced in a blog post that they are leaving the company to support open-source software efforts in Namibia. The post was shared on Hacker News on December 13.",
-        "whyItMatters": "This is a personal career move rather than an industry shift, but it touches the open-source base that much AI tooling depends on.",
-        "whatToWatch": [
-          "What specific open-source work takes shape in Namibia."
-        ],
-        "questions": [
-          "What does the departure mean for Canonical's open-source commitments?"
-        ],
-        "sources": [
-          {
-            "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-            "url": "https://vurt.org/articles/leaving-canonical/",
-            "publisher": "Hacker News",
-            "publishedAt": "2026-12-13T23:31:19Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-13T23:31:19Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "trendScore": 33,
         "confidence": "low"
       },
       {
-        "id": "ai-9509cdd83f",
-        "slug": "security-researchers-flag-live-ai-hulud-campaign-targeting-ai-agents",
+        "id": "ai-4718acfa4f",
+        "slug": "new-tool-helps-developers-estimate-llm-memory-needs",
         "lane": "ai",
-        "title": "\"AI Hulud\" malware campaign targets AI agents and is spreading",
-        "summary": "Security researchers reported an active malicious campaign, named \"AI Hulud,\" that specifically targets AI agents. The report, shared December 13, describes the campaign as still spreading.",
-        "whyItMatters": "As AI agents get real permissions to run code and call APIs, they become a genuine attack surface, making this a new security front for the industry.",
+        "title": "New tool helps developers estimate LLM memory needs",
+        "summary": "A new \"LLM Memory Calculator\" tool appeared on Hacker News. It gives developers a way to estimate memory requirements for running large language models, a common question when planning model deployment.",
+        "whyItMatters": "Memory planning is a frequent pain point for teams that run or fine-tune LLMs, so a practical calculator draws fast attention.",
         "whatToWatch": [
-          "Mitigations or patches from affected agent platforms.",
-          "Further reports on how far the campaign has spread."
+          "Uptake and feedback from the developer community"
         ],
         "questions": [
-          "Which agent platforms or frameworks are actually vulnerable?",
-          "Who is behind the campaign?"
+          "Which model architectures and quantization formats does it support?"
         ],
         "sources": [
           {
-            "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-            "url": "https://www.air.security/blog-posts/ai-hulud",
+            "title": "LLM Memory Calculator",
+            "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
             "publisher": "Hacker News",
-            "publishedAt": "2026-12-13T18:47:49Z"
+            "publishedAt": "2026-12-14T16:01:18Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-13T18:47:49Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1c6095f058bdc426ffef60_2026-12-11_1609_cage-against-machine-open-door_A-v1%20(1)_compressed.png",
-        "badge": "Security",
-        "trendScore": 31,
-        "confidence": "low"
-      },
-      {
-        "id": "ai-d80592ee5e",
-        "slug": "estimate-ai-now-writes-a-public-internet-s-worth-of-text-every-15-days",
-        "lane": "ai",
-        "title": "Report: AI now writes a public-internet's worth of text every 15 days",
-        "summary": "A new analysis estimates that AI systems generate text output equal in volume to the entire public internet roughly every 15 days. The claim was shared on Hacker News on December 13.",
-        "whyItMatters": "The estimate highlights how fast generative AI is reshaping the volume and makeup of online content, with knock-on effects for search, training data, and content trust.",
-        "whatToWatch": [
-          "Other researchers checking or challenging the methodology.",
-          "Any policy or platform response to the scale of AI-generated content."
-        ],
-        "questions": [
-          "How is \"equivalent to the public internet\" measured?",
-          "What counts as AI-written output in this estimate?"
-        ],
-        "sources": [
-          {
-            "title": "AI is writing the equivalent of the public internet every 15 days",
-            "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-            "publisher": "Hacker News",
-            "publishedAt": "2026-12-13T19:06:06Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-13T19:06:06Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://www.sid.ai/share.png",
-        "badge": "Research",
-        "trendScore": 29,
+        "publishedAt": "2026-12-14T16:01:18Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
+        "trendScore": 34,
         "confidence": "low"
       }
     ],
     "tech": [
       {
-        "id": "tech-568ba423a4",
-        "slug": "apple-delays-siri-recap-and-live-rewind-features",
-        "lane": "tech",
-        "title": "Apple delays Siri Recap and Live Rewind features",
-        "summary": "Apple confirmed that Siri Recap and Live Rewind will not ship with its latest software update. Engadget reports the delay affects newer Apple Watch models. Apple gave no new release date.",
-        "whyItMatters": "The delay raises fresh doubts about Apple's pace on AI features, at a time when rivals push their own assistants forward.",
-        "whatToWatch": [
-          "Apple's next software update for a new timeline",
-          "Whether the delay extends beyond Apple Watch"
-        ],
-        "questions": [
-          "Why did Apple pull these features now?",
-          "When will Siri Recap and Live Rewind ship?"
-        ],
-        "sources": [
-          {
-            "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
-            "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
-            "publisher": "Engadget",
-            "publishedAt": "2026-12-14T19:51:45.000Z"
-          },
-          {
-            "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-            "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-            "publisher": "TechCrunch",
-            "publishedAt": "2026-12-14T19:32:28.000Z"
-          },
-          {
-            "title": "Apple is delaying Siri Recap and Live Rewind",
-            "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-            "publisher": "The Verge",
-            "publishedAt": "2026-12-14T18:16:12.000Z"
-          }
-        ],
-        "sourceCount": 3,
-        "publishedAt": "2026-12-14T18:16:12.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "badge": "Delay",
-        "trendScore": 70,
-        "confidence": "high"
-      },
-      {
-        "id": "tech-8f5741f38e",
-        "slug": "apple-may-launch-smart-glasses-and-several-new-iphones-in-2027",
-        "lane": "tech",
-        "title": "Apple's 2027 could bring smart glasses and multiple new iPhones",
-        "summary": "TechCrunch reports that Apple's 2027 plans may include smart glasses and several new iPhone models. Apple has not confirmed these plans. Separately, Engadget looked at how long an iPad typically lasts, useful context for buyers who weigh an upgrade now against Apple's next wave of products.",
-        "whyItMatters": "A move into smart glasses would put Apple head-to-head with Meta, Google, and Samsung in a fast-growing device category.",
-        "whatToWatch": [
-          "Apple's official announcements as 2027 approaches",
-          "Further supply-chain reports on specs"
-        ],
-        "questions": [
-          "What would Apple's smart glasses do differently?",
-          "How many new iPhone models are planned?"
-        ],
-        "sources": [
-          {
-            "title": "How long can you expect your Apple iPad to last?",
-            "url": "https://www.engadget.com/2338837/how-long-expect-apple-ipad-last/",
-            "publisher": "Engadget",
-            "publishedAt": "2026-12-14T17:15:00.000Z"
-          },
-          {
-            "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-            "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-            "publisher": "TechCrunch",
-            "publishedAt": "2026-12-13T21:51:05.000Z"
-          }
-        ],
-        "sourceCount": 2,
-        "publishedAt": "2026-12-13T21:51:05.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://www.engadget.com/img/gallery/how-long-can-you-expect-your-apple-ipad-to-last/l-intro-1796656014.jpg",
-        "badge": "Report",
-        "trendScore": 60,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-6766033d8d",
-        "slug": "ios-27-3-expands-siri-s-ai-features",
-        "lane": "tech",
-        "title": "iOS 27.3 expands Siri's AI features",
-        "summary": "Apple's iOS 27.3 update expands Siri's AI capabilities, according to The Verge. The report does not detail which specific new capabilities are included.",
-        "whyItMatters": "Each Siri upgrade matters to readers tracking whether Apple can close the AI gap with rivals like Google and OpenAI.",
-        "whatToWatch": [
-          "The update's rollout to users",
-          "Early reviews of the new Siri capabilities"
-        ],
-        "questions": [
-          "What new AI features does this update add?"
-        ],
-        "sources": [
-          {
-            "title": "Apple’s iOS 27.3 update expands Siri AI",
-            "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-            "publisher": "The Verge",
-            "publishedAt": "2026-12-14T18:32:19.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T18:32:19.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "badge": "Software update",
-        "trendScore": 58,
-        "confidence": "medium"
-      },
-      {
         "id": "tech-06e3f3b909",
         "slug": "claude-can-now-build-widgets-for-ios-and-android",
         "lane": "tech",
-        "title": "Claude can now build widgets for iOS and Android",
-        "summary": "Anthropic's Claude can now build widgets for iOS and Android devices, Engadget reports. Users can ask the AI assistant to generate working home-screen widgets.",
-        "whyItMatters": "It shows AI assistants moving past chat and into hands-on device customization, a new front in the competition among AI companies.",
+        "title": "Claude adds widget creation for iOS and Android",
+        "summary": "Anthropic's Claude app now lets users build widgets for iOS and Android home screens, according to TechCrunch and Engadget. The feature lets Claude surface custom information directly on a phone's home screen, beyond the chat window.",
+        "whyItMatters": "AI assistants are moving from chat apps into the operating system layer, a shift that changes how people reach AI daily and raises the stakes of competition with Apple's and Google's own assistants.",
         "whatToWatch": [
-          "Wider availability of the feature to Claude users"
+          "Whether Apple and Google answer with their own AI widget tools",
+          "How widely developers and users adopt Claude-built widgets"
         ],
         "questions": [
-          "How capable are the widgets Claude generates?",
-          "Is the feature limited to paid Claude plans?"
+          "How customizable are the widgets users can build?",
+          "Does the feature require a paid Claude subscription?"
         ],
         "sources": [
+          {
+            "title": "Claude now lets you create widgets on iOS and Android",
+            "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+            "publisher": "TechCrunch",
+            "publishedAt": "2026-12-15T12:24:20.000Z"
+          },
           {
             "title": "Claude can build widgets for iOS and Android devices",
             "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
@@ -1376,257 +1243,348 @@
             "publishedAt": "2026-12-14T21:21:53.000Z"
           }
         ],
-        "sourceCount": 1,
+        "sourceCount": 2,
         "publishedAt": "2026-12-14T21:21:53.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
         "imageUrl": "https://www.engadget.com/img/gallery/claude-can-build-widgets-for-ios-and-android-devices/l-intro-1797283252.jpg",
         "badge": "Product",
-        "trendScore": 56,
-        "confidence": "low"
+        "trendScore": 70,
+        "confidence": "medium"
       },
       {
-        "id": "tech-9c625edf74",
-        "slug": "google-s-new-gemini-agent-takes-aim-at-muse-and-instinct",
+        "id": "tech-f45903b7fa",
+        "slug": "apple-lets-app-store-developers-offer-group-subscriptions",
         "lane": "tech",
-        "title": "Google's new Gemini Agent takes aim at Muse and Instinct",
-        "summary": "Google launched a new Gemini Agent. Engadget says it borrows ideas from the Muse playbook, and TechCrunch frames it as a direct challenge to rival agent products Muse and Instinct. Neither report details the agent's full capabilities.",
-        "whyItMatters": "The launch signals sharper competition among AI agent products, as companies race to build assistants that act on a user's behalf.",
+        "title": "Apple lets App Store developers offer group subscriptions",
+        "summary": "Apple is expanding the App Store's business model to let developers sell group subscriptions, TechCrunch reports. The change gives developers a new way to price subscription apps for multiple users, such as families or teams.",
+        "whyItMatters": "Subscriptions are a large and growing share of App Store revenue, so a new pricing model affects both developer income and Apple's own commission take.",
         "whatToWatch": [
-          "Wider rollout of Gemini Agent",
-          "Responses from the teams behind Muse and Instinct"
+          "Which developers adopt group subscriptions first",
+          "Whether Apple sets a different commission rate for group plans"
         ],
         "questions": [
-          "What sets Gemini Agent apart from its rivals?",
-          "Who gets access first?"
+          "How does Apple's standard commission apply to group subscription revenue?"
         ],
         "sources": [
           {
-            "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
-            "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
-            "publisher": "Engadget",
-            "publishedAt": "2026-12-14T18:52:47.000Z"
-          },
-          {
-            "title": "Google’s new Gemini agent takes on Muse and Instinct",
-            "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+            "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+            "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
             "publisher": "TechCrunch",
-            "publishedAt": "2026-12-14T17:00:00.000Z"
+            "publishedAt": "2026-12-15T16:07:47.000Z"
           }
         ],
-        "sourceCount": 2,
-        "publishedAt": "2026-12-14T17:00:00.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://www.engadget.com/img/gallery/google-is-taking-a-page-from-the-muse-playbook-with-its-new-gemini-agent/l-intro-1797274305.jpg",
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T16:07:47.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/12/app-of-the-year.jpg?resize=1200,722",
         "badge": "Product",
-        "trendScore": 56,
+        "trendScore": 60,
         "confidence": "medium"
       },
       {
-        "id": "tech-23e05a0a59",
-        "slug": "a-critical-windows-vulnerability-keeps-getting-exploited",
+        "id": "tech-809a3077f8",
+        "slug": "nvidia-reportedly-pauses-ai-chip-shipments-to-china",
         "lane": "tech",
-        "title": "A critical Windows vulnerability keeps getting exploited",
-        "summary": "Ars Technica reports that one of the most critical Windows vulnerabilities on record is still under active attack. The report does not name a new patch or give further technical detail.",
-        "whyItMatters": "Continued attacks on a severe, well-known flaw show how slowly organizations patch even top-priority vulnerabilities, raising risk across many networks.",
+        "title": "Nvidia reportedly pauses AI chip shipments to China",
+        "summary": "Nvidia has reportedly paused shipments of AI chips to China, according to TechCrunch. The report is early, and the reason for the pause has not yet been detailed.",
+        "whyItMatters": "Nvidia's China sales sit at the center of US export-control fights over advanced AI chips, so any shipment pause can move chip supply, pricing, and the broader US-China tech standoff.",
         "whatToWatch": [
-          "Further guidance or patches from Microsoft",
-          "New reports naming specific attack campaigns"
+          "Confirmation from Nvidia or Chinese regulators on the cause",
+          "Any update to Nvidia's earnings guidance tied to China sales"
         ],
         "questions": [
-          "Which systems remain unpatched?",
-          "Who is behind the ongoing attacks?"
+          "Is the pause driven by US export rules, Chinese regulatory action, or a business decision by Nvidia?",
+          "How long is the pause expected to last?"
         ],
         "sources": [
           {
-            "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-            "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-            "publisher": "Ars Technica",
-            "publishedAt": "2026-12-14T21:38:06.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T21:38:06.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg",
-        "badge": "Security",
-        "trendScore": 55,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-f1ebaea251",
-        "slug": "apple-s-russia-sanctions-compliance-hits-developers-who-already-left-t",
-        "lane": "tech",
-        "title": "Apple's Russia sanctions compliance hits developers who already left the country",
-        "summary": "Ars Technica reports that Apple's process for complying with Russia sanctions is causing problems for developers who have since left Russia. The report does not detail Apple's official response.",
-        "whyItMatters": "It shows how sanctions enforcement by a major platform can hurt people no longer tied to the sanctioned country.",
-        "whatToWatch": [
-          "Whether Apple changes its compliance process",
-          "Updates from affected developers"
-        ],
-        "questions": [
-          "What exactly is Apple restricting?",
-          "Has Apple commented on the issue?"
-        ],
-        "sources": [
-          {
-            "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-            "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-            "publisher": "Ars Technica",
-            "publishedAt": "2026-12-14T21:18:21.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T21:18:21.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758-1024x648.jpg",
-        "badge": "Regulatory",
-        "trendScore": 55,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-70f4c0f51c",
-        "slug": "microsoft-suffers-another-outage-a-month-after-its-code-red-push",
-        "lane": "tech",
-        "title": "Microsoft suffers another outage, a month after its 'Code Red' push",
-        "summary": "Ars Technica reports a new Microsoft outage, about a month after the company declared a 'Code Red' effort to fix reliability problems. The report does not state the outage's scope or cause.",
-        "whyItMatters": "Repeated outages undercut Microsoft's reliability push, at a time when businesses depend heavily on its cloud and productivity services.",
-        "whatToWatch": [
-          "Microsoft's explanation and fix for this outage",
-          "Whether the 'Code Red' effort gets reassessed"
-        ],
-        "questions": [
-          "What caused this outage?",
-          "How many users were affected?"
-        ],
-        "sources": [
-          {
-            "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-            "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-            "publisher": "Ars Technica",
-            "publishedAt": "2026-12-14T19:47:27.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T19:47:27.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
-        "badge": "Outage",
-        "trendScore": 54,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-9eb59f4e64",
-        "slug": "ars-technica-tours-sema-s-emissions-lab-to-test-aftermarket-car-mods",
-        "lane": "tech",
-        "title": "Ars Technica tours SEMA's emissions lab to test aftermarket car mods",
-        "summary": "Ars Technica visited SEMA's emissions testing lab to see how aftermarket car modifications get checked for California compliance. The piece covers what a modified part must pass to be sold legally.",
-        "whyItMatters": "California's strict emissions rules shape which aftermarket parts automakers and suppliers can sell nationwide.",
-        "whatToWatch": [
-          "Any change to California's aftermarket testing rules"
-        ],
-        "questions": [
-          "Which modifications fail compliance testing most often?"
-        ],
-        "sources": [
-          {
-            "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
-            "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
-            "publisher": "Ars Technica",
-            "publishedAt": "2026-12-14T19:42:07.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T19:42:07.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/SEMAGarageEmissionsLab2-1152x648.jpg",
-        "badge": "Explainer",
-        "trendScore": 53,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-6af685b932",
-        "slug": "clickhouse-raises-500m-at-a-25b-valuation",
-        "lane": "tech",
-        "title": "ClickHouse raises $500M at a $25B valuation",
-        "summary": "Data analytics company ClickHouse raised $500 million at a $25 billion valuation. Goldman Sachs took part in the round, TechCrunch reports.",
-        "whyItMatters": "The large valuation shows strong investor demand for data infrastructure that supports AI and analytics workloads.",
-        "whatToWatch": [
-          "How ClickHouse plans to spend the new funding",
-          "Moves by competing data analytics firms"
-        ],
-        "questions": [
-          "What growth metrics support this valuation?"
-        ],
-        "sources": [
-          {
-            "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-            "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+            "title": "Nvidia reportedly pauses AI chip shipments to China",
+            "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
             "publisher": "TechCrunch",
-            "publishedAt": "2026-12-14T19:20:57.000Z"
+            "publishedAt": "2026-12-15T15:11:14.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T19:20:57.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788",
-        "badge": "Funding",
-        "trendScore": 53,
+        "publishedAt": "2026-12-15T15:11:14.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024",
+        "badge": "Breaking",
+        "trendScore": 59,
         "confidence": "medium"
       },
       {
-        "id": "tech-72bca03438",
-        "slug": "antares-nuclear-raises-935m-in-under-five-months-amid-ai-power-demand",
+        "id": "tech-0ab79d7379",
+        "slug": "iphone-and-android-both-now-support-scheduling-texts-in-advance",
         "lane": "tech",
-        "title": "Antares Nuclear raises $935M in under five months amid AI power demand",
-        "summary": "Antares Nuclear has raised $935 million in less than five months, TechCrunch reports. Rising electricity demand from AI data centers is driving investor interest in nuclear power.",
-        "whyItMatters": "AI's huge power needs are pulling fast capital into nuclear startups, a trend that could reshape how data centers get their electricity.",
-        "whatToWatch": [
-          "How Antares Nuclear deploys the new funding",
-          "Further nuclear investment tied to AI infrastructure"
-        ],
-        "questions": [
-          "Which reactor technology is Antares building?",
-          "Who are its likely data-center customers?"
-        ],
-        "sources": [
-          {
-            "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-            "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
-            "publisher": "TechCrunch",
-            "publishedAt": "2026-12-14T19:13:47.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-14T19:13:47.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/Antares_Factory-Floor_1.jpg?resize=1200,502",
-        "badge": "Funding",
-        "trendScore": 53,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-d82bf1fc5a",
-        "slug": "wired-reviews-tru-tone-s-vintage-style-led-christmas-lights",
-        "lane": "tech",
-        "title": "Wired reviews Tru-Tone's vintage-style LED Christmas lights",
-        "summary": "Wired reviewed Tru-Tone's Christmas lights, which combine a vintage look with modern LED technology. The review covers the product's design and light quality.",
-        "whyItMatters": "This is a minor product note, not an industry-shaping development, so it carries limited weight for readers tracking broader tech trends.",
+        "title": "iPhone and Android both now support scheduling texts in advance",
+        "summary": "Engadget published a guide noting that both iPhone and Android now support scheduling texts natively. The feature lets a user queue a message to send at a future time instead of sending it live.",
+        "whyItMatters": "Native scheduled-messaging support on both major mobile platforms shows how basic communication features keep converging across iOS and Android.",
         "whatToWatch": [],
         "questions": [],
         "sources": [
           {
-            "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
-            "url": "https://www.wired.com/review/tru-tone-christmas-lights/",
-            "publisher": "Wired",
-            "publishedAt": "2026-12-14T18:32:41.000Z"
+            "title": "How to schedule texts on iPhone and Android so you never miss a birthday again",
+            "url": "https://www.engadget.com/2340190/how-to-schedule-texts-iphone-android/",
+            "publisher": "Engadget",
+            "publishedAt": "2026-12-15T13:15:00.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-14T18:32:41.000Z",
-        "updatedAt": "2026-12-14T22:43:47.763Z",
-        "imageUrl": "https://media.wired.com/photos/6b2033e903c664ea12417564/master/pass/Review--Tru-Tone-Christmas-Lights.jpg",
-        "badge": "Review",
-        "trendScore": 53,
+        "publishedAt": "2026-12-15T13:15:00.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://www.engadget.com/img/gallery/how-to-schedule-texts-on-iphone-and-android-so-you-never-miss-a-birthday-again/l-intro-1796761416.jpg",
+        "trendScore": 59,
+        "confidence": "low"
+      },
+      {
+        "id": "tech-83bd69f52e",
+        "slug": "apple-starts-shipping-mac-minis-assembled-in-houston",
+        "lane": "tech",
+        "title": "Apple starts shipping Mac Minis assembled in Houston",
+        "summary": "Apple has begun shipping Mac Minis assembled at its Houston campus, according to Engadget and The Verge. The move puts final assembly of a Mac product on US soil.",
+        "whyItMatters": "US-assembled Mac production is a visible sign of Apple shifting manufacturing toward the US, relevant amid ongoing trade and tariff pressure on tech supply chains.",
+        "whatToWatch": [
+          "Whether Apple extends US assembly to other Mac models",
+          "Any effect on Mac Mini pricing or availability"
+        ],
+        "questions": [
+          "How much of the Mac Mini, beyond final assembly, is made in the US?"
+        ],
+        "sources": [
+          {
+            "title": "Apple starts shipping Mac minis assembled at its Houston campus",
+            "url": "https://www.engadget.com/2346689/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/",
+            "publisher": "Engadget",
+            "publishedAt": "2026-12-15T15:59:39.000Z"
+          },
+          {
+            "title": "Apple begins shipping Mac Minis assembled in Houston",
+            "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+            "publisher": "The Verge",
+            "publishedAt": "2026-12-15T14:27:48.000Z"
+          }
+        ],
+        "sourceCount": 2,
+        "publishedAt": "2026-12-15T14:27:48.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268759_Mac_Mini_AKrales_0079.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "badge": "Manufacturing",
+        "trendScore": 58,
+        "confidence": "medium"
+      },
+      {
+        "id": "tech-f7d0d42ebc",
+        "slug": "apple-enters-the-indoor-security-camera-market",
+        "lane": "tech",
+        "title": "Apple enters the indoor security camera market",
+        "summary": "The Verge published early hands-on impressions of Apple's new indoor security camera. The device marks Apple's entry into a smart home category long led by Google and Amazon.",
+        "whyItMatters": "Apple's push into home security hardware could intensify competition with Google's Nest and Amazon's Ring over smart home data and subscription revenue.",
+        "whatToWatch": [
+          "Official pricing and release details from Apple",
+          "How the camera integrates with HomeKit and Apple's subscription services"
+        ],
+        "questions": [
+          "What storage or subscription costs come with the camera?"
+        ],
+        "sources": [
+          {
+            "title": "I tried Apple’s new indoor security camera",
+            "url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
+            "publisher": "The Verge",
+            "publishedAt": "2026-12-15T17:00:20.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T17:00:20.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Indoor-Cam-Shelf.jpeg?quality=90&strip=all&crop=0,0,100,100",
+        "badge": "Product",
+        "trendScore": 56,
+        "confidence": "medium"
+      },
+      {
+        "id": "tech-5c2ebdada5",
+        "slug": "gm-s-ceo-succession-plans-tied-to-ai-autonomy-and-robotics",
+        "lane": "tech",
+        "title": "GM's CEO succession plans tied to AI, autonomy, and robotics",
+        "summary": "TechCrunch reports that General Motors' planning for its next CEO is being shaped by the company's push into AI, autonomous driving, and robotics. The report ties GM's leadership transition to its broader bet on these technologies.",
+        "whyItMatters": "A major automaker linking its top leadership choice to AI and autonomy shows how central these technologies have become to traditional industrial companies, not just tech firms.",
+        "whatToWatch": [
+          "Any formal announcement of a GM succession timeline",
+          "Which internal leaders are tied to GM's AI and autonomy units"
+        ],
+        "questions": [
+          "Who are the candidates being considered, internal or external?",
+          "What is the expected timeline for a leadership change?"
+        ],
+        "sources": [
+          {
+            "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+            "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+            "publisher": "TechCrunch",
+            "publishedAt": "2026-12-15T16:50:53.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T16:50:53.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/05/sterling-anderson-gm.jpg?resize=1081,1200",
+        "badge": "Analysis",
+        "trendScore": 56,
+        "confidence": "medium"
+      },
+      {
+        "id": "tech-a06404bd8c",
+        "slug": "wikimedia-says-hardware-costs-have-tripled-partly-due-to-ai-bot-traffi",
+        "lane": "tech",
+        "title": "Wikimedia says hardware costs have tripled, partly due to AI bot traffic",
+        "summary": "Wikimedia says its hardware costs have tripled, and AI bot traffic is a contributing factor, according to The Verge. The nonprofit behind Wikipedia faces rising infrastructure demands as automated crawlers scrape its content.",
+        "whyItMatters": "AI companies crawling the open web are imposing real, rising costs on the sites they scrape, pushing publishers and nonprofits to reconsider how they handle bot traffic.",
+        "whatToWatch": [
+          "Whether Wikimedia adds new restrictions or charges for AI crawlers",
+          "Other publishers reporting similar AI-driven cost increases"
+        ],
+        "questions": [
+          "How much of the cost increase comes from AI bots specifically versus general traffic growth?"
+        ],
+        "sources": [
+          {
+            "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+            "publisher": "The Verge",
+            "publishedAt": "2026-12-15T16:46:04.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T16:46:04.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "badge": "Analysis",
+        "trendScore": 56,
+        "confidence": "medium"
+      },
+      {
+        "id": "tech-b6ee23dd09",
+        "slug": "ro-s-ceo-defends-paying-mindy-kaling-to-talk-about-glp-1-drugs",
+        "lane": "tech",
+        "title": "Ro's CEO defends paying Mindy Kaling to talk about GLP-1 drugs",
+        "summary": "Wired reports that Ro's CEO said Mindy Kaling should be paid to talk publicly about GLP-1 weight-loss drugs. The remarks touch on the growing and debated practice of celebrity-backed promotion in telehealth and weight-loss drug marketing.",
+        "whyItMatters": "Telehealth companies increasingly use celebrity influence to market GLP-1 drugs, raising disclosure and influence questions as the sector grows quickly.",
+        "whatToWatch": [
+          "Whether Ro or other telehealth companies disclose paid celebrity partnerships",
+          "Regulatory attention to celebrity-driven drug marketing"
+        ],
+        "questions": [
+          "Has Mindy Kaling confirmed a paid arrangement with Ro?",
+          "What disclosure rules apply to this kind of promotion?"
+        ],
+        "sources": [
+          {
+            "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+            "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+            "publisher": "Wired",
+            "publishedAt": "2026-12-15T16:42:22.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T16:42:22.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://media.wired.com/photos/6b203a72163f23a2bd684248/master/pass/Big-Interview-UV-Solo-Zach-Reitano-Business.jpg",
+        "badge": "Analysis",
+        "trendScore": 56,
+        "confidence": "medium"
+      },
+      {
+        "id": "tech-daf6450c84",
+        "slug": "android-17-adds-a-privacy-feature-for-ai-activity-but-not-for-everyone",
+        "lane": "tech",
+        "title": "Android 17 adds a privacy feature for AI activity, but not for everyone yet",
+        "summary": "Engadget reports that a new Android 17 privacy feature protects users' AI activity, though it is currently limited to some users. Full rollout details have not been specified.",
+        "whyItMatters": "As AI features become built into phone operating systems, how that activity is protected or shared becomes a core privacy question for billions of Android users.",
+        "whatToWatch": [
+          "Wider rollout of the feature to more Android users or devices",
+          "Google's official description of what data the feature protects"
+        ],
+        "questions": [
+          "Which users currently have access, and why is it limited?",
+          "What counts as 'AI activity' under this protection?"
+        ],
+        "sources": [
+          {
+            "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
+            "url": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
+            "publisher": "Engadget",
+            "publishedAt": "2026-12-15T16:15:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T16:15:00.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://www.engadget.com/img/gallery/this-android-17-privacy-feature-protects-your-ai-activity-but-only-for-some-users/l-intro-1796766540.jpg",
+        "badge": "Privacy",
+        "trendScore": 56,
+        "confidence": "low"
+      },
+      {
+        "id": "tech-dd7b110826",
+        "slug": "former-microsoft-exec-joe-belfiore-launches-a-new-ai-app",
+        "lane": "tech",
+        "title": "Former Microsoft exec Joe Belfiore launches a new AI app",
+        "summary": "Joe Belfiore, a former Microsoft executive, has returned with a new AI app, according to The Verge. Details of the app itself are limited in initial coverage.",
+        "whyItMatters": "Veteran executives leaving major tech companies to build independent AI products shows the continued pull of the AI boom for experienced industry figures.",
+        "whatToWatch": [
+          "Further details on the app's features and availability",
+          "Any funding or backing behind the new venture"
+        ],
+        "questions": [
+          "What does the app do, and who is it built for?",
+          "Is Belfiore working alone or with a team or company?"
+        ],
+        "sources": [
+          {
+            "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+            "publisher": "The Verge",
+            "publishedAt": "2026-12-15T16:30:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T16:30:00.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0,0,100,100",
+        "badge": "Product",
+        "trendScore": 55,
+        "confidence": "medium"
+      },
+      {
+        "id": "tech-0e8558c481",
+        "slug": "science-corp-is-developing-a-living-brain-implant",
+        "lane": "tech",
+        "title": "Science Corp. is developing a 'living' brain implant",
+        "summary": "Wired reports that Science Corp. is working on a brain implant it describes as 'living.' Specifics on the implant's function and timeline are limited in initial coverage.",
+        "whyItMatters": "Brain implant technology is advancing as a competitive field alongside companies like Neuralink, with implications for medical treatment and the broader neurotech industry.",
+        "whatToWatch": [
+          "Further technical details on what makes the implant 'living'",
+          "Any clinical trial or regulatory filings from Science Corp."
+        ],
+        "questions": [
+          "What does 'living' mean for this implant?",
+          "What medical conditions is the implant meant to treat?"
+        ],
+        "sources": [
+          {
+            "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
+            "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
+            "publisher": "Wired",
+            "publishedAt": "2026-12-15T16:00:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-15T16:00:00.000Z",
+        "updatedAt": "2026-12-15T17:12:32.691Z",
+        "imageUrl": "https://media.wired.com/photos/6b208fc2f60c7c4b261cadd3/master/pass/Science_Exclusive-ScienceCorp-ezgif.com-video-to-gif-converter.gif",
+        "badge": "Health Tech",
+        "trendScore": 55,
         "confidence": "medium"
       }
     ]

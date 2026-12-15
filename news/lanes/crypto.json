@@ -1,412 +1,390 @@
 {
   "lane": "crypto",
-  "generatedAt": "2026-12-14T22:43:47.763Z",
-  "contentVersion": 228,
+  "generatedAt": "2026-12-15T17:12:32.691Z",
+  "contentVersion": 229,
   "stories": [
     {
-      "id": "crypto-26d0fcf7af",
-      "slug": "etherscan-discloses-server-breach-linked-to-microsoft-vulnerabilities",
+      "id": "crypto-8e414cac2e",
+      "slug": "redstone-securitize-test-post-quantum-signatures-for-tokenized-fund-da",
       "lane": "crypto",
-      "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-      "summary": "Etherscan disclosed that attackers exploited two Microsoft security flaws to breach some of its servers. The block explorer is one of the most widely used tools for viewing Ethereum transactions and wallet activity. Neither report specifies what data, if any, was taken.",
-      "whyItMatters": "Etherscan is a trusted reference point for verifying on-chain activity, so a breach of its servers raises concerns about data integrity and user trust.",
+      "title": "RedStone, Securitize Test Post-Quantum Signatures for Tokenized Fund Data on Ethereum",
+      "summary": "RedStone and Securitize are testing post-quantum signatures for data feeds tied to BlackRock's BUIDL fund and other tokenized funds on Ethereum. The test targets the oracle data that underpins these tokenized real-world assets. It is an early-stage trial, not a production rollout.",
+      "whyItMatters": "Tokenized funds depend on trusted data feeds, so quantum-resistant signatures protect that infrastructure as the asset class grows.",
       "whatToWatch": [
-        "Further disclosure on the scope of exposed data",
-        "Whether Etherscan confirms any user or API data was accessed",
-        "Patch status for the exploited Microsoft flaws"
+        "Results of the test",
+        "Timeline for any broader rollout",
+        "Whether other oracle providers adopt similar signatures"
       ],
       "questions": [
-        "What data, if any, did attackers actually access?",
-        "Were API keys or user account details exposed?"
+        "What is the timeline for production use?",
+        "Will other data providers follow with similar standards?"
       ],
       "sources": [
         {
-          "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-          "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-14T20:08:57.000Z"
-        },
-        {
-          "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
-          "url": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+          "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+          "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
           "publisher": "The Block",
-          "publishedAt": "2026-12-14T10:24:52.000Z"
+          "publishedAt": "2026-12-15T13:35:02.000Z"
         }
       ],
-      "sourceCount": 2,
-      "publishedAt": "2026-12-14T10:24:52.000Z",
-      "updatedAt": "2026-12-14T22:43:47.763Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TX9FYYN64P6AMBG3Y7JB3Q/hi-top-hacks-so-far.png",
-      "badge": "Security",
-      "trendScore": 77,
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T13:35:02.000Z",
+      "updatedAt": "2026-12-15T17:12:32.691Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2247056224-e1797332932881.jpg",
+      "badge": "Infrastructure",
+      "trendScore": 68,
       "confidence": "medium"
     },
     {
-      "id": "crypto-a0932e6f92",
-      "slug": "bitcoin-bounces-off-its-lows-but-history-suggests-a-full-recovery-coul",
+      "id": "crypto-171d3490dc",
+      "slug": "vitalik-buterin-proposes-160-bit-security-target-to-make-ethereum-ai-p",
       "lane": "crypto",
-      "title": "Bitcoin bounces off its lows, but history suggests a full recovery could take months",
-      "summary": "Bitcoin has bounced from recent lows, but CoinDesk notes that past recoveries of this kind historically took months to play out. CryptoSlate reports bitcoin short positions have roughly tripled, though it points to two potential catalysts that could work against short sellers. Separately, a single bitcoin block processed 11,423 transactions, the most since 2015, while generating only $80 in fees.",
-      "whyItMatters": "A tripling of short interest and a slow-recovery pattern both suggest continued volatility rather than a quick return to prior highs.",
+      "title": "Vitalik Buterin Proposes 160-Bit Security Target to Make Ethereum 'AI-Proof'",
+      "summary": "Ethereum co-founder Vitalik Buterin proposed raising the network's security target to 160 bits. He argued Ethereum needs a stronger cryptographic margin as AI systems grow more capable. The proposal is an early suggestion, not an adopted upgrade.",
+      "whyItMatters": "Security-margin proposals from Ethereum's co-founder often shape the protocol roadmap years ahead, affecting wallets and addresses across the ecosystem.",
       "whatToWatch": [
-        "Whether the cited catalysts materialize and pressure short positions",
-        "How the fee market behaves if transaction volume stays high"
+        "Core developer discussion of the proposal",
+        "Whether a formal EIP follows",
+        "Pushback on migration costs for existing addresses"
       ],
       "questions": [
-        "What are the two catalysts CryptoSlate references?",
-        "Does the unusually low-fee, high-transaction block reflect a lasting fee-market shift?"
+        "What is the migration path for existing addresses?",
+        "How soon could this actually be implemented?"
       ],
       "sources": [
         {
-          "title": "Bitcoin shorts have tripled, but two catalysts could turn the tables on the bears",
-          "url": "https://cryptoslate.com/bitcoin-shorts-have-tripled-but-two-catalysts-could-turn-the-tables-on-the-bears/",
-          "publisher": "CryptoSlate",
-          "publishedAt": "2026-12-14T19:10:08.000Z"
+          "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+          "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-15T07:20:59.000Z"
         },
         {
-          "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
-          "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-14T15:09:46.000Z"
-        },
-        {
-          "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-          "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-14T07:54:15.000Z"
+          "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+          "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publisher": "Cointelegraph",
+          "publishedAt": "2026-12-15T05:38:11.000Z"
         }
       ],
       "sourceCount": 2,
-      "publishedAt": "2026-12-14T07:54:15.000Z",
-      "updatedAt": "2026-12-14T22:43:47.763Z",
-      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/944363f4f174aa846c82fe3ee5a0bfb52091ae75-1920x1030.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "badge": "Analysis",
+      "publishedAt": "2026-12-15T05:38:11.000Z",
+      "updatedAt": "2026-12-15T17:12:32.691Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/getty-buterin-scaled-e1797318205728.jpg",
+      "badge": "Technical",
       "trendScore": 66,
       "confidence": "medium"
     },
     {
-      "id": "crypto-59666cd39b",
-      "slug": "uk-launches-inquiry-into-stablecoins-digital-pound-and-tokenization",
+      "id": "crypto-8ca008eca8",
+      "slug": "chainlink-expands-real-time-nyse-stock-and-etf-data-to-70-blockchains",
       "lane": "crypto",
-      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-      "summary": "UK authorities have opened an inquiry covering stablecoins, a potential digital pound, and asset tokenization. Cointelegraph's report is the only source so far, and details on scope and process are limited.",
-      "whyItMatters": "UK policy on stablecoins and a digital pound could shape rules for issuers and exchanges operating in one of the largest financial markets in Europe.",
+      "title": "Chainlink Expands Real-Time NYSE Stock and ETF Data to 70+ Blockchains",
+      "summary": "Chainlink has extended its oracle network to deliver real-time NYSE stock and ETF price data across more than 70 blockchains. The expansion lets on-chain applications reference traditional equity prices directly. It builds on Chainlink's existing data-feed infrastructure already used across DeFi.",
+      "whyItMatters": "Reliable on-chain access to traditional market data is a building block for tokenized stocks, perps, and cross-asset DeFi products.",
       "whatToWatch": [
-        "Who is leading the inquiry and its submission deadline",
-        "Any early policy signals on stablecoin or digital pound design"
+        "Which protocols integrate the feeds first",
+        "Whether data accuracy holds up during high volatility"
       ],
       "questions": [
-        "Which body is running the inquiry, and what is its timeline?",
-        "How does this relate to the Bank of England's prior digital pound work?"
+        "How is the data sourced and verified for accuracy?"
       ],
       "sources": [
         {
-          "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-          "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-14T13:00:03.000Z"
+          "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+          "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-15T13:31:02.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-14T13:00:03.000Z",
-      "updatedAt": "2026-12-14T22:43:47.763Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T89CTWX5TX8K38KFX6R8BE/hi-a-list-of-most-prominent-fiat-backed-stablecoins-uk-2.jpg",
-      "badge": "Regulatory",
+      "publishedAt": "2026-12-15T13:31:02.000Z",
+      "updatedAt": "2026-12-15T17:12:32.691Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/nyse-scaled-e1797310558223.jpg",
+      "badge": "Infrastructure",
       "trendScore": 63,
       "confidence": "medium"
     },
     {
-      "id": "crypto-0bc796a8e9",
-      "slug": "strategy-s-5-billion-buyback-could-cut-strc-shares-in-circulation-by-h",
+      "id": "crypto-ac3b1d6da8",
+      "slug": "ethereum-staking-exit-queue-outpaces-entries-4-to-1-after-market-sello",
       "lane": "crypto",
-      "title": "Strategy's $5 billion buyback could cut STRC shares in circulation by half",
-      "summary": "Strategy, the bitcoin-holding company led by Michael Saylor, is running a $5 billion buyback program that CryptoSlate says could leave only about half of its original STRC preferred shares outstanding. The report is based on a single source with limited detail on timing.",
-      "whyItMatters": "Changes to Strategy's preferred-share structure affect the capital it can raise to keep buying bitcoin, a key driver of corporate bitcoin demand.",
+      "title": "Ethereum Staking Exit Queue Outpaces Entries 4-to-1 After Market Selloff",
+      "summary": "Ethereum's staking queue has shifted sharply toward exits, with validators leaving outnumbering those entering by more than four to one. The shift follows a broad market selloff. It suggests stakers are de-risking or need liquidity as prices fall.",
+      "whyItMatters": "A heavy exit queue signals stress in the staking market and can affect ETH's effective circulating supply and validator economics.",
       "whatToWatch": [
-        "The pace at which STRC shares are retired",
-        "Whether the buyback affects Strategy's bitcoin purchase cadence"
+        "Whether the exit-to-entry ratio normalizes",
+        "Further ETH price moves",
+        "Any change in staking yields"
       ],
       "questions": [
-        "What is driving the size of this buyback?",
-        "How does it change Strategy's overall leverage?"
+        "Is this driven mainly by large institutional stakers or broad retail exits?"
       ],
       "sources": [
         {
-          "title": "Strategy’s $5 billion buyback spree could leave half its original STRC shares in circulation",
-          "url": "https://cryptoslate.com/strategys-5-billion-buyback-spree-could-leave-half-its-original-strc-shares-in-circulation/",
-          "publisher": "CryptoSlate",
-          "publishedAt": "2026-12-14T21:20:06.000Z"
+          "title": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+          "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-15T12:03:46.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-14T21:20:06.000Z",
-      "updatedAt": "2026-12-14T22:43:47.763Z",
-      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/strategy-share-return-loop.webp",
-      "badge": "Corporate",
-      "trendScore": 61,
-      "confidence": "low"
+      "publishedAt": "2026-12-15T12:03:46.000Z",
+      "updatedAt": "2026-12-15T17:12:32.691Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238606977-scaled.jpg",
+      "badge": "Markets",
+      "trendScore": 62,
+      "confidence": "medium"
     },
     {
       "id": "crypto-6d7cc9b079",
       "slug": "bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-fro",
       "lane": "crypto",
-      "title": "Bitcoin's forced selling is over, says analyst who called the crash from $126,000",
-      "summary": "An analyst who previously predicted bitcoin's crash from $126,000 now says forced selling has ended, according to CoinDesk. The call comes as bitcoin snapped a nine-week losing streak with a near-3% gain. Cointelegraph also reports that holders moved $30 billion out of quantum-vulnerable addresses in the past week.",
-      "whyItMatters": "An end to forced selling would remove a major source of downward price pressure, while the quantum-vulnerable address migration points to growing security concerns among large holders.",
+      "title": "Bitcoin Slides to $44,000 as Equities Selloff and Tax-Loss Selling Combine",
+      "summary": "Bitcoin fell to around $44,000, pressured by a broader equities selloff and year-end tax-loss harvesting. One analyst who previously called the decline from $126,000 says the forced-selling phase of the move may now be over. The price remains well below its prior highs.",
+      "whyItMatters": "The drawdown shows crypto trading increasingly in step with risk assets, and year-end tax flows can amplify moves beyond fundamentals.",
       "whatToWatch": [
-        "Whether the losing-streak reversal holds in coming weeks",
-        "Continued movement of funds out of quantum-vulnerable addresses"
+        "Whether selling pressure eases after year-end",
+        "Direction of the broader equities market",
+        "Signs of a bitcoin price rebound"
       ],
       "questions": [
-        "What specifically counts as \"forced selling\" here—liquidations, margin calls, or something else?",
-        "What triggered the sudden focus on quantum-vulnerable addresses now?"
+        "Is the 'forced selling is over' call reliable, or just one analyst's view?"
       ],
       "sources": [
+        {
+          "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+          "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-15T08:38:32.000Z"
+        },
         {
           "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
           "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
           "publisher": "CoinDesk",
           "publishedAt": "2026-12-14T06:29:54.000Z"
-        },
-        {
-          "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-          "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-14T02:25:13.000Z"
-        },
-        {
-          "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-          "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-14T00:02:43.000Z"
         }
       ],
       "sourceCount": 2,
-      "publishedAt": "2026-12-14T00:02:43.000Z",
-      "updatedAt": "2026-12-14T22:43:47.763Z",
-      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/930abf9d2e281974b1e1d32960ddaec705148b13-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "badge": "Analysis",
+      "publishedAt": "2026-12-14T06:29:54.000Z",
+      "updatedAt": "2026-12-15T17:12:32.691Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1403389740-scaled.jpg",
+      "badge": "Markets",
+      "trendScore": 62,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-af75840c1f",
+      "slug": "zama-brings-confidential-tokens-to-bnb-chain-targets-2027-mainnet-laun",
+      "lane": "crypto",
+      "title": "Zama Brings Confidential Tokens to BNB Chain, Targets 2027 Mainnet Launch",
+      "summary": "Zama, known for confidential computing technology on Ethereum, is expanding to BNB Chain with confidential token functionality. The company is targeting a mainnet launch in 2027. The move takes Zama beyond its original single-chain focus toward multi-chain privacy infrastructure.",
+      "whyItMatters": "On-chain privacy for tokens and transactions remains a gap in public blockchains, and multi-chain support could broaden adoption.",
+      "whatToWatch": [
+        "Progress toward the 2027 mainnet target",
+        "Any testnet milestones before launch",
+        "Other chains Zama may add"
+      ],
+      "questions": [
+        "What does 'confidential tokens' mean technically: full encryption or selective disclosure?"
+      ],
+      "sources": [
+        {
+          "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-15T11:05:02.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T11:05:02.000Z",
+      "updatedAt": "2026-12-15T17:12:32.691Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2122332814.jpg",
+      "badge": "Technical",
       "trendScore": 61,
       "confidence": "medium"
     },
     {
-      "id": "crypto-22576def75",
-      "slug": "us-disrupts-akira-ransomware-network-after-3m-usdt-seizure",
+      "id": "crypto-45aecc9388",
+      "slug": "share-of-bitcoin-supply-held-at-a-loss-hits-11-year-high",
       "lane": "crypto",
-      "title": "US disrupts Akira ransomware network after $3M USDT seizure",
-      "summary": "US authorities disrupted the Akira ransomware network following the seizure of $3 million in USDT linked to the group, per Cointelegraph. The report does not specify how the funds were tracked or which platform held them.",
-      "whyItMatters": "The action shows law enforcement increasingly using stablecoin transaction tracing to disrupt ransomware operations, a recurring theme in crypto's illicit-finance scrutiny.",
+      "title": "Share of Bitcoin Supply Held at a Loss Hits 11-Year High",
+      "summary": "The share of bitcoin's circulating supply sitting at an unrealized loss has reached its highest level in 11 years, per on-chain data. The metric rose as bitcoin erased what would have been its first weekly gain since October. It shows how deep and prolonged the recent drawdown has been for holders.",
+      "whyItMatters": "A high share of supply underwater has historically coincided with capitulation phases and can signal shifting investor sentiment.",
       "whatToWatch": [
-        "Any follow-up arrests or indictments tied to the network",
-        "Additional seizures connected to the same group"
+        "Whether the metric keeps climbing",
+        "Any stabilization in bitcoin's price"
       ],
       "questions": [
-        "Which exchange or platform held the seized USDT?",
-        "How much of Akira's total funds remain unrecovered?"
+        "How does this level compare with prior cycle bottoms?"
       ],
       "sources": [
         {
-          "title": "US disrupts Akira ransomware network following $3M USDT seizure",
-          "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-14T21:27:06.000Z"
+          "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+          "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-15T16:05:02.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-14T21:27:06.000Z",
-      "updatedAt": "2026-12-14T22:43:47.763Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V2D95A1XHZEEPNNJPMX02J/hi-china-exit-scam-1.png",
-      "badge": "Enforcement",
+      "publishedAt": "2026-12-15T16:05:02.000Z",
+      "updatedAt": "2026-12-15T17:12:32.691Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1472939339-e1797349355177.jpg",
+      "badge": "Analysis",
       "trendScore": 60,
       "confidence": "medium"
     },
     {
-      "id": "crypto-d7b2dbfda5",
-      "slug": "massachusetts-top-court-reopens-door-for-state-to-halt-kalshi-sports-c",
+      "id": "crypto-af9d977c7d",
+      "slug": "buterin-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
       "lane": "crypto",
-      "title": "Massachusetts' top court reopens door for state to halt Kalshi sports contracts",
-      "summary": "Massachusetts' highest court issued a ruling that upholds, or reopens, the state's ability to block Kalshi's sports-related prediction contracts, according to Cointelegraph and CoinDesk. The case touches on the broader fight over whether federally regulated event contracts can override state gambling law.",
-      "whyItMatters": "Prediction markets like Kalshi increasingly overlap with crypto trading platforms, and this ruling could influence how other states handle similar federal-versus-state disputes.",
+      "title": "Buterin: Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+      "summary": "Vitalik Buterin said Ethereum should raise its cryptographic security target to 160 bits. He cited concerns that advancing AI could eventually threaten current encryption assumptions. The proposal is a suggestion at this stage, not a formal upgrade.",
+      "whyItMatters": "Buterin's technical proposals often set the direction for Ethereum's long-term roadmap, including wallet and protocol design.",
       "whatToWatch": [
-        "Whether Kalshi appeals the ruling further",
-        "How other states react or file similar challenges"
+        "Developer community reaction to the proposal",
+        "Whether a formal upgrade proposal follows"
       ],
       "questions": [
-        "Will Kalshi take this to federal court?",
-        "Does this ruling set a precedent other states are likely to follow?"
+        "How urgent is the AI-related threat he describes, and over what timeframe?"
       ],
       "sources": [
         {
-          "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-          "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-14T22:29:25.000Z"
-        },
+          "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+          "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+          "publisher": "Decrypt",
+          "publishedAt": "2026-12-15T11:50:46.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T11:50:46.000Z",
+      "updatedAt": "2026-12-15T17:12:32.691Z",
+      "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png@png",
+      "badge": "Technical",
+      "trendScore": 58,
+      "confidence": "low"
+    },
+    {
+      "id": "crypto-2f8ebe6327",
+      "slug": "gemini-says-it-may-sell-bitcoin-to-cover-redemptions-on-proposed-yield",
+      "lane": "crypto",
+      "title": "Gemini Says It May Sell Bitcoin to Cover Redemptions on Proposed Yield Product",
+      "summary": "Gemini disclosed it may need to sell bitcoin holdings to meet redemption requests on a proposed $50 million retail yield product. The disclosure flags a potential liquidity risk built into the product's structure. Full terms and the product's current status were not detailed.",
+      "whyItMatters": "Redemption mechanics that rely on selling underlying crypto can create forced-selling pressure and expose risks in retail yield products.",
+      "whatToWatch": [
+        "Whether the product launches as proposed",
+        "Any regulatory review of the structure",
+        "Redemption activity once the product is live"
+      ],
+      "questions": [
+        "What are the product's specific terms?",
+        "How large is the redemption risk in practice?"
+      ],
+      "sources": [
         {
-          "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
-          "url": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
+          "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+          "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
           "publisher": "CoinDesk",
-          "publishedAt": "2026-12-14T16:45:07.000Z"
+          "publishedAt": "2026-12-15T17:03:53.000Z"
         }
       ],
-      "sourceCount": 2,
-      "publishedAt": "2026-12-14T16:45:07.000Z",
-      "updatedAt": "2026-12-14T22:43:47.763Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T17:03:53.000Z",
+      "updatedAt": "2026-12-15T17:12:32.691Z",
+      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/f93a68faff56e9b07fbb81cf8ad37ba84d47c186-4920x2768.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
       "badge": "Regulatory",
-      "trendScore": 59,
+      "trendScore": 56,
       "confidence": "medium"
     },
     {
-      "id": "crypto-dfccc09979",
-      "slug": "trezor-says-more-customer-data-has-been-exposed",
+      "id": "crypto-c737483ac0",
+      "slug": "coinbase-launches-us-stock-perpetual-futures-with-57-listings",
       "lane": "crypto",
-      "title": "Trezor says more customer data has been exposed",
-      "summary": "Bitcoin wallet maker Trezor disclosed that additional customer data has been exposed, according to Decrypt. The report gives limited detail on the cause or scale of this latest exposure.",
-      "whyItMatters": "Hardware wallet makers hold sensitive customer information, and repeated exposures raise phishing and privacy risks for self-custody users.",
+      "title": "Coinbase Launches US Stock Perpetual Futures With 57 Listings",
+      "summary": "Coinbase has launched perpetual futures on individual US stocks, including JPMorgan, Visa, and Tesla, with 57 listings at launch. The product gives traders leveraged, derivative exposure to equities through Coinbase's platform. It extends the exchange's push into derivative and tokenized equity products.",
+      "whyItMatters": "Stock perps on a major crypto exchange blur the line between crypto and traditional equity trading and raise new regulatory questions.",
       "whatToWatch": [
-        "Trezor's full disclosure of what data was exposed",
-        "Whether affected customers are notified directly"
+        "Regulatory response to the launch",
+        "Trading volumes on the new listings",
+        "Whether more stocks get added"
       ],
       "questions": [
-        "What caused this latest exposure?",
-        "Is it connected to a previous Trezor data incident?"
+        "What regulatory framework governs these US stock perps?"
       ],
       "sources": [
         {
-          "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-          "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-          "publisher": "Decrypt",
-          "publishedAt": "2026-12-14T17:46:03.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-14T17:46:03.000Z",
-      "updatedAt": "2026-12-14T22:43:47.763Z",
-      "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/trezor-safe-7-decrypt-style-gID_7.jpg@png",
-      "badge": "Security",
-      "trendScore": 58,
-      "confidence": "low"
-    },
-    {
-      "id": "crypto-67a160de10",
-      "slug": "strategy-buys-another-500-bitcoin-for-24-million-as-btc-snaps-losing-s",
-      "lane": "crypto",
-      "title": "Strategy buys another 500 bitcoin for $24 million as BTC snaps losing streak",
-      "summary": "Michael Saylor's Strategy acquired another 500 bitcoin for about $24 million, according to The Block. The purchase came as bitcoin ended a nine-week losing streak.",
-      "whyItMatters": "Continued accumulation shows Strategy holding to its bitcoin strategy despite a rough recent stretch for the asset, a signal watched as a gauge of corporate treasury demand.",
-      "whatToWatch": [
-        "Strategy's next disclosed purchase and its running total holdings",
-        "Whether bitcoin's price trend continues to improve"
-      ],
-      "questions": [
-        "Will Strategy's purchase pace pick back up from recent levels?"
-      ],
-      "sources": [
-        {
-          "title": "‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
-          "url": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
+          "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+          "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
           "publisher": "The Block",
-          "publishedAt": "2026-12-14T13:08:05.000Z"
+          "publishedAt": "2026-12-15T16:00:00.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-14T13:08:05.000Z",
-      "updatedAt": "2026-12-14T22:43:47.763Z",
-      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302328486-scaled.jpg",
-      "badge": "Corporate",
-      "trendScore": 58,
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "updatedAt": "2026-12-15T17:12:32.691Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2249757135-scaled.jpg",
+      "badge": "Product",
+      "trendScore": 55,
       "confidence": "medium"
     },
     {
-      "id": "crypto-7724dc0831",
-      "slug": "influencer-s-plan-to-unmask-satoshi-nakamoto-falls-through",
+      "id": "crypto-b2215f42b7",
+      "slug": "bitcoin-fell-below-44-000-while-options-on-blackrock-s-bitcoin-etf-wer",
       "lane": "crypto",
-      "title": "Influencer's plan to 'unmask' Satoshi Nakamoto falls through",
-      "summary": "An influencer known as Clavicular, associated with \"looksmaxxing\" content, had reportedly planned to reveal the identity of bitcoin creator Satoshi Nakamoto, but Decrypt reports the reveal did not happen. Details on what was planned or why it fell apart are thin.",
-      "whyItMatters": "Satoshi's identity remains one of crypto's enduring open questions, and claims like this one recur periodically without verified evidence.",
+      "title": "Bitcoin Fell Below $44,000 While Options on BlackRock's Bitcoin ETF Were Closed",
+      "summary": "Bitcoin dropped below $44,000 during a window when Nasdaq's options market for BlackRock's spot bitcoin ETF was closed. The timing meant some traders could not hedge or react to the move through that venue. It adds to a volatile stretch for bitcoin this week.",
+      "whyItMatters": "Gaps in derivatives market availability during sharp price moves can amplify volatility and complicate risk management for ETF-linked traders.",
       "whatToWatch": [
-        "Whether any follow-up claim or evidence surfaces"
+        "Options market hours going forward",
+        "Whether this gap recurs during volatile sessions"
       ],
       "questions": [
-        "What stopped the planned reveal?",
-        "Was there any actual evidence behind the claim?"
+        "Why were the options closed at that time, and could that be avoided?"
       ],
       "sources": [
         {
-          "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-          "url": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-          "publisher": "Decrypt",
-          "publishedAt": "2026-12-14T22:36:03.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-14T22:36:03.000Z",
-      "updatedAt": "2026-12-14T22:43:47.763Z",
-      "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/Homem-Pensativo-em-Estilo-Pop-Art-gID_7.png@png",
-      "trendScore": 57,
-      "confidence": "low"
-    },
-    {
-      "id": "crypto-0913dc9073",
-      "slug": "what-happens-to-your-kyc-passport-photo-after-you-move-bitcoin-off-an-",
-      "lane": "crypto",
-      "title": "What happens to your KYC passport photo after you move bitcoin off an exchange?",
-      "summary": "CryptoSlate examines a common question for crypto users: once someone withdraws bitcoin from an exchange, what happens to the passport images and other identity documents collected during KYC onboarding. The piece looks at how exchanges handle retention of that data, though specifics on policy and duration are limited in the single source.",
-      "whyItMatters": "Mandatory KYC leaves sensitive identity documents with exchanges indefinitely, a growing privacy concern as more users move toward self-custody.",
-      "whatToWatch": [
-        "Any regulatory guidance on exchange data retention limits",
-        "Exchange policy changes on deleting KYC documents"
-      ],
-      "questions": [
-        "How long do exchanges typically retain KYC documents?",
-        "Do any regulations require deletion after account closure?"
-      ],
-      "sources": [
-        {
-          "title": "If I move my Bitcoin off an exchange what happens to the photos of my passport used for KYC?",
-          "url": "https://cryptoslate.com/i-can-move-my-bitcoin-off-an-exchange-who-still-has-a-copy-of-my-passport/",
+          "title": "Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed",
+          "url": "https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/",
           "publisher": "CryptoSlate",
-          "publishedAt": "2026-12-14T22:20:12.000Z"
+          "publishedAt": "2026-12-15T15:00:10.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-14T22:20:12.000Z",
-      "updatedAt": "2026-12-14T22:43:47.763Z",
-      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-passport-kyc-exchange.webp",
-      "badge": "Explainer",
-      "trendScore": 57,
+      "publishedAt": "2026-12-15T15:00:10.000Z",
+      "updatedAt": "2026-12-15T17:12:32.691Z",
+      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-options-night-shutter.webp",
+      "badge": "Markets",
+      "trendScore": 55,
       "confidence": "low"
     },
     {
-      "id": "crypto-dd8cd9bc2b",
-      "slug": "drift-s-150-million-recovery-plan-collapses-as-successor-exchange-shut",
+      "id": "crypto-ec6f7954df",
+      "slug": "bank-of-england-keeps-40-billion-cap-in-final-uk-stablecoin-rules",
       "lane": "crypto",
-      "title": "Drift's $150 million recovery plan collapses as successor exchange shuts down",
-      "summary": "A $150 million recovery plan tied to Drift has fallen apart after the exchange meant to carry it out shut down, according to Cointelegraph. The single source does not detail what the original incident was or who is affected.",
-      "whyItMatters": "The collapse is a setback for anyone relying on the plan to recover funds, and it highlights the risk of depending on a single successor platform to execute a recovery.",
+      "title": "Bank of England Keeps £40 Billion Cap in Final UK Stablecoin Rules",
+      "summary": "The Bank of England has finalized its UK stablecoin framework and kept the proposed £40 billion cap. The cap limits how much individual stablecoin issuers can hold or issue under the new regime. The decision gives regulatory certainty to issuers operating in the UK.",
+      "whyItMatters": "The cap shapes how large stablecoin issuers can scale in the UK and signals the Bank's cautious stance on systemic risk.",
       "whatToWatch": [
-        "Whether an alternative recovery path is proposed",
-        "Response from affected users or creditors"
+        "Issuer responses to the final rules",
+        "The implementation timeline",
+        "How the UK cap compares with EU and US stablecoin rules"
       ],
       "questions": [
-        "Why did the successor exchange shut down?",
-        "What recourse, if any, remains for those owed funds?"
+        "Which issuers are most affected by the cap?",
+        "How will they adjust their UK operations?"
       ],
       "sources": [
         {
-          "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-          "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-14T18:18:19.000Z"
+          "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-15T15:10:47.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-14T18:18:19.000Z",
-      "updatedAt": "2026-12-14T22:43:47.763Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TKQBJ2KWSEVWP3KHXG2MJC/hi-who-will-launch-altcoins-futures-not-cme-nft.png",
-      "badge": "Incident",
-      "trendScore": 57,
+      "publishedAt": "2026-12-15T15:10:47.000Z",
+      "updatedAt": "2026-12-15T17:12:32.691Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2287611511-scaled.jpg",
+      "badge": "Regulatory",
+      "trendScore": 54,
       "confidence": "medium"
     }
   ]
