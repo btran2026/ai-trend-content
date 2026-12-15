@@ -1,7 +1,26 @@
 {
-  "contentVersion": 27,
-  "generatedAt": "2026-09-28T23:26:29.518Z",
+  "contentVersion": 28,
+  "generatedAt": "2026-12-15T23:05:40.281Z",
   "models": [
+    {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "openness": "closed",
+      "license": "unknown",
+      "contextTokens": null,
+      "priceInPerMTok": null,
+      "priceOutPerMTok": null,
+      "status": "current",
+      "firstSeenAt": "2026-12-15T23:05:40.281Z",
+      "timeline": [
+        {
+          "at": "2026-12-15T23:05:40.281Z",
+          "what": "Codex 0.178.0 sets GPT-6.3 Astra as the default model for the Codex CLI.",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0"
+        }
+      ]
+    },
     {
       "id": "claude-sonnet-5-5",
       "name": "Claude Sonnet 5.5",
