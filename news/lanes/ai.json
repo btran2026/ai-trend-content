@@ -1,7 +1,7 @@
 {
   "lane": "ai",
-  "generatedAt": "2026-12-15T23:15:32.709Z",
-  "contentVersion": 84,
+  "generatedAt": "2026-12-16T17:05:04.416Z",
+  "contentVersion": 85,
   "stories": [
     {
       "id": "ai-tutorial-software-factory-seven-agents",
@@ -123,22 +123,174 @@
           "Record per-task runtime and token cost so expensive stages can be redesigned"
         ]
       },
-      "updatedAt": "2026-12-15T23:15:32.709Z"
+      "updatedAt": "2026-12-16T17:05:04.416Z"
+    },
+    {
+      "id": "ai-bc9e82c2ed",
+      "slug": "allstate-has-been-attacked-almost-continuously-by-ai-tools",
+      "lane": "ai",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "summary": "A Hacker News post says Allstate has faced near-constant attacks from AI tools. The post does not explain the attack method. It appeared on December 16, 2026.",
+      "whyItMatters": "It points to a wider trend: AI tools now let attackers hit companies at scale, not just occasionally.",
+      "whatToWatch": [
+        "An official statement from Allstate",
+        "Details on which AI tools attackers use"
+      ],
+      "questions": [
+        "What kind of attack is this — fraud, scraping, or a breach?",
+        "Does this affect only Allstate, or the whole insurance industry?"
+      ],
+      "sources": [
+        {
+          "title": "Allstate has been attacked almost continuously by AI tools",
+          "url": "https://www.allstate.com/serviceupdate",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-16T16:22:03Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T16:22:03Z",
+      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "badge": "Security",
+      "trendScore": 48,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-467051d5f6",
+      "slug": "new-method-promises-much-faster-lossless-compression-with-llms",
+      "lane": "ai",
+      "title": "New Method Promises Much Faster Lossless Compression With LLMs",
+      "summary": "A blog post describes a new way to use large language models for lossless compression. The author claims it runs much faster than current methods. Hacker News surfaced the post on December 16, 2026. Exact benchmark numbers are not available yet.",
+      "whyItMatters": "Faster LLM-based compression could cut storage and bandwidth costs for any system that handles large amounts of data.",
+      "whatToWatch": [
+        "Independent benchmarks against tools like zstd",
+        "Signs of real-world adoption outside research"
+      ],
+      "questions": [
+        "How much faster is it, in concrete numbers?",
+        "Is it ready for production use today?"
+      ],
+      "sources": [
+        {
+          "title": "Way faster lossless compression with LLMs",
+          "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-16T01:42:12Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T01:42:12Z",
+      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "badge": "Research",
+      "trendScore": 43,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-511354e880",
+      "slug": "ai-newsletter-flags-reaction-to-gpt-6-3",
+      "lane": "ai",
+      "title": "AI Newsletter Flags Reaction to 'GPT-6.3'",
+      "summary": "Latent Space's AI newsletter ran a roundup on December 16, 2026, with a headline about 'GPT-6.3.' The piece is a digest, not an official OpenAI announcement. The underlying facts about GPT-6.3 are not yet confirmed.",
+      "whyItMatters": "If GPT-6.3 is a real new OpenAI model, it marks another step in the GPT lineage that readers track against rival labs.",
+      "whatToWatch": [
+        "An official OpenAI announcement or release notes",
+        "Independent confirmation of what the model actually changes"
+      ],
+      "questions": [
+        "Is GPT-6.3 a released model or an internal test build?",
+        "What does it add over earlier GPT versions?"
+      ],
+      "sources": [
+        {
+          "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+          "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+          "publisher": "Latent Space",
+          "publishedAt": "2026-12-16T05:10:37.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T05:10:37.000Z",
+      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "imageUrl": "https://latent.space/og/card/post/ainews-template-substack-style-bd107cc9b44bc123/5bad35fa05860a34526bfdc067eef2c8d4c512513bba81283835bc69c04a77bc.png",
+      "trendScore": 42,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-4c652b4198",
+      "slug": "brex-tests-openai-s-daybreak-tool-to-speed-up-security-reviews",
+      "lane": "ai",
+      "title": "Brex Tests OpenAI's Daybreak Tool to Speed Up Security Reviews",
+      "summary": "OpenAI published a customer story on December 16, 2026. It describes Brex testing a tool called Daybreak to speed up security reviews. The story describes an early pilot, not a full rollout.",
+      "whyItMatters": "It shows OpenAI pushing into enterprise security work, where speed and accuracy both carry real business risk.",
+      "whatToWatch": [
+        "Whether Daybreak becomes a broader OpenAI product",
+        "Results Brex reports from using the tool over time"
+      ],
+      "questions": [
+        "Is Daybreak a standalone product or an internal OpenAI tool?",
+        "How much of the review process does it automate versus assist?"
+      ],
+      "sources": [
+        {
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-16T00:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill",
+      "badge": "Enterprise",
+      "trendScore": 41,
+      "confidence": "medium"
+    },
+    {
+      "id": "ai-bab42aca15",
+      "slug": "deutsche-telekom-showcases-ai-driven-customer-conversations",
+      "lane": "ai",
+      "title": "Deutsche Telekom Showcases AI-Driven Customer Conversations",
+      "summary": "OpenAI published a customer story on December 16, 2026. It describes how Deutsche Telekom uses conversational AI to connect with customers. The post is a case study, not a new product launch.",
+      "whyItMatters": "It signals AI assistants moving deeper into telecom customer service, a sector with huge call volumes and cost pressure.",
+      "whatToWatch": [
+        "How widely Deutsche Telekom rolls this out",
+        "Whether other telecom carriers follow with similar deployments"
+      ],
+      "questions": [
+        "What OpenAI technology powers the deployment?",
+        "What is the measured impact on cost or customer satisfaction?"
+      ],
+      "sources": [
+        {
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-16T00:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
+      "badge": "Enterprise",
+      "trendScore": 41,
+      "confidence": "medium"
     },
     {
       "id": "ai-4474ad40f1",
       "slug": "openai-publishes-essay-on-dynamic-weird-machine-programming",
       "lane": "ai",
-      "title": "OpenAI publishes essay on 'dynamic weird machine' programming",
-      "summary": "OpenAI posted a piece titled \"Dynamic Weird Machine Programming\" on December 15, 2026. The title points to work on 'weird machines,' a term for unintended computation found inside a system, applied in a dynamic setting. No other detail about the content is available yet.",
-      "whyItMatters": "OpenAI's own technical essays often set the terms for how the field discusses model behavior and safety, so this piece is worth tracking once more detail emerges.",
+      "title": "OpenAI Publishes 'Dynamic Weird Machine Programming' Research",
+      "summary": "OpenAI posted an article called 'Dynamic Weird Machine Programming' on December 15, 2026. The title gives little detail on its own. 'Weird machine' is a term from computer security research, so the post likely covers a technical security topic.",
+      "whyItMatters": "If this is security research, it could shape how defenders and attackers think about exploiting software.",
       "whatToWatch": [
-        "Full content of the essay and its stated purpose",
-        "Whether it ties to a safety, security, or capability angle"
+        "The full post for technical detail",
+        "Reaction from the security research community"
       ],
       "questions": [
-        "What system or model does this concept apply to?",
-        "Is this safety research, security research, or a capability announcement?"
+        "What does 'weird machine' mean in this context?",
+        "Is this applied research or a theoretical exploration?"
       ],
       "sources": [
         {
@@ -150,26 +302,26 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-15T18:00:00.000Z",
-      "updatedAt": "2026-12-15T23:15:32.709Z",
+      "updatedAt": "2026-12-16T17:05:04.416Z",
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
       "badge": "Research",
-      "trendScore": 56,
+      "trendScore": 41,
       "confidence": "medium"
     },
     {
       "id": "ai-4655025a19",
       "slug": "google-deepmind-details-how-gemini-4-is-helping-scientists-speed-up-re",
       "lane": "ai",
-      "title": "Google DeepMind details how Gemini 4 is helping scientists speed up research",
-      "summary": "Google DeepMind published a post describing how its Gemini 4 model is being used by scientists to accelerate their research. The post frames Gemini 4 as a tool for real scientific work, not just a general chat assistant.",
-      "whyItMatters": "Positioning a flagship model around scientific research is a direct bid for a high-value, high-credibility use case, and it sharpens Google's competition with OpenAI and Anthropic over who serves researchers best.",
+      "title": "Google Says Gemini 4 Is Helping Scientists Speed Up Research",
+      "summary": "Google DeepMind published a blog post on December 15, 2026. It describes how its Gemini 4 model helps scientists speed up their research. The post is a case study written by Google itself.",
+      "whyItMatters": "It is part of a wider push by frontier labs to show AI models driving real scientific results, not just chat or coding.",
       "whatToWatch": [
-        "Specific scientific case studies Google highlights going forward",
-        "Independent researcher feedback on real-world gains"
+        "Specific research results or papers tied to Gemini 4",
+        "Independent validation from scientists outside Google's own post"
       ],
       "questions": [
-        "Which scientific fields and tasks does this cover?",
-        "How is 'accelerate' being measured?"
+        "Which fields or institutions use Gemini 4 this way?",
+        "How much of the speedup is measurable versus anecdotal?"
       ],
       "sources": [
         {
@@ -181,25 +333,56 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-15T17:30:00.000Z",
-      "updatedAt": "2026-12-15T23:15:32.709Z",
+      "updatedAt": "2026-12-16T17:05:04.416Z",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
-      "trendScore": 55,
+      "badge": "Research",
+      "trendScore": 40,
       "confidence": "medium"
+    },
+    {
+      "id": "ai-8aae19edda",
+      "slug": "advocacy-call-urges-congress-to-protect-open-source-and-open-weight-ai",
+      "lane": "ai",
+      "title": "Advocacy Call Urges Congress to Protect Open-Source and Open-Weight AI",
+      "summary": "A post on Hacker News on December 16, 2026, calls on the U.S. Congress to protect open source and open-weight AI. The source does not name a specific bill or policy behind the call.",
+      "whyItMatters": "Open-weight models face real regulatory risk now, and this kind of advocacy could shape rules on who may build and release AI models.",
+      "whatToWatch": [
+        "Any specific bill or rule the call responds to",
+        "Congressional response or hearings on open-weight AI policy"
+      ],
+      "questions": [
+        "What specific threat or policy drove this call?",
+        "Who backs the statement, and how much support does it have?"
+      ],
+      "sources": [
+        {
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "url": "https://openintelligence.foundation/protect-open-models/",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-16T00:36:57Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T00:36:57Z",
+      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "badge": "Regulatory",
+      "trendScore": 39,
+      "confidence": "low"
     },
     {
       "id": "ai-ec5a269379",
       "slug": "harbor-emerges-as-a-standard-for-ai-agent-evaluation-manifest-s-alex-s",
       "lane": "ai",
-      "title": "Harbor emerges as a standard for AI agent evaluation, Manifest's Alex Shaw explains",
-      "summary": "A Latent Space podcast episode features Alex Shaw of Manifest discussing how a tool called Harbor became a widely used standard for evaluating AI agents. The episode covers the path Harbor took to that position.",
-      "whyItMatters": "As more companies ship autonomous agents, a shared way to measure whether those agents actually work becomes a real industry need, and a de facto standard shapes how everyone else benchmarks.",
+      "title": "Harbor Becomes a Standard for AI Agent Evaluations, Says Manifest's Alex Shaw",
+      "summary": "Latent Space published a post on December 15, 2026, with Alex Shaw of Manifest. He describes how Harbor became a standard tool for evaluating AI agents. The report does not detail Harbor's exact methodology.",
+      "whyItMatters": "As companies deploy more AI agents, a trusted, common way to evaluate them matters for safety and for fair comparisons.",
       "whatToWatch": [
-        "Further adoption of Harbor across agent builders",
-        "Any rival evaluation frameworks responding to its position"
+        "Adoption of Harbor by other companies building or evaluating agents",
+        "Published benchmarks that use the Harbor standard"
       ],
       "questions": [
-        "What exactly does Harbor measure, and who built it?",
-        "How is 'standard' status defined here?"
+        "What makes Harbor different from other agent eval frameworks?",
+        "Is Harbor open source or a commercial Manifest product?"
       ],
       "sources": [
         {
@@ -211,24 +394,26 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-15T21:51:03.000Z",
-      "updatedAt": "2026-12-15T23:15:32.709Z",
+      "updatedAt": "2026-12-16T17:05:04.416Z",
       "imageUrl": "https://i.ytimg.com/vi/RCHv_id4yJU/maxresdefault.jpg",
-      "badge": "Ecosystem",
-      "trendScore": 51,
+      "badge": "Analysis",
+      "trendScore": 36,
       "confidence": "low"
     },
     {
       "id": "ai-3234257a61",
       "slug": "openai-publishes-essay-titled-the-judgement-bubble",
       "lane": "ai",
-      "title": "OpenAI publishes essay titled \"The Judgement Bubble\"",
-      "summary": "OpenAI posted an essay called \"The Judgement Bubble\" on December 15, 2026. The title suggests a reflection on judgment that may be inflated or distorted, though the available information does not specify whether it concerns AI evaluation methods, hype, or something else.",
-      "whyItMatters": "Essays from OpenAI itself often frame how the industry talks about AI's limits and risks, so a piece on 'judgement' bubbles is worth tracking once its argument is clear.",
+      "title": "OpenAI Essay Warns of a 'Judgement Bubble'",
+      "summary": "OpenAI published a post called 'The judgement bubble' on December 15, 2026. The title suggests a warning about over-reliance on judgement, possibly tied to AI evaluation. The available report does not spell out the full argument.",
+      "whyItMatters": "If this covers how AI systems or people judge quality and risk, it touches a core problem in AI safety and evaluation.",
       "whatToWatch": [
-        "The essay's actual argument and subject once reviewed in full"
+        "The full argument and examples in the essay",
+        "Reaction from AI safety and evaluation researchers"
       ],
       "questions": [
-        "Does 'judgement' here mean model evaluation, market hype, or human decision-making?"
+        "What does 'judgement bubble' refer to?",
+        "Does the post propose a fix, or just name the problem?"
       ],
       "sources": [
         {
@@ -240,26 +425,26 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-15T18:00:00.000Z",
-      "updatedAt": "2026-12-15T23:15:32.709Z",
+      "updatedAt": "2026-12-16T17:05:04.416Z",
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
       "badge": "Analysis",
-      "trendScore": 51,
+      "trendScore": 36,
       "confidence": "medium"
     },
     {
       "id": "ai-48433b39df",
       "slug": "google-deepmind-unveils-lyria-4-pushing-music-generation-toward-co-pro",
       "lane": "ai",
-      "title": "Google DeepMind unveils Lyria 4, pushing music generation toward co-production",
-      "summary": "Google DeepMind introduced Lyria 4, a new version of its music generation model. The post frames Lyria 4 as moving past one-shot generation toward acting as a collaborator in music production.",
-      "whyItMatters": "AI music tools are a fast-moving competitive front against players like Suno and Udio, and a shift toward co-production signals Google is chasing working musicians, not just casual generation.",
+      "title": "Google Unveils Lyria 4, Its Next Music Generation Model",
+      "summary": "Google DeepMind introduced Lyria 4 on December 15, 2026. The post describes it as evolving music generation into 'co-production.' This frames Lyria 4 as a shift from simple generation toward working alongside human musicians.",
+      "whyItMatters": "It shows a major lab pushing generative AI deeper into creative tools, raising the stakes for rivals and for musicians navigating AI in their work.",
       "whatToWatch": [
-        "Where and when Lyria 4 becomes broadly available",
-        "Reaction from musicians and producers to the co-production framing"
+        "How co-production works in practice for musicians",
+        "Availability of Lyria 4 beyond Google's own products"
       ],
       "questions": [
-        "What does 'co-production' mean in practice versus straight generation?",
-        "How are rights and attribution handled for AI-assisted tracks?"
+        "What changes from Lyria 3 to Lyria 4?",
+        "How much creative control does a human keep in co-production mode?"
       ],
       "sources": [
         {
@@ -271,193 +456,10 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-15T18:00:00.000Z",
-      "updatedAt": "2026-12-15T23:15:32.709Z",
+      "updatedAt": "2026-12-16T17:05:04.416Z",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp",
-      "trendScore": 51,
-      "confidence": "medium"
-    },
-    {
-      "id": "ai-72acf6de75",
-      "slug": "google-brings-lyria-4-to-flow-music",
-      "lane": "ai",
-      "title": "Google brings Lyria 4 to Flow Music",
-      "summary": "Google is rolling out its newly announced Lyria 4 model inside its Flow Music product. This pairs the model announcement with an immediate product integration for users.",
-      "whyItMatters": "Shipping a new model straight into a consumer-facing product the same day shows Google moving fast to convert model progress into usable tools, which pressures rival music-AI products.",
-      "whatToWatch": [
-        "User rollout pace and regional availability",
-        "Pricing or tier changes tied to the Lyria 4 integration"
-      ],
-      "questions": [
-        "How does access differ between Flow Music and other Lyria-powered surfaces?",
-        "What does the update cost for existing users?"
-      ],
-      "sources": [
-        {
-          "title": "Introducing Lyria 4 in Google Flow Music",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
-          "publisher": "Google DeepMind",
-          "publishedAt": "2026-12-15T18:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "updatedAt": "2026-12-15T23:15:32.709Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp",
-      "badge": "Product update",
-      "trendScore": 51,
-      "confidence": "medium"
-    },
-    {
-      "id": "ai-cb6abc3bd1",
-      "slug": "openai-merges-usage-limits-across-chatgpt-chat-work-and-codex",
-      "lane": "ai",
-      "title": "OpenAI merges usage limits across ChatGPT Chat, Work, and Codex",
-      "summary": "According to an OpenAI help-center article, ChatGPT's Chat, Work, and Codex surfaces now share a single usage limit instead of separate ones. The change was reported via Hacker News on December 15, 2026.",
-      "whyItMatters": "Developers who lean on Codex for coding alongside regular chat use could see their effective quota shrink, which matters to anyone running AI-assisted workflows daily.",
-      "whatToWatch": [
-        "How OpenAI communicates the new limits to affected users",
-        "User reports on whether this tightens effective capacity for coding-heavy workflows"
-      ],
-      "questions": [
-        "How much does this reduce usable quota for someone who uses both chat and Codex heavily?",
-        "Does this apply to all plan tiers equally?"
-      ],
-      "sources": [
-        {
-          "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-          "publisher": "Hacker News",
-          "publishedAt": "2026-12-15T16:30:49Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-15T16:30:49Z",
-      "updatedAt": "2026-12-15T23:15:32.709Z",
-      "imageUrl": "https://help.openai.com/og-image.png",
-      "badge": "Product update",
-      "trendScore": 49,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-ee80c8b267",
-      "slug": "go-project-examines-open-source-contributions-in-the-llm-era",
-      "lane": "ai",
-      "title": "Go project examines open-source contributions in the LLM era",
-      "summary": "A post discussed on Hacker News, titled \"Go Contributions in the LLM Era,\" looks at how LLM-assisted coding is changing contributions to the Go project. The specific findings beyond the title are not detailed in available sources.",
-      "whyItMatters": "Open-source maintainers across the industry are working out how to handle a rising volume of AI-generated pull requests, and Go's experience offers a signal for other major projects.",
-      "whatToWatch": [
-        "Any contribution or review policy changes the Go project adopts",
-        "Whether other major open-source projects publish similar assessments"
-      ],
-      "questions": [
-        "Has the volume or quality of contributions shifted since LLM coding tools spread?",
-        "What specific policy, if any, does the post recommend?"
-      ],
-      "sources": [
-        {
-          "title": "Go Contributions in the LLM Era",
-          "url": "https://go.dev/blog/llm-era",
-          "publisher": "Hacker News",
-          "publishedAt": "2026-12-15T14:53:47Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-15T14:53:47Z",
-      "updatedAt": "2026-12-15T23:15:32.709Z",
-      "imageUrl": "https://go.dev/doc/gopher/gopher5logo.jpg",
-      "trendScore": 49,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-a4534d5435",
-      "slug": "google-deepmind-shares-new-data-on-how-scientists-use-ai",
-      "lane": "ai",
-      "title": "Google DeepMind shares new data on how scientists actually use AI",
-      "summary": "Google DeepMind published new data examining real patterns of AI use among scientists. The post is framed as a look at actual behavior rather than claimed or expected use.",
-      "whyItMatters": "As AI labs market their tools for research, data on genuine usage helps separate real adoption from promotional claims about AI's role in science.",
-      "whatToWatch": [
-        "Methodology and sample size behind the data once detailed",
-        "Whether the findings shape how Google positions future research tools"
-      ],
-      "questions": [
-        "Which AI tools and tasks does the data cover?",
-        "How was 'real use' measured versus self-reported use?"
-      ],
-      "sources": [
-        {
-          "title": "How scientists really use AI, according to new data",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-          "publisher": "Google DeepMind",
-          "publishedAt": "2026-12-15T15:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "updatedAt": "2026-12-15T23:15:32.709Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
-      "trendScore": 48,
-      "confidence": "medium"
-    },
-    {
-      "id": "ai-714dc2c9fa",
-      "slug": "researchers-propose-harnesskg-a-hypergraph-memory-system-for-llm-conte",
-      "lane": "ai",
-      "title": "Researchers propose HarnessKG, a hypergraph memory system for LLM context",
-      "summary": "A new arXiv paper describes HarnessKG, a system that uses an evolving hypergraph structure as memory to help large language models manage context. It was surfaced via Hacker News on December 15, 2026.",
-      "whyItMatters": "Context and memory management remain a core bottleneck for long-running AI agents, so new architectures in this space could influence how future agent systems are built.",
-      "whatToWatch": [
-        "Whether the code or model is released publicly",
-        "Benchmark comparisons against existing memory approaches"
-      ],
-      "questions": [
-        "How does HarnessKG compare to retrieval-augmented or vector-store memory methods?",
-        "Has it been tested on production-scale agent workloads?"
-      ],
-      "sources": [
-        {
-          "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-          "url": "https://arxiv.org/abs/2612.19018",
-          "publisher": "Hacker News",
-          "publishedAt": "2026-12-15T15:44:26Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-15T15:44:26Z",
-      "updatedAt": "2026-12-15T23:15:32.709Z",
-      "imageUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "badge": "Research",
-      "trendScore": 47,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-b998739adf",
-      "slug": "openai-case-study-meesho-uses-ai-to-clear-low-risk-pull-requests",
-      "lane": "ai",
-      "title": "OpenAI case study: Meesho uses AI to clear low-risk pull requests",
-      "summary": "OpenAI published a customer story describing how Meesho, an e-commerce company, uses AI to review and approve low-risk pull requests. The story highlights this as a real deployment inside Meesho's engineering workflow.",
-      "whyItMatters": "This is a concrete example of AI coding agents moving from suggestion tools into actual merge-approval workflows at a real company, a step beyond typical coding-assistant marketing.",
-      "whatToWatch": [
-        "Whether other companies adopt similar AI-driven PR approval setups",
-        "Any disclosed error rates or safeguards around the low-risk classification"
-      ],
-      "questions": [
-        "What specifically defines a pull request as 'low-risk' here?",
-        "What human oversight remains in the loop?"
-      ],
-      "sources": [
-        {
-          "title": "How Meesho lets AI clear low-risk pull requests",
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-          "publisher": "OpenAI",
-          "publishedAt": "2026-12-15T08:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "updatedAt": "2026-12-15T23:15:32.709Z",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
-      "badge": "Case study",
-      "trendScore": 47,
+      "badge": "Launch",
+      "trendScore": 36,
       "confidence": "medium"
     }
   ]
