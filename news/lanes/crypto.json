@@ -1,24 +1,30 @@
 {
   "lane": "crypto",
-  "generatedAt": "2026-12-16T17:05:04.416Z",
-  "contentVersion": 231,
+  "generatedAt": "2026-12-16T23:08:12.253Z",
+  "contentVersion": 232,
   "stories": [
     {
       "id": "crypto-6d7cc9b079",
       "slug": "bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-fro",
       "lane": "crypto",
-      "title": "Bitcoin 'death' narratives return as price slides to $44K",
-      "summary": "Bitcoin fell to about $44,000 after US producer price data came in softer than expected. A CoinDesk opinion piece argues the renewed wave of \"bitcoin is dead\" commentary is actually a healthy sign for the asset. Separately, The Block and Cointelegraph reported on an AI-generated research paper that claims a theoretical advance in breaking bitcoin's underlying cryptography, but both outlets say the method is impractical and poses no immediate threat.",
-      "whyItMatters": "Price weakness revives old skepticism, and cryptography-break claims test confidence in bitcoin's core security assumptions even when debunked.",
+      "title": "Bitcoin obituaries return as AI paper claims cryptography advance",
+      "summary": "An AI-generated research paper claims a theoretical advance against the cryptography that secures Bitcoin. Multiple outlets agree the method is not practical today and poses no immediate threat. The claim surfaced as bitcoin slid to around $44,000 and US producer price data came in softer than expected.",
+      "whyItMatters": "Cryptography scares can shake sentiment fast, even when the real risk is distant. Readers need to tell a real threat from a recurring hype cycle.",
       "whatToWatch": [
-        "Whether bitcoin stabilizes above $44,000 or falls further",
-        "Any follow-up review of the AI-generated cryptography claim"
+        "Independent review of the AI paper's claims by security researchers",
+        "Further price reaction if upcoming inflation data surprises"
       ],
       "questions": [
-        "How seriously do security researchers take the AI paper's method?",
-        "Is the price slide driven by macro data or crypto-specific factors?"
+        "Has anyone outside the paper's authors verified the claim?",
+        "Is the bitcoin price drop tied to this story or to macro data?"
       ],
       "sources": [
+        {
+          "title": "Why a new shortcut still leaves Bitcoin private keys out of reach",
+          "url": "https://cryptoslate.com/why-a-faster-theoretical-attack-on-bitcoin-keys-still-falls-short/",
+          "publisher": "CryptoSlate",
+          "publishedAt": "2026-12-16T17:30:00.000Z"
+        },
         {
           "title": "Bitcoin's obituaries are back, and that's a good thing",
           "url": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
@@ -44,12 +50,12 @@
           "publishedAt": "2026-12-15T18:03:32.000Z"
         }
       ],
-      "sourceCount": 3,
+      "sourceCount": 4,
       "publishedAt": "2026-12-15T18:03:32.000Z",
-      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "updatedAt": "2026-12-16T23:08:12.253Z",
       "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/ae43cbfb354d5d9605dba1824a2ec35e344be24e-6128x4085.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
       "badge": "Analysis",
-      "trendScore": 80,
+      "trendScore": 86,
       "confidence": "high"
     },
     {
@@ -57,15 +63,15 @@
       "slug": "coinbase-launches-11-tokens-tracking-blackrock-s-ibit-and-other-ishare",
       "lane": "crypto",
       "title": "Coinbase launches 11 tokens tracking BlackRock's IBIT and other iShares ETFs on Base",
-      "summary": "Coinbase has launched 11 tokens on its Base network that track BlackRock's iShares Bitcoin Trust (IBIT) and ten other iShares ETFs. Each token gives on-chain exposure to the performance of its underlying ETF. Bitcoin Magazine and The Block both reported the launch.",
-      "whyItMatters": "It's a concrete step toward bringing mainstream ETF products on-chain, linking a major asset manager's funds directly to crypto trading rails.",
+      "summary": "Coinbase launched 11 tokens on its Base network that track BlackRock's IBIT and ten other iShares ETFs. The tokens give on-chain exposure to these regulated fund products.",
+      "whyItMatters": "This is a concrete step toward putting mainstream ETF products on a public blockchain, a shift that could change how people access regulated funds.",
       "whatToWatch": [
-        "Early trading volume and liquidity for the new tokens",
+        "Trading volume and liquidity for the new tokens",
         "Whether other exchanges launch similar tokenized ETF products"
       ],
       "questions": [
-        "Do the tokens carry the same investor protections as the underlying ETFs?",
-        "Who custodies the ETF shares that back each token?"
+        "Who can buy these tokens, and are US retail investors included?",
+        "How is each token backed, and how do redemptions work?"
       ],
       "sources": [
         {
@@ -83,25 +89,25 @@
       ],
       "sourceCount": 2,
       "publishedAt": "2026-12-16T13:00:00.000Z",
-      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "updatedAt": "2026-12-16T23:08:12.253Z",
       "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-169190676-scaled.jpg",
-      "trendScore": 78,
+      "trendScore": 73,
       "confidence": "medium"
     },
     {
       "id": "crypto-4c570655c8",
       "slug": "wisdomtree-secures-sec-relief-for-tokenized-etf-shares",
       "lane": "crypto",
-      "title": "WisdomTree wins SEC relief for tokenized ETF shares",
-      "summary": "WisdomTree has secured a no-action letter from the SEC covering tokenized ETF shares, including a tokenized version of a 500-company index fund. Cointelegraph, CoinDesk, and The Block report the relief could open the door to tokenizing products across the $16 trillion ETF market.",
-      "whyItMatters": "Regulatory clarity for tokenized ETFs would let more asset managers move traditional funds on-chain, a major step for tokenized real-world assets.",
+      "title": "WisdomTree gets SEC relief to issue tokenized ETF shares",
+      "summary": "The SEC issued a no-action letter that clears WisdomTree to offer tokenized shares of its ETFs, including a tokenized version of a 500-company index fund. Coverage framed the move as a step that could open a very large pool of ETF assets to tokenization.",
+      "whyItMatters": "Regulatory clearance for tokenized ETF shares sets a precedent that could speed up institutional adoption of blockchain-based fund structures.",
       "whatToWatch": [
-        "Whether other ETF issuers seek similar SEC relief",
-        "Launch timeline for WisdomTree's tokenized ETF products"
+        "Other ETF issuers seeking similar SEC relief",
+        "The launch date and trading venue for WisdomTree's tokenized shares"
       ],
       "questions": [
-        "What conditions does the no-action letter place on WisdomTree?",
-        "Will the SEC extend similar relief industry-wide or case by case?"
+        "What conditions did the SEC attach to this relief?",
+        "Will other regulators follow the SEC's approach?"
       ],
       "sources": [
         {
@@ -125,26 +131,57 @@
       ],
       "sourceCount": 3,
       "publishedAt": "2026-12-15T17:37:29.000Z",
-      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "updatedAt": "2026-12-16T23:08:12.253Z",
       "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XG0QYEBFZGMX2DMHA0TF9W/hi-why-weisdomtree-needs-a-stablecoin-1.png",
       "badge": "Regulatory",
-      "trendScore": 72,
+      "trendScore": 67,
       "confidence": "high"
+    },
+    {
+      "id": "crypto-d86f1d9e49",
+      "slug": "bitcoin-mining-could-rebound-as-ai-power-economics-shift-schwab-strate",
+      "lane": "crypto",
+      "title": "Bitcoin mining could rebound as AI power economics shift, Schwab strategist says",
+      "summary": "A Charles Schwab strategist said in an interview that changing economics around AI data-center power demand could make bitcoin mining attractive again. The comment is one analyst's view, not a confirmed industry shift.",
+      "whyItMatters": "Mining economics affect network security and miner stock values, so any change in the competition between AI hosting and mining for power matters to the sector.",
+      "whatToWatch": [
+        "Miner announcements on power contracts or AI hosting deals",
+        "Further analyst commentary on mining profitability"
+      ],
+      "questions": [
+        "What specific shift in AI economics is the strategist pointing to?",
+        "Which miners would benefit most if this plays out?"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+          "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publisher": "Cointelegraph",
+          "publishedAt": "2026-12-16T21:44:46.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T21:44:46.000Z",
+      "updatedAt": "2026-12-16T23:08:12.253Z",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg",
+      "badge": "Analysis",
+      "trendScore": 65,
+      "confidence": "medium"
     },
     {
       "id": "crypto-768259e258",
       "slug": "tether-overtakes-ethereum-in-market-value-even-as-usdt-supply-shrinks",
       "lane": "crypto",
-      "title": "Tether overtakes Ethereum in market value, even as USDT supply shrinks",
-      "summary": "Tether has surpassed Ethereum in total market value, CryptoSlate reports, even though the supply of its USDT stablecoin has been contracting. The shift reflects Ethereum's recent price weakness more than stablecoin growth.",
-      "whyItMatters": "A stablecoin overtaking a leading smart-contract platform by value shows how far crypto valuations have pulled back and how dominant stablecoins have become.",
+      "title": "Tether overtakes Ethereum even as USDT supply shrinks",
+      "summary": "Tether has overtaken Ethereum by at least one market measure, according to CryptoSlate, even as the supply of its USDT stablecoin has been shrinking. The report does not give further detail on the specific metric.",
+      "whyItMatters": "A stablecoin issuer passing a major smart-contract platform marks a notable shift in how value is distributed across crypto.",
       "whatToWatch": [
-        "Whether Ethereum's price recovers enough to reclaim its position",
-        "Further trends in USDT supply"
+        "Whether USDT supply keeps shrinking or stabilizes",
+        "Ethereum's price and market value trend going forward"
       ],
       "questions": [
-        "Is this a market-cap ranking change, or measured some other way?",
-        "How much of the shift comes from Ethereum's decline rather than Tether's growth?"
+        "By what exact measure did Tether overtake Ethereum?",
+        "Why is USDT supply shrinking right now?"
       ],
       "sources": [
         {
@@ -156,9 +193,9 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-16T16:30:47.000Z",
-      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "updatedAt": "2026-12-16T23:08:12.253Z",
       "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-ethereum-valuation-descent.webp",
-      "trendScore": 67,
+      "trendScore": 61,
       "confidence": "low"
     },
     {
@@ -166,14 +203,15 @@
       "slug": "bitcoin-stalls-below-44-000-as-etf-outflows-raise-demand-doubts",
       "lane": "crypto",
       "title": "Bitcoin stalls below $44,000 as ETF outflows raise demand doubts",
-      "summary": "Bitcoin is stuck below $44,000, The Block reports, as outflows from bitcoin ETFs raise doubts about whether institutional demand can be sustained at current levels.",
-      "whyItMatters": "ETF flows are a key gauge of institutional appetite for bitcoin, so outflows at this level signal cooling demand.",
+      "summary": "Bitcoin has stalled below $44,000. Spot bitcoin ETF outflows are fueling doubts about whether institutional demand can hold the price up, per The Block.",
+      "whyItMatters": "ETF flows are a key gauge of institutional appetite, and outflows right now signal fading conviction as bitcoin struggles near support.",
       "whatToWatch": [
-        "Daily ETF flow data in coming sessions",
-        "Whether bitcoin holds the $44,000 level"
+        "Daily spot bitcoin ETF flow data",
+        "Whether $44,000 holds as a support level"
       ],
       "questions": [
-        "What's driving the outflows: profit-taking, macro worries, or something else?"
+        "Which ETFs are seeing the largest outflows?",
+        "Is this linked to the broader bitcoin underperformance (see related story) or to macro data?"
       ],
       "sources": [
         {
@@ -185,9 +223,9 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-16T15:15:50.000Z",
-      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "updatedAt": "2026-12-16T23:08:12.253Z",
       "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1310443789-scaled.jpg",
-      "trendScore": 64,
+      "trendScore": 59,
       "confidence": "medium"
     },
     {
@@ -195,15 +233,15 @@
       "slug": "securitize-s-tokenized-funds-can-now-serve-as-defi-collateral-on-injec",
       "lane": "crypto",
       "title": "Securitize's tokenized funds can now serve as DeFi collateral on Injective",
-      "summary": "The Block reports that tokenized funds issued by Securitize can now be used as collateral in DeFi applications on the Injective blockchain. The integration lets holders borrow or trade against their tokenized fund shares on-chain.",
-      "whyItMatters": "It extends tokenized real-world assets beyond simple ownership into active DeFi lending and trading use cases.",
+      "summary": "Securitize's tokenized investment funds can now be used as collateral in DeFi protocols on the Injective blockchain, The Block reports. The move links regulated, tokenized real-world assets directly to on-chain lending markets.",
+      "whyItMatters": "Using tokenized funds as DeFi collateral is a concrete step toward merging traditional finance assets with on-chain credit markets.",
       "whatToWatch": [
-        "Adoption of the collateral feature by Injective users",
-        "Other blockchains adding similar integrations with Securitize"
+        "How much collateral gets deposited on Injective",
+        "Whether other tokenization platforms strike similar DeFi deals"
       ],
       "questions": [
-        "Which specific Securitize funds are eligible as collateral?",
-        "What loan terms apply to tokenized fund collateral?"
+        "Which specific funds qualify as collateral?",
+        "What happens to borrowers if a fund's valuation drops?"
       ],
       "sources": [
         {
@@ -215,24 +253,25 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-16T14:00:00.000Z",
-      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "updatedAt": "2026-12-16T23:08:12.253Z",
       "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264548467-scaled.jpg",
-      "trendScore": 63,
+      "trendScore": 58,
       "confidence": "medium"
     },
     {
       "id": "crypto-ef329f4d73",
       "slug": "ethereum-staking-holds-steady-despite-1-5-million-eth-exit-queue",
       "lane": "crypto",
-      "title": "Ethereum staking holds steady despite 1.5 million ETH exit queue",
-      "summary": "Cointelegraph reports that Ethereum staking remains stable even though roughly 1.5 million ETH sits in the validator exit queue, according to staking provider Figment.",
-      "whyItMatters": "A large exit queue could signal falling confidence in staking, so Figment's read that staking is holding up is a reassuring data point for ETH holders.",
+      "title": "Ethereum staking holds up despite 1.5 million ETH exit queue, Figment says",
+      "summary": "Staking provider Figment says Ethereum staking remains stable even though about 1.5 million ETH currently sit in the validator exit queue, per Cointelegraph.",
+      "whyItMatters": "A large exit queue can signal falling confidence in staking returns, so how it resolves matters for ETH's supply and network health.",
       "whatToWatch": [
-        "Whether the exit queue grows or shrinks in coming weeks",
-        "Any change in staking yields as validators exit"
+        "How fast the exit queue clears",
+        "Whether new staking deposits offset the exits"
       ],
       "questions": [
-        "What's driving the size of the exit queue: price declines, yield-seeking, or technical factors?"
+        "What is driving the 1.5 million ETH exit queue?",
+        "How does this affect the ratio of staked to circulating ETH?"
       ],
       "sources": [
         {
@@ -244,24 +283,25 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-16T13:15:00.000Z",
-      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "updatedAt": "2026-12-16T23:08:12.253Z",
       "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg",
-      "trendScore": 63,
+      "trendScore": 58,
       "confidence": "medium"
     },
     {
       "id": "crypto-acab5a244d",
       "slug": "blackrock-s-ishares-etfs-gain-on-chain-reach-through-coinbase-s-tokeni",
       "lane": "crypto",
-      "title": "BlackRock's iShares ETFs gain on-chain reach through Coinbase's tokenized funds on Base",
-      "summary": "CoinDesk reports that BlackRock's iShares ETF lineup, including IBIT, now has wider on-chain exposure after Coinbase launched tracking tokens for the funds on its Base network. The move extends BlackRock's ETF products into crypto trading venues.",
-      "whyItMatters": "It shows a major asset manager willing to let a crypto platform distribute exposure to its flagship funds, deepening ties between traditional finance and crypto rails.",
+      "title": "BlackRock expands iShares ETF reach via Coinbase's tokenized funds on Base",
+      "summary": "BlackRock's iShares ETFs, including IBIT, gained wider distribution after Coinbase launched tokenized versions of 11 iShares funds on the Base blockchain, per CoinDesk. The tokens extend ETF access beyond traditional brokerage channels.",
+      "whyItMatters": "It signals that a major asset manager like BlackRock sees tokenization as a way to widen ETF distribution to crypto-native investors.",
       "whatToWatch": [
-        "Uptake of the tokenized ETFs among Base users",
-        "Further partnerships between BlackRock and crypto platforms"
+        "Whether BlackRock expands the tokenized lineup beyond iShares",
+        "Uptake of the tokens among crypto-native investors"
       ],
       "questions": [
-        "Is this official BlackRock distribution, or a Coinbase product built independently?"
+        "Is this initiative driven by BlackRock, Coinbase, or both?",
+        "Does BlackRock have a formal role, or is Coinbase building this independently?"
       ],
       "sources": [
         {
@@ -273,126 +313,101 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-16T13:00:00.000Z",
-      "updatedAt": "2026-12-16T17:05:04.416Z",
+      "updatedAt": "2026-12-16T23:08:12.253Z",
       "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/26cc03f1fcde435550e8c780b6b3c3763037444e-3840x2160.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "trendScore": 63,
+      "trendScore": 58,
       "confidence": "medium"
     },
     {
-      "id": "crypto-0027ae9fcb",
-      "slug": "ether-s-slump-leaves-usdt-as-crypto-s-second-largest-token",
+      "id": "crypto-2a3d316b0f",
+      "slug": "gemini-seeks-50-million-debt-raise-flags-possible-bitcoin-sales",
       "lane": "crypto",
-      "title": "Ether's slump leaves USDT as crypto's second-largest token",
-      "summary": "CoinDesk's daily markets wrap reports that Ethereum's price slump has pushed Tether's USDT stablecoin past ether into the No. 2 spot by value, behind bitcoin.",
-      "whyItMatters": "The ranking shift highlights how much ether has weakened relative to a stablecoin, which doesn't grow in dollar value per unit by design.",
+      "title": "Gemini seeks $50 million debt raise, flags possible bitcoin sales",
+      "summary": "Exchange Gemini is seeking to raise $50 million in debt, Cointelegraph reports. Gemini has flagged the possibility of selling bitcoin holdings as part of that process.",
+      "whyItMatters": "A major exchange turning to debt financing and weighing bitcoin sales raises questions about its balance sheet health in a weak market.",
       "whatToWatch": [
-        "Whether ether recovers ground against USDT",
-        "Further ether price and stablecoin supply trends"
+        "Terms and completion of the debt raise",
+        "Whether Gemini follows through on bitcoin sales, and how much"
       ],
       "questions": [
-        "Is this a durable shift or a temporary effect of ether's drop?"
+        "Why does Gemini need this capital now?",
+        "How much bitcoin, if any, would Gemini actually sell?"
       ],
       "sources": [
         {
-          "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-          "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-16T12:21:44.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T12:21:44.000Z",
-      "updatedAt": "2026-12-16T17:05:04.416Z",
-      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/da466ea919b25cdcf0cf375d20ff432d9c2a41cb-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "trendScore": 62,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-4a0c22b6a1",
-      "slug": "stablecoin-supply-falls-to-its-lowest-level-since-2025",
-      "lane": "crypto",
-      "title": "Stablecoin supply falls to its lowest level since 2025",
-      "summary": "The Block reports that total stablecoin supply has dropped to its lowest level since 2025, pointing to continued contraction in on-chain dollar-pegged tokens.",
-      "whyItMatters": "Stablecoin supply is a proxy for capital sitting in crypto markets, so a decline suggests money is moving out of the sector.",
-      "whatToWatch": [
-        "Whether supply stabilizes or keeps shrinking",
-        "Which stablecoins are driving the decline"
-      ],
-      "questions": [
-        "What's pulling stablecoin capital out: redemptions, regulation, or falling demand?"
-      ],
-      "sources": [
-        {
-          "title": "Stablecoin Supply Lowest Level Since 2025",
-          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
-          "publisher": "The Block",
-          "publishedAt": "2026-12-16T16:45:04.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T16:45:04.000Z",
-      "updatedAt": "2026-12-16T17:05:04.416Z",
-      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/untitled_Resize_2026-12-16_16-42-42.png",
-      "trendScore": 61,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-9824122d71",
-      "slug": "bitcoin-falls-below-44-000-as-wall-street-braces-for-another-ai-boom-t",
-      "lane": "crypto",
-      "title": "Bitcoin falls below $44,000 as Wall Street braces for another AI-boom test",
-      "summary": "CryptoSlate reports bitcoin dropped below $44,000 as equity markets prepare for another major test of the AI-driven stock rally. The report ties bitcoin's weakness to broader risk-asset jitters linked to AI stocks.",
-      "whyItMatters": "It shows bitcoin still trading in step with risk sentiment around AI stocks rather than acting as an independent asset.",
-      "whatToWatch": [
-        "The outcome of the upcoming test of the AI trade in equities",
-        "Whether bitcoin's correlation with AI stocks holds"
-      ],
-      "questions": [
-        "What specific event marks the \"major test\" of the AI boom?"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin falls below $44,000 as Wall Street prepares for another major test of the AI boom",
-          "url": "https://cryptoslate.com/bitcoin-falls-below-44000-as-wall-street-prepares-for-another-major-test-of-the-ai-boom/",
-          "publisher": "CryptoSlate",
-          "publishedAt": "2026-12-16T15:30:20.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T15:30:20.000Z",
-      "updatedAt": "2026-12-16T17:05:04.416Z",
-      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-tech-resonance.webp",
-      "trendScore": 61,
-      "confidence": "low"
-    },
-    {
-      "id": "crypto-1c58a9df9c",
-      "slug": "bitcoin-sinks-below-43-000-as-investors-pull-780m-from-etfs",
-      "lane": "crypto",
-      "title": "Bitcoin sinks below $43,000 as investors pull $780M from ETFs",
-      "summary": "Cointelegraph reports bitcoin fell below $43,000 as investors withdrew $780 million from bitcoin ETFs, extending a recent run of outflows.",
-      "whyItMatters": "Large ETF redemptions at a new low add weight to concerns that institutional demand for bitcoin is fading, at least for now.",
-      "whatToWatch": [
-        "Whether outflows continue or reverse in coming sessions",
-        "Whether bitcoin finds support below $43,000"
-      ],
-      "questions": [
-        "Are the outflows concentrated in a few large funds or spread across the market?"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-          "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+          "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-16T16:24:15.000Z"
+          "publishedAt": "2026-12-16T18:54:11.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-16T16:24:15.000Z",
-      "updatedAt": "2026-12-16T17:05:04.416Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg",
+      "publishedAt": "2026-12-16T18:54:11.000Z",
+      "updatedAt": "2026-12-16T23:08:12.253Z",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png",
       "badge": "Breaking",
-      "trendScore": 60,
+      "trendScore": 57,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-6abf8edc8e",
+      "slug": "bitcoin-falls-harder-than-other-cryptocurrencies-for-the-first-time-in",
+      "lane": "crypto",
+      "title": "Bitcoin falls harder than other cryptocurrencies, for the first time in three years",
+      "summary": "Bitcoin has been dropping more sharply than the broader crypto market, CoinDesk reports, a reversal of its usual role as the relatively steadier asset. CoinDesk says this has not happened in three years.",
+      "whyItMatters": "Bitcoin's standing as the steadier crypto asset is being tested, which could change how investors split money between bitcoin and altcoins.",
+      "whatToWatch": [
+        "Whether bitcoin's underperformance continues or reverses",
+        "Altcoin performance relative to bitcoin in coming weeks"
+      ],
+      "questions": [
+        "What is driving bitcoin-specific weakness right now?",
+        "Does this mark a lasting shift, or a short-term anomaly?"
+      ],
+      "sources": [
+        {
+          "title": "For the first time in three years, bitcoin is falling harder than other coins",
+          "url": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+          "publisher": "CoinDesk",
+          "publishedAt": "2026-12-16T18:22:25.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T18:22:25.000Z",
+      "updatedAt": "2026-12-16T23:08:12.253Z",
+      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/3e83caf8bdb1066655121bc02176a4f891ad11ce-1800x1280.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "badge": "Analysis",
+      "trendScore": 57,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-4a515f96ba",
+      "slug": "bitcoin-supply-exposed-to-quantum-risk-falls-by-919-000-btc-cryptoquan",
+      "lane": "crypto",
+      "title": "Bitcoin supply exposed to quantum risk falls by 919,000 BTC, CryptoQuant says",
+      "summary": "CryptoQuant data shows the bitcoin supply considered vulnerable to quantum computing attacks dropped by 919,000 BTC as coins moved to newer address types, The Block reports. The move comes amid renewed debate over cryptography risks to bitcoin.",
+      "whyItMatters": "Shrinking the quantum-exposed supply strengthens bitcoin's long-term security against a risk that is still theoretical but widely discussed.",
+      "whatToWatch": [
+        "Continued migration of old, exposed addresses",
+        "Further CryptoQuant updates on exposed supply levels"
+      ],
+      "questions": [
+        "What triggered this wave of coin movement?",
+        "How much quantum-exposed supply still remains?"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+          "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-16T18:12:13.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T18:12:13.000Z",
+      "updatedAt": "2026-12-16T23:08:12.253Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238502627-scaled.jpg",
+      "trendScore": 57,
       "confidence": "medium"
     }
   ]
