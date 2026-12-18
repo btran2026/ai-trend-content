@@ -1,0 +1,661 @@
+{
+  "id": "2026-12-18",
+  "kind": "scheduled",
+  "generatedAt": "2026-12-18T00:41:13.766Z",
+  "triggeredBy": "local",
+  "query": null,
+  "windowHours": 36,
+  "brief": {
+    "headline": "Run /code-review --stack --comment to vet your whole PR chain",
+    "summary": "Claude Code 2.1.352 adds /code-review --stack --comment, which reviews a branch plus everything stacked under it and posts the findings straight to each PR. Pair it with the release's new per-parameter deny/ask rules on MCP tools, so you can scope something like mcp__github__create_pull_request to your own repos only. That pairing is the closest thing this cycle to the actual goal: describe the work, sleep, read a reviewed PR in the morning. The same theme shows up in three smaller releases worth a look: Microsoft's FreeHand strips a harness down to one bash tool and a 200-word prompt to test how much scaffolding you can cut, agent-purge pushes one house system prompt across eight different CLI agents, and FileTomb gives every agent run a 7-day restorable trash bin so a bad delete does not cost you the morning.\n\nOn cost and reach: magpie and antumi both pool quota across Claude, Codex, Cursor, GLM and Kimi plans and fail over automatically, so a long unattended run does not stall just because one provider's limit hit zero. lxask is the clean example of routing cheap work down-market: a 1.5B model in about 1GB of RAM, no GPU, checking every shell command against man pages before it runs. Five separate projects this cycle (MuseLink, dsh-go, freefall, infinitary-apps, agentes-chat) all give you a phone, voice or chat way to dispatch and approve agent work away from the desk, with MuseLink's approval-plus-git-evidence flow the most concrete pattern for trusting what you review tomorrow. And one real failure report: a developer's entire GCP project got suspended over a single flagged Gemini call, so keep production infra out of the same project as any Gemini experiments.",
+    "bullets": [
+      "Run /code-review --stack --comment on Claude Code 2.1.352 to review a full stacked PR chain and auto-post comments",
+      "Scope mcp__github__create_pull_request with a per-parameter deny/ask rule in settings.json to limit blast radius",
+      "Diff microsoft/FreeHand's ~200-word system prompt against your own subagent prompts to find scaffolding to cut",
+      "Clone woodfishhhh/obituary (FileTomb) for a 7-day restorable trash bin before your next unattended run",
+      "Pool Claude/Codex/Cursor/GLM/Kimi quota with yetone/magpie or flyhero/antumi so overnight runs fail over instead of stalling",
+      "Keep production GCP projects separate from Gemini experimentation after one developer's whole project got suspended over a ToS flag"
+    ],
+    "signals": [
+      {
+        "label": "Verification-before-merge tooling",
+        "direction": "up",
+        "note": "FileTomb, muse-agent-operations-kit and squadra all shipped this cycle, each adding a mechanical gate between an unattended run and a trusted PR"
+      },
+      {
+        "label": "Quota pooling across coding-agent plans",
+        "direction": "up",
+        "note": "magpie and antumi independently solve the same problem: keep a long run going when one paid plan's quota runs out"
+      },
+      {
+        "label": "Remote and phone control of agent sessions",
+        "direction": "up",
+        "note": "MuseLink, dsh-go, freefall, infinitary-apps and agentes-chat all landed in the same 36 hours, all aimed at steering agents away from the desk"
+      },
+      {
+        "label": "Single-project cloud setups",
+        "direction": "down",
+        "note": "A GCP project suspension over one flagged Gemini call is a concrete reason to stop mixing production and experimental workloads in one project"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "gh-1469638984",
+      "title": "Aenvo/MuseLink — MuseLink extends what Muse can do on your own computers: dispatch tasks to local coding agents with approval and Git-evidence review, run sandboxed commands, and manage multiple devices — through Muse's official connector, ",
+      "url": "https://github.com/Aenvo/MuseLink",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-24T04:17:14Z",
+      "tldr": "MuseLink lets Muse dispatch tasks to local coding agents with approval gates, Git-evidence review, sandboxed command execution, and multi-device management.",
+      "whyItMatters": "The approval-plus-Git-evidence-review flow is a concrete pattern for trusting unattended agent output enough to review it as a finished PR the next morning.",
+      "category": "technique",
+      "tags": [
+        "remote-control",
+        "approval-gate",
+        "git-review",
+        "multi-device"
+      ],
+      "entities": [
+        "Muse"
+      ],
+      "models": [],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Clone Aenvo/MuseLink and set up its approval and Git-evidence review flow to dispatch tasks to a local Claude Code agent from your phone.",
+      "score": 804
+    },
+    {
+      "id": "gh-1432652736",
+      "title": "arxhr007/lxask — Offline Linux command assistant: a 1.5B model on your machine (About 1 GB disk, 1 GB RAM, no GPU, ~2 s per answer) that checks every command against the man pages and tldr. No cloud, no API key. Rust + llama.cpp. Optional o",
+      "url": "https://github.com/arxhr007/lxask",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-24T22:40:34Z",
+      "tldr": "lxask runs a 1.5B offline command-line assistant in about 1GB RAM with no GPU, checking every suggested shell command against man pages and tldr before you run it.",
+      "whyItMatters": "Concrete pattern for routing cheap verification work to a tiny local model instead of a paid API call.",
+      "category": "open-models",
+      "tags": [
+        "local-model",
+        "offline",
+        "cost",
+        "llama.cpp"
+      ],
+      "entities": [],
+      "models": [],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Clone arxhr007/lxask and use it for shell-command lookups on any machine, no GPU required.",
+      "score": 351
+    },
+    {
+      "id": "rss-claude-code-changelog-ecomdocsenchangelog21352",
+      "title": "2.1.352",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-352",
+      "source": "Claude Code changelog",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-18T00:09:58.000Z",
+      "tldr": "Claude Code 2.1.352 adds /code-review --stack to review a branch plus everything it's stacked on, per-parameter deny/ask rules on MCP tools, and a pluginRedirects setting.",
+      "whyItMatters": "Stacked-branch review with --comment posts findings straight to each branch's PR, and per-parameter MCP rules let you scope mcp__github__create_pull_request to your own repos only.",
+      "category": "tooling",
+      "tags": [
+        "claude-code",
+        "code-review",
+        "mcp",
+        "config"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "models": [
+        "Claude Code"
+      ],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Run /code-review --stack --comment on your next stacked PR chain, and add a deny/ask rule scoped to one MCP tool parameter in settings.json."
+    },
+    {
+      "id": "gh-1432967563",
+      "title": "ccch1mneyyy/dsh-Go — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-25T08:09:52Z",
+      "tldr": "dsh-go packages DeepSeek Harness into a phone app that runs locally and remote-controls your desktop agent sessions.",
+      "whyItMatters": "Lets you steer or check on an overnight agent run from your phone instead of staying at the desk.",
+      "category": "technique",
+      "tags": [
+        "remote-control",
+        "mobile",
+        "agent-harness"
+      ],
+      "entities": [
+        "DeepSeek Harness"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone ccch1mneyyy/dsh-go and try remote-controlling a desktop agent session from your phone.",
+      "score": 61555
+    },
+    {
+      "id": "gh-1383809012",
+      "title": "yetone/magpie — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-23T16:22:35Z",
+      "tldr": "Magpie pools every coding-agent plan you already pay for (Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code) and fails over to the next when one runs out.",
+      "whyItMatters": "Stops a long unattended run from stalling mid-task just because one provider's quota hit its ceiling.",
+      "category": "agentic",
+      "tags": [
+        "cost",
+        "quota",
+        "multi-provider",
+        "routing"
+      ],
+      "entities": [
+        "magpie"
+      ],
+      "models": [
+        "Claude",
+        "ChatGPT",
+        "GLM",
+        "Kimi"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone yetone/magpie and point Claude Code or Codex at it as a shared quota router across your paid plans.",
+      "score": 49888
+    },
+    {
+      "id": "gh-1497050842",
+      "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-12-15T00:03:35Z",
+      "tldr": "Freefall open-sources a macOS voice-and-screen agent that works with any model, pitched as an alternative to OpenAI Skydive.",
+      "whyItMatters": "Gives a free way to trigger and direct agent work by voice from anywhere, instead of typing at a keyboard.",
+      "category": "tooling",
+      "tags": [
+        "voice-control",
+        "macos",
+        "remote-control",
+        "open-source"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Install walidboulanouar/freefall on macOS and wire it to kick off your Claude Code sessions by voice.",
+      "score": 25859
+    },
+    {
+      "id": "gh-1461163610",
+      "title": "microsoft/FreeHand — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for ",
+      "url": "https://github.com/microsoft/FreeHand",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-17T09:07:41Z",
+      "tldr": "Microsoft's FreeHand strips an agent harness down to one bash tool, a roughly 200-word prompt, a self-managed context, and a live meter for context, cost and time.",
+      "whyItMatters": "A concrete, inspectable alternative harness design worth comparing against your own subagent prompts and hooks to cut scaffolding that limits frontier-model autonomy on long runs.",
+      "category": "agentic",
+      "tags": [
+        "harness",
+        "prompt-design",
+        "context-management",
+        "autonomy"
+      ],
+      "entities": [
+        "Microsoft"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone microsoft/FreeHand and diff its ~200-word system prompt against your own subagent prompts for unneeded scaffolding.",
+      "score": 13014
+    },
+    {
+      "id": "gh-1432883796",
+      "title": "ZiChuanLan/agent-purge — One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
+      "url": "https://github.com/ZiChuanLan/agent-purge",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-25T06:06:02Z",
+      "tldr": "Agent-purge replaces or injects one persona's system prompt across Codex, Claude, OpenCode, Grok and five other coding agents from a single local web console.",
+      "whyItMatters": "Keeps one consistent set of guardrails and style rules across every agent you route work to, instead of maintaining separate copies.",
+      "category": "agentic",
+      "tags": [
+        "system-prompt",
+        "multi-agent",
+        "config"
+      ],
+      "entities": [
+        "agent-purge"
+      ],
+      "models": [
+        "Claude",
+        "Grok"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone ZiChuanLan/agent-purge and push your house system prompt to every CLI agent you run from its web console.",
+      "score": 2680
+    },
+    {
+      "id": "gh-1450794567",
+      "title": "agentes-chat/agentes-chat — Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, rou",
+      "url": "https://github.com/agentes-chat/agentes-chat",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-09T00:50:28Z",
+      "tldr": "Agentes-chat is a self-hosted, AGPL Slack clone where Claude, Codex, Gemini and Grok agents sit in channels and DMs with their own computer, browser, MCP tools and approvals.",
+      "whyItMatters": "Gives you a phone and desktop interface to approve, redirect or check on unattended agents without opening a terminal.",
+      "category": "agentic",
+      "tags": [
+        "remote-control",
+        "multi-agent",
+        "chat-bridge",
+        "self-hosted"
+      ],
+      "entities": [
+        "agentes-chat"
+      ],
+      "models": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Grok"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone agentes-chat, run it via Docker Compose + Postgres, and wire an agent into a channel with approval gates for phone-based check-ins.",
+      "score": 2374
+    },
+    {
+      "id": "gh-1464393445",
+      "title": "infinitary-labs/infinitary-apps — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-19T16:28:22Z",
+      "tldr": "Infinitary-apps releases an open-source desktop AI-agent studio with iPhone and iPad companion apps for managing a crew of agents.",
+      "whyItMatters": "Gives a free, open-source way to check on and direct running agents from a phone instead of waiting at a desk.",
+      "category": "tooling",
+      "tags": [
+        "mobile",
+        "remote-control",
+        "agent-studio",
+        "ios"
+      ],
+      "entities": [
+        "infinitary-labs"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone infinitary-labs/infinitary-apps and pair the iPhone companion app to monitor agent sessions remotely.",
+      "score": 1565
+    },
+    {
+      "id": "gh-1391814933",
+      "title": "dagoSte/squadra — Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track",
+      "url": "https://github.com/dagoSte/squadra",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-28T04:44:21Z",
+      "tldr": "Squadra coordinates Claude, Codex and Cursor windows on shared tasks with prechecks, parallel tests, source-bound proofs and independent review before anything merges.",
+      "whyItMatters": "Independent review and source-bound proofs are the verification layer that turns an unattended run into a safely reviewable PR.",
+      "category": "agentic",
+      "tags": [
+        "multi-agent",
+        "review",
+        "verification",
+        "parallel"
+      ],
+      "entities": [
+        "squadra"
+      ],
+      "models": [
+        "Claude",
+        "Codex",
+        "Cursor"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone dagoSte/squadra and wire its independent-review step into your overnight Claude Code runs.",
+      "score": 1053
+    },
+    {
+      "id": "gh-1396688303",
+      "title": "oss-invisible/playwright_mcp — invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetected browser automation, scraping, computer use.",
+      "url": "https://github.com/oss-invisible/playwright_mcp",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-29T23:06:00Z",
+      "tldr": "oss-invisible/playwright_mcp ships a Playwright MCP server that drives a stealth Firefox to dodge anti-bot and captcha detection.",
+      "whyItMatters": "Drop-in MCP server for agent tasks that need to browse or scrape without getting blocked mid-run.",
+      "category": "tooling",
+      "tags": [
+        "mcp",
+        "browser-automation",
+        "scraping"
+      ],
+      "entities": [],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Add oss-invisible/playwright_mcp as an MCP server for any agent task that hits anti-bot walls.",
+      "score": 605
+    },
+    {
+      "id": "gh-1454095622",
+      "title": "Chisiki1/muse-agent-operations-kit — An adoption kit for operating a personal AI agent (Muse) over time: a self-improvement loop, verification discipline, and lifecycle management for operating mechanisms, enforced by mechanical gates — wit",
+      "url": "https://github.com/Chisiki1/muse-agent-operations-kit",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-11T14:37:11Z",
+      "tldr": "Muse-agent-operations-kit ships a self-improvement loop and mechanical verification gates for running a personal AI agent over time, with reference scripts.",
+      "whyItMatters": "Gives a concrete gate pattern for stopping an agent from marking unverified work as done, which is exactly the discipline unattended overnight runs need.",
+      "category": "technique",
+      "tags": [
+        "verification",
+        "agent-ops",
+        "gates",
+        "automation"
+      ],
+      "entities": [
+        "Muse"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone Chisiki1/muse-agent-operations-kit and adapt its verification-gate scripts as a pre-merge check on your own agent runs.",
+      "score": 424
+    },
+    {
+      "id": "gh-1453463323",
+      "title": "woodfishhhh/obituary — FileTomb (文件墓碑, formerly Obituary) — the trash bin & lifespan guard for AI coding agents. Files AI agents leave behind expire on their own; anything they delete stays restorable for 7 days.",
+      "url": "https://github.com/woodfishhhh/obituary",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-11T03:11:20Z",
+      "tldr": "FileTomb (obituary) adds a trash bin for AI coding agents, auto-expiring leftover files and keeping deletions restorable for 7 days.",
+      "whyItMatters": "It is a safety net for overnight unattended agent runs: a bad delete or stray scratch file no longer costs you the morning.",
+      "category": "tooling",
+      "tags": [
+        "agents",
+        "safety",
+        "unattended"
+      ],
+      "entities": [
+        "woodfishhhh"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone woodfishhhh/obituary and wire it in as a guard before your next unattended overnight run.",
+      "score": 180
+    },
+    {
+      "id": "rss-opencode-releases-oopencodereleasestagv260",
+      "title": "v2.6.0",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0",
+      "source": "OpenCode releases",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-17T08:45:41.000Z",
+      "tldr": "OpenCode v2.6.0 drops Electron for a native Rust-on-Rune desktop app (up to 100x faster, 40-90MB RAM) and adds a plugin system installable with opencode plugin add.",
+      "whyItMatters": "A lighter, faster local harness plus a plain-JS plugin path you can extend without rebuilding the app.",
+      "category": "tooling",
+      "tags": [
+        "opencode",
+        "desktop",
+        "plugins",
+        "performance"
+      ],
+      "entities": [
+        "OpenCode"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Upgrade to OpenCode v2.6.0 and try `opencode plugin add` with a plugin.toml manifest."
+    },
+    {
+      "id": "rss-claude-updates-deupdatesdevversion21349",
+      "title": "Claude Code v2.1.349",
+      "url": "https://www.claudeupdates.dev/version/2.1.349",
+      "source": "Claude Updates",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-16T18:14:29.000Z",
+      "tldr": "Claude Code v2.1.349 lands 87 changes, including 58 fixes.",
+      "whyItMatters": "You run Claude Code daily with worktrees, subagents, hooks, and skills, so a patch this size likely touches behavior you depend on.",
+      "category": "tooling",
+      "tags": [
+        "claude-code",
+        "update",
+        "cli"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Update Claude Code and check the changelog for changes to hooks, subagents, or worktree handling."
+    },
+    {
+      "id": "hn-50938539",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-17T16:45:43Z",
+      "tldr": "A developer reports Google suspended their entire GCP project over a suspected Gemini terms-of-service violation.",
+      "whyItMatters": "One flagged API call can take down everything in that project, not just the Gemini key — a reason to not keep prod infra and AI experiments in one project.",
+      "category": "adoption",
+      "tags": [
+        "outage",
+        "gcp",
+        "risk",
+        "ops"
+      ],
+      "entities": [
+        "Google Cloud"
+      ],
+      "models": [
+        "Gemini"
+      ],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": true,
+      "tryThis": "Split production data/CI and Gemini-API experimentation across separate GCP projects so a ToS flag can't take down your whole stack.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
+      "score": 389
+    },
+    {
+      "id": "gh-1459971684",
+      "title": "erkamyaman/rust-anything — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-16T12:10:36Z",
+      "tldr": "Rust-anything automates rewriting an app into Rust piece by piece, checking each step against the original, across TypeScript, Python, Go, Java, Swift and more languages.",
+      "whyItMatters": "Offers a ready pattern for incremental, self-verifying agentic rewrites if you ever need to harden a performance-critical module with checked migration steps.",
+      "category": "technique",
+      "tags": [
+        "rewrite",
+        "verification",
+        "rust",
+        "migration"
+      ],
+      "entities": [],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Run erkamyaman/rust-anything on one isolated module first and inspect its step-by-step verification diff before trusting it on a full file.",
+      "score": 17287
+    },
+    {
+      "id": "gh-1387088139",
+      "title": "flyhero/antumi — 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+      "url": "https://github.com/flyhero/antumi",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-25T08:18:28Z",
+      "tldr": "Antumi is a multi-agent workbench showing remaining quota across Claude Code, Codex and Cursor, keeping work going when one runs out, with parallel tasks and delegation.",
+      "whyItMatters": "Lets you queue more unattended work per night without babysitting which provider still has quota left.",
+      "category": "agentic",
+      "tags": [
+        "multi-agent",
+        "quota",
+        "parallel",
+        "cost"
+      ],
+      "entities": [
+        "antumi"
+      ],
+      "models": [
+        "Claude",
+        "Codex",
+        "Cursor"
+      ],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Clone flyhero/antumi and route parallel agent tasks through its quota-aware dispatcher.",
+      "score": 1314
+    },
+    {
+      "id": "rss-codex-releases-dexreleasestagrustv01790",
+      "title": "0.179.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "source": "Codex releases",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-17T22:54:28.000Z",
+      "tldr": "Codex 0.179.0 adds Ctrl+X then o to hide both sidebars, Vim-style transcript copy motions, pinned Cloud tasks, and reveal-in-file-manager from the TUI.",
+      "whyItMatters": "Small keybinding and sidebar changes make it faster to triage an overnight Codex session the next morning.",
+      "category": "tooling",
+      "tags": [
+        "codex",
+        "tui",
+        "keybindings"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "models": [
+        "Codex"
+      ],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Update Codex, then use Ctrl+X then o to clear the UI and pin your overnight Cloud tasks in the agents overview."
+    },
+    {
+      "id": "rss-opencode-releases-oopencodereleasestagv261",
+      "title": "v2.6.1",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.1",
+      "source": "OpenCode releases",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-17T12:59:06.000Z",
+      "tldr": "OpenCode v2.6.1 patches WSL sidecar startup hangs, a macOS cookie-import crash, and a non-ASCII address-bar crash introduced in v2.6.0.",
+      "whyItMatters": "Fixes regressions that would hit WSL or macOS users who just upgraded to v2.6.0.",
+      "category": "tooling",
+      "tags": [
+        "opencode",
+        "bugfix",
+        "wsl",
+        "macos"
+      ],
+      "entities": [
+        "OpenCode"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Update to OpenCode v2.6.1 before relying on v2.6.0 under WSL or macOS."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "c1",
+      "title": "Claude Code and OpenCode ship rapid patch cycles",
+      "summary": "Claude Code posted two changelog entries (2.1.349, then 2.1.352) and OpenCode shipped v2.6.0's native rewrite followed immediately by a v2.6.1 patch for WSL and macOS regressions.",
+      "itemIds": [
+        "rss-claude-code-changelog-ecomdocsenchangelog21352",
+        "rss-claude-updates-deupdatesdevversion21349"
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "OpenCode's native rewrite, then the fix",
+      "summary": "v2.6.0 replaced Electron with a native Rust app and added a plugin system; v2.6.1 patched the WSL, macOS and address-bar crashes it introduced.",
+      "itemIds": [
+        "rss-opencode-releases-oopencodereleasestagv260",
+        "rss-opencode-releases-oopencodereleasestagv261"
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Quota pooling across paid agent plans",
+      "summary": "magpie and antumi both let a run fail over to the next paid plan (Claude, Codex, Cursor, GLM, Kimi) instead of stalling when one runs out of quota.",
+      "itemIds": [
+        "gh-1383809012",
+        "gh-1387088139"
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "Phone, voice and chat control for unattended agents",
+      "summary": "MuseLink, dsh-go, freefall, infinitary-apps and agentes-chat each give a way to dispatch, approve or check on agent runs from a phone, voice or chat interface instead of a terminal.",
+      "itemIds": [
+        "gh-1469638984",
+        "gh-1432967563",
+        "gh-1497050842",
+        "gh-1464393445",
+        "gh-1450794567"
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "Mechanical verification gates for unattended runs",
+      "summary": "muse-agent-operations-kit, squadra and FileTomb each add a gate — verification discipline, independent review, or a restorable trash bin — between an unattended run and a trusted result.",
+      "itemIds": [
+        "gh-1454095622",
+        "gh-1391814933",
+        "gh-1453463323"
+      ]
+    }
+  ],
+  "cost": {
+    "inputTokens": 24,
+    "outputTokens": 45870,
+    "usd": 0.947,
+    "model": "claude-sonnet-5",
+    "calls": 6,
+    "billing": "subscription"
+  },
+  "contentVersion": 1
+}
