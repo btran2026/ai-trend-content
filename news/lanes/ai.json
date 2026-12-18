@@ -1,7 +1,7 @@
 {
   "lane": "ai",
-  "generatedAt": "2026-12-18T00:50:12.660Z",
-  "contentVersion": 89,
+  "generatedAt": "2026-12-18T19:05:18.802Z",
+  "contentVersion": 90,
   "stories": [
     {
       "id": "ai-tutorial-software-factory-seven-agents",
@@ -123,22 +123,258 @@
           "Record per-task runtime and token cost so expensive stages can be redesigned"
         ]
       },
-      "updatedAt": "2026-12-18T00:50:12.660Z"
+      "updatedAt": "2026-12-18T19:05:18.802Z"
+    },
+    {
+      "id": "ai-d7e1ba763c",
+      "slug": "openai-explains-how-it-built-intelligent-ui-in-chatgpt",
+      "lane": "ai",
+      "title": "OpenAI explains how it built Intelligent UI in ChatGPT",
+      "summary": "OpenAI published a post about the engineering work behind a new feature called Intelligent UI in ChatGPT. The post focuses on how the team designed and built it. Few other details are available from the title alone.",
+      "whyItMatters": "ChatGPT's interface affects how millions of people use AI every day. Changes to its design show where OpenAI invests next.",
+      "whatToWatch": [
+        "Wider rollout of Intelligent UI to ChatGPT users",
+        "Whether rivals add similar adaptive interface features"
+      ],
+      "questions": [
+        "What does Intelligent UI change for the user?",
+        "Is the feature live now, or still in testing?"
+      ],
+      "sources": [
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-18T08:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-18T19:05:18.802Z",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+      "badge": "Product",
+      "trendScore": 51,
+      "confidence": "medium"
+    },
+    {
+      "id": "ai-3aeade938f",
+      "slug": "openai-introduces-gpt-live-1-2-with-full-duplex-video",
+      "lane": "ai",
+      "title": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
+      "summary": "OpenAI announced GPT-Live-1.2, a new version of its real-time model. The model adds full-duplex video, so it can see and respond at the same time the user speaks. This moves OpenAI's live voice-and-video assistant closer to a natural conversation.",
+      "whyItMatters": "Full-duplex video pushes the live-assistant race forward. It puts pressure on rivals, such as Google's Gemini Live, to match the same real-time experience.",
+      "whatToWatch": [
+        "Rollout of GPT-Live-1.2 to ChatGPT and the API",
+        "Pricing and access tiers",
+        "Responses from competing live-video assistants"
+      ],
+      "questions": [
+        "What is the latency and quality like in real use?",
+        "Which users get access first, free or paid tiers?"
+      ],
+      "sources": [
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-18T08:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-18T19:05:18.802Z",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "badge": "Release",
+      "trendScore": 51,
+      "confidence": "medium"
+    },
+    {
+      "id": "ai-47133f1776",
+      "slug": "databricks-open-sources-unity-ontology-to-fight-for-the-ai-context-lay",
+      "lane": "ai",
+      "title": "Databricks open-sources Unity Ontology to fight for the AI 'context layer'",
+      "summary": "Latent Space published an analysis of Databricks' decision to open-source its Unity Ontology. The piece frames this as a strategic move to control the 'context layer' — the semantic layer that gives AI systems meaning about enterprise data.",
+      "whyItMatters": "Whoever controls how enterprise data gets structured for AI could shape which AI agents and tools companies adopt. This is a new front in the platform fight between data and AI vendors.",
+      "whatToWatch": [
+        "Reactions from rivals such as Snowflake and Palantir",
+        "Adoption of Unity Ontology outside the Databricks ecosystem"
+      ],
+      "questions": [
+        "How permissive is the open-source license?",
+        "Will competitors interoperate with Unity Ontology, or build their own instead?"
+      ],
+      "sources": [
+        {
+          "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+          "url": "https://latent.space/p/databricks-unity-ontology/",
+          "publisher": "Latent Space",
+          "publishedAt": "2026-12-18T17:59:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "updatedAt": "2026-12-18T19:05:18.802Z",
+      "imageUrl": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/4d7aaf9a-f071-4f80-ac60-c5f930ffaecf/context-layers-feature2.png?t=1797615817",
+      "badge": "Analysis",
+      "trendScore": 46,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-e0581570da",
+      "slug": "developers-connect-apple-s-on-device-foundation-models-to-wolfram-lang",
+      "lane": "ai",
+      "title": "Developers connect Apple's on-device foundation models to Wolfram Language",
+      "summary": "A post shared on Hacker News shows how to use Apple's on-device foundation models inside Wolfram Language sessions. It is a developer-built integration, not an official Apple or Wolfram product.",
+      "whyItMatters": "It shows outside developers building tools around Apple's on-device models, which extends their use beyond Apple's own apps.",
+      "whatToWatch": [
+        "More third-party tools that connect to Apple's foundation model APIs"
+      ],
+      "questions": [
+        "How does on-device model performance compare with cloud models here?",
+        "Will Apple or Wolfram officially support this integration?"
+      ],
+      "sources": [
+        {
+          "title": "Using Apple's foundation models in Wolfram Language sessions",
+          "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-18T13:52:56Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T13:52:56Z",
+      "updatedAt": "2026-12-18T19:05:18.802Z",
+      "imageUrl": "https://global.discourse-cdn.com/wolfram/original/3X/8/7/87f39347e2c2ff50344c5be3aa1163f0a76e2a2d.png",
+      "trendScore": 45,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-929df29e52",
+      "slug": "atlassian-ceo-dark-factories-are-bullshit",
+      "lane": "ai",
+      "title": "Atlassian CEO: 'dark factories' are bullshit",
+      "summary": "In a Latent Space piece, Atlassian CEO Mike Cannon-Brookes pushes back on the 'dark factories' narrative — the idea of fully automated software development with no human engineers. He calls the idea wrong.",
+      "whyItMatters": "A major enterprise software CEO publicly disputing the most aggressive AI-automation claims is a useful data point in the debate over how much AI will replace engineers.",
+      "whatToWatch": [
+        "How Atlassian positions its own AI tools against this stance",
+        "Reactions from people who back the 'dark factory' vision"
+      ],
+      "questions": [
+        "What evidence does Cannon-Brookes give for his view?",
+        "Does Atlassian's product roadmap match this rhetoric?"
+      ],
+      "sources": [
+        {
+          "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+          "url": "https://latent.space/p/atlassian/",
+          "publisher": "Latent Space",
+          "publishedAt": "2026-12-18T15:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "updatedAt": "2026-12-18T19:05:18.802Z",
+      "imageUrl": "https://i.ytimg.com/vi/5AC_gIAjrtg/maxresdefault.jpg",
+      "badge": "Analysis",
+      "trendScore": 44,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-73dd2a7b88",
+      "slug": "openai-publishes-market-beyond-your-means",
+      "lane": "ai",
+      "title": "OpenAI publishes 'Market beyond your means'",
+      "summary": "OpenAI published a post titled 'Market beyond your means.' The title alone does not make clear what the post covers, so no further summary is available yet.",
+      "whyItMatters": "Any OpenAI post can signal a shift in strategy or policy, so it is worth tracking once more detail emerges.",
+      "whatToWatch": [],
+      "questions": [
+        "What is this post actually about?"
+      ],
+      "sources": [
+        {
+          "title": "Market beyond your means",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-18T00:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "updatedAt": "2026-12-18T19:05:18.802Z",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+      "trendScore": 44,
+      "confidence": "medium"
+    },
+    {
+      "id": "ai-d533510ced",
+      "slug": "a-2022-jeff-geerling-post-about-almost-getting-banned-from-hacker-news",
+      "lane": "ai",
+      "title": "A 2022 Jeff Geerling post about almost getting banned from Hacker News resurfaces",
+      "summary": "A 2022 blog post by Jeff Geerling, about nearly getting banned from Hacker News, is trending again on Hacker News. The supplied title does not connect this directly to any AI release or policy move.",
+      "whyItMatters": "This story sits outside the core AI industry; it is more about Hacker News community dynamics than an AI release, deal, or regulation.",
+      "whatToWatch": [],
+      "questions": [
+        "Why is this older post resurfacing now?"
+      ],
+      "sources": [
+        {
+          "title": "I almost got banned from Hacker News (2022)",
+          "url": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-18T08:39:28Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T08:39:28Z",
+      "updatedAt": "2026-12-18T19:05:18.802Z",
+      "trendScore": 40,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-37ed2033fa",
+      "slug": "report-claude-conjectures-could-put-up-to-100m-behind-testing-ai-gener",
+      "lane": "ai",
+      "title": "Report: 'Claude Conjectures' could put up to $100M behind testing AI-generated hypotheses",
+      "summary": "Latent Space's AINews newsletter covered 'Claude Conjectures,' describing up to $100M set aside to test hypotheses drawn from 2.3 million AI-generated leads. The supplied title gives few other details.",
+      "whyItMatters": "If accurate, this points to a large bet on turning AI-generated hypotheses into real scientific or research discovery, not just text output.",
+      "whatToWatch": [
+        "Which hypotheses get picked for testing",
+        "Who funds and runs the program"
+      ],
+      "questions": [
+        "Is this program run by Anthropic directly, or a partner?",
+        "What share of the 2.3 million leads have been validated so far?"
+      ],
+      "sources": [
+        {
+          "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+          "url": "https://latent.space/p/ainews-claude-conjectures/",
+          "publisher": "Latent Space",
+          "publishedAt": "2026-12-18T03:39:31.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T03:39:31.000Z",
+      "updatedAt": "2026-12-18T19:05:18.802Z",
+      "imageUrl": "https://latent.space/og/card/post/ainews-claude-conjectures/24fe7262387d91e761e586c5114485fe63058869b8c1218e937d8ed6d4d09e97.png",
+      "badge": "Funding",
+      "trendScore": 39,
+      "confidence": "low"
     },
     {
       "id": "ai-7379159793",
       "slug": "openai-publishes-global-post-election-report",
       "lane": "ai",
-      "title": "OpenAI publishes global post-election report",
-      "summary": "OpenAI released a report that reviews AI's role in elections held around the world in 2026. The company has not shared further details beyond the publication itself. No specific findings are available yet from the supplied source.",
-      "whyItMatters": "Election-related AI reports shape policy debate and influence safeguards that labs and platforms adopt before future votes.",
+      "title": "OpenAI releases a global post-election report",
+      "summary": "OpenAI published a report looking at AI's role around elections held worldwide. The supplied title does not give the report's specific findings.",
+      "whyItMatters": "Election integrity and AI misuse is a major policy issue. A self-published report shows how OpenAI frames its own role in protecting elections.",
       "whatToWatch": [
-        "OpenAI's follow-up statements on the report's findings",
-        "Regulator and policymaker reactions to the report"
+        "Reactions from policymakers and election-integrity groups",
+        "Any new OpenAI policy commitments tied to the report"
       ],
       "questions": [
-        "What specific incidents or trends does the report identify?",
-        "Does the report propose new safeguards or policy changes?"
+        "What specific incidents or findings does the report cover?",
+        "Does the report lead to any product or policy changes?"
       ],
       "sources": [
         {
@@ -150,26 +386,26 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-17T17:00:00.000Z",
-      "updatedAt": "2026-12-18T00:50:12.660Z",
+      "updatedAt": "2026-12-18T19:05:18.802Z",
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
       "badge": "Policy",
-      "trendScore": 53,
+      "trendScore": 38,
       "confidence": "medium"
     },
     {
       "id": "ai-538edcf4a3",
       "slug": "google-deepmind-launches-fund-to-validate-ai-generated-science-ideas",
       "lane": "ai",
-      "title": "Google DeepMind launches fund to validate AI-generated research ideas",
-      "summary": "Google DeepMind announced a new fund to help scientists test and validate ideas that AI systems generate. The move targets the gap between AI-generated hypotheses and confirmed, real-world results. Few other details are available from the announcement itself.",
-      "whyItMatters": "The fund tests whether AI can produce genuinely useful scientific ideas, not just plausible-sounding text, a key proof point for AI's value in research.",
+      "title": "Google DeepMind launches a fund to help scientists validate AI-generated ideas",
+      "summary": "Google DeepMind announced a new fund to help scientists test and validate ideas generated by AI. The goal is to turn AI-generated hypotheses into checked, real research results.",
+      "whyItMatters": "AI companies claim their models can speed up science. Funding real validation work tests whether that claim holds up in practice.",
       "whatToWatch": [
-        "Which fields or institutions receive funding first",
-        "Early results from validated ideas"
+        "Which fields and scientists receive the first grants",
+        "Results from early funded validation projects"
       ],
       "questions": [
-        "How much funding is committed, and over what period?",
-        "Who decides which ideas get tested?"
+        "How large is the fund?",
+        "How do scientists apply, and who picks the winning ideas?"
       ],
       "sources": [
         {
@@ -181,26 +417,26 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-17T17:00:00.000Z",
-      "updatedAt": "2026-12-18T00:50:12.660Z",
+      "updatedAt": "2026-12-18T19:05:18.802Z",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Research_activation_fund_header.max-600x600.format-webp.webp",
-      "badge": "Research",
-      "trendScore": 48,
+      "badge": "Funding",
+      "trendScore": 33,
       "confidence": "medium"
     },
     {
       "id": "ai-68b223ca4c",
       "slug": "google-deepmind-introduces-embeddinggemma-for-biomedicine",
       "lane": "ai",
-      "title": "Google DeepMind introduces EmbeddingGemma for Biomedicine",
-      "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an embedding model built for biomedical use cases. The announcement comes from the company's own blog. Specific benchmarks or availability details were not included in the supplied source.",
-      "whyItMatters": "Domain-specific embedding models can improve search and analysis tools used in drug discovery and medical research, extending AI's reach into life sciences.",
+      "title": "Google introduces EmbeddingGemma for biomedicine",
+      "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, a domain-specific embedding model built for biomedical text and data. It extends the Gemma model family into a specialized health and life-sciences use case.",
+      "whyItMatters": "Domain-specific embedding models lower the barrier for biomedical search, retrieval, and research tools built on AI.",
       "whatToWatch": [
-        "Independent benchmark results from biomedical researchers",
-        "Adoption by biomedical software or research tools"
+        "Adoption by research institutions and biomedical tool builders",
+        "Benchmark comparisons against general-purpose embedding models"
       ],
       "questions": [
         "Is the model open-weight or restricted?",
-        "How does it compare against existing biomedical embedding models?"
+        "How does it perform against existing biomedical embedding models?"
       ],
       "sources": [
         {
@@ -212,247 +448,11 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-17T17:00:00.000Z",
-      "updatedAt": "2026-12-18T00:50:12.660Z",
+      "updatedAt": "2026-12-18T19:05:18.802Z",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-      "badge": "Research",
-      "trendScore": 48,
-      "confidence": "medium"
-    },
-    {
-      "id": "ai-9536f9f14d",
-      "slug": "google-deepmind-shares-what-artists-taught-it-about-creative-ai-tools-",
-      "lane": "ai",
-      "title": "Google DeepMind reflects on what artists taught the team about creative AI tools in 2026",
-      "summary": "Google DeepMind published a retrospective on lessons learned from artists who used its creative AI tools in 2026. The piece reflects on feedback gathered over the year rather than announcing a new product.",
-      "whyItMatters": "Artist feedback shapes how creative AI tools evolve, and signals where DeepMind may focus future product changes.",
-      "whatToWatch": [
-        "Whether the lessons lead to concrete updates in DeepMind's creative tools"
-      ],
-      "questions": [
-        "What specific feedback or changes does the post describe?"
-      ],
-      "sources": [
-        {
-          "title": "What artists taught us about creative tools in 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-          "publisher": "Google DeepMind",
-          "publishedAt": "2026-12-17T14:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "updatedAt": "2026-12-18T00:50:12.660Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-      "badge": "Analysis",
-      "trendScore": 46,
-      "confidence": "medium"
-    },
-    {
-      "id": "ai-ef284b6edb",
-      "slug": "developer-posts-cleanroom-mit-licensed-apple-iie-rom-reimplementation",
-      "lane": "ai",
-      "title": "Developer posts cleanroom, MIT-licensed Apple IIe ROM reimplementation",
-      "summary": "A developer shared a cleanroom-engineered reimplementation of the Apple IIe ROM on Hacker News, claimed to be 99% compatible and released under an MIT license. This is a retro-computing project, not an AI release, but it drew notable attention in the same developer community this lane tracks.",
-      "whyItMatters": "It has limited direct relevance to the AI industry, but it shows continued developer interest in open, legally clean reimplementations of classic systems.",
-      "whatToWatch": [
-        "Community testing of the compatibility claim"
-      ],
-      "questions": [
-        "What does '99% compatible' mean in practice, and what remains unsupported?"
-      ],
-      "sources": [
-        {
-          "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-          "url": "https://openii.gs/",
-          "publisher": "Hacker News",
-          "publishedAt": "2026-12-17T14:31:16Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T14:31:16Z",
-      "updatedAt": "2026-12-18T00:50:12.660Z",
-      "trendScore": 40,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-ec20de4376",
-      "slug": "mistral-ai-launches-mistral-5-with-nano-and-flash-variants",
-      "lane": "ai",
-      "title": "Mistral releases Mistral 5, with Nano and Flash variants",
-      "summary": "Mistral AI announced Mistral 5, including Nano and Flash model variants, per the company's own release. The supplied source does not include benchmark, pricing, or licensing details.",
-      "whyItMatters": "A new model line from a leading open-weight-friendly lab adds competitive pressure in the small, fast-model segment that powers many production AI apps.",
-      "whatToWatch": [
-        "Benchmark comparisons against competing small and fast models",
-        "Pricing, licensing, and availability details"
-      ],
-      "questions": [
-        "Are Nano and Flash open-weight?",
-        "How do they compare to Mistral's prior model generation on cost and speed?"
-      ],
-      "sources": [
-        {
-          "title": "Mistral 5. Nano and Flash",
-          "url": "https://mistral.ai/news/mistral-5/",
-          "publisher": "Mistral AI",
-          "publishedAt": "2026-12-17T12:00:06.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T12:00:06.000Z",
-      "updatedAt": "2026-12-18T00:50:12.660Z",
-      "imageUrl": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
       "badge": "Release",
-      "trendScore": 40,
+      "trendScore": 33,
       "confidence": "medium"
-    },
-    {
-      "id": "ai-7b26482e40",
-      "slug": "latent-space-names-the-top-ai-software-development-trends-of-2026",
-      "lane": "ai",
-      "title": "Latent Space names top 5 AI software development trends of 2026",
-      "summary": "Latent Space published a roundup of the five AI-driven software development trends it tracked through 2026. The supplied source does not list the specific trends named.",
-      "whyItMatters": "Annual trend roundups help developers and teams plan which AI coding and development tools to adopt going into next year.",
-      "whatToWatch": [
-        "Whether named trends show up in new product launches in 2027"
-      ],
-      "questions": [
-        "What are the five specific trends the piece names?"
-      ],
-      "sources": [
-        {
-          "title": "Top 5 AI Software Development Trends of 2026",
-          "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-          "publisher": "Latent Space",
-          "publishedAt": "2026-12-17T15:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "updatedAt": "2026-12-18T00:50:12.660Z",
-      "imageUrl": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/0aaeeacc-a535-4074-b8a6-1bf04525652d/feature-image-dev-trends26.png?t=1797454074",
-      "badge": "Analysis",
-      "trendScore": 39,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-8627ee7b54",
-      "slug": "gemini-titanium-a-frontier-model-for-cybersecurity-red-and-blue-teams",
-      "lane": "ai",
-      "title": "Gemini Titanium positioned as a frontier model for cybersecurity red and blue teaming",
-      "summary": "A Latent Space AI News roundup covered 'Gemini Titanium,' described as a frontier model aimed at offensive and defensive cybersecurity work. The term and its scope come from this roundup; no separate confirmation from Google is in the supplied source.",
-      "whyItMatters": "A dedicated cybersecurity-focused frontier model raises both defensive value and dual-use risk, a sharp test of how AI labs handle security-specific capability.",
-      "whatToWatch": [
-        "Official confirmation and launch details from Google",
-        "Security researcher reaction to its capabilities and safeguards"
-      ],
-      "questions": [
-        "Is Gemini Titanium an official product name or an informal label used by the roundup?",
-        "What safeguards limit offensive misuse?"
-      ],
-      "sources": [
-        {
-          "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-          "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
-          "publisher": "Latent Space",
-          "publishedAt": "2026-12-17T08:45:17.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T08:45:17.000Z",
-      "updatedAt": "2026-12-18T00:50:12.660Z",
-      "imageUrl": "https://latent.space/og/card/post/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/332a3a7d5a29666ed0f7111e4669bb11280f7d3abfb2d290bb51108d4feb9ba6.png",
-      "badge": "Security",
-      "trendScore": 39,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-3bf7f4bcff",
-      "slug": "openai-shares-perfectted-as-a-business-customer-story",
-      "lane": "ai",
-      "title": "OpenAI highlights PerfectTed as a business customer success story",
-      "summary": "OpenAI published a customer story about PerfectTed, framed around using AI as a competitive advantage. The supplied source does not specify which OpenAI products PerfectTed uses or what results it achieved.",
-      "whyItMatters": "Customer case studies show how OpenAI positions real-world enterprise adoption of its tools beyond consumer chat use.",
-      "whatToWatch": [
-        "Further entries in OpenAI's business customer story series"
-      ],
-      "questions": [
-        "Which OpenAI products does PerfectTed use?",
-        "What measurable outcomes resulted?"
-      ],
-      "sources": [
-        {
-          "title": "PerfectTed is making AI everyone’s advantage",
-          "url": "https://openai.com/business/customer-stories/perfectted",
-          "publisher": "OpenAI",
-          "publishedAt": "2026-12-17T00:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "updatedAt": "2026-12-18T00:50:12.660Z",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
-      "badge": "Case Study",
-      "trendScore": 39,
-      "confidence": "medium"
-    },
-    {
-      "id": "ai-e7c35f168e",
-      "slug": "langchain-s-harrison-chase-and-julia-schottenstein-on-the-state-of-age",
-      "lane": "ai",
-      "title": "LangChain's Harrison Chase and Julia Schottenstein discuss the state of agent engineering",
-      "summary": "Latent Space featured a conversation with LangChain's Harrison Chase and Julia Schottenstein on the current state of agent engineering. The discussion addresses how the field is maturing, per the supplied source title.",
-      "whyItMatters": "LangChain is a widely used agent framework, so its leaders' view offers insight into real patterns and problems teams face building production AI agents.",
-      "whatToWatch": [
-        "New LangChain tooling or guidance following this discussion"
-      ],
-      "questions": [
-        "What specific challenges or best practices do they highlight?"
-      ],
-      "sources": [
-        {
-          "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-          "url": "https://latent.space/p/langchain-agents/",
-          "publisher": "Latent Space",
-          "publishedAt": "2026-12-17T14:07:52.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T14:07:52.000Z",
-      "updatedAt": "2026-12-18T00:50:12.660Z",
-      "imageUrl": "https://i.ytimg.com/vi/SX1e13JPYvA/maxresdefault.jpg",
-      "badge": "Analysis",
-      "trendScore": 38,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-7ae2946bb0",
-      "slug": "an-80-year-old-builds-an-ai-wisdom-playground-and-posts-it-on-hacker-n",
-      "lane": "ai",
-      "title": "80-year-old builder shares AI-assisted 'wisdom playground' project",
-      "summary": "An 80-year-old developer posted a Hacker News Show HN about a personal project, called a 'wisdom playground,' built with the help of AI tools. Few details of the project's function are in the supplied source.",
-      "whyItMatters": "The project shows how AI-assisted development tools now reach older and non-traditional builders outside the industry mainstream.",
-      "whatToWatch": [
-        "Community reception and any further development of the project"
-      ],
-      "questions": [
-        "What does the wisdom playground actually do?",
-        "Which AI tools did the builder use?"
-      ],
-      "sources": [
-        {
-          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-          "url": "https://wisdomtable.ai/",
-          "publisher": "Hacker News",
-          "publishedAt": "2026-12-16T23:02:25Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T23:02:25Z",
-      "updatedAt": "2026-12-18T00:50:12.660Z",
-      "imageUrl": "https://wisdomtable.ai/og-image-v2.png",
-      "badge": "Community",
-      "trendScore": 35,
-      "confidence": "low"
     }
   ]
 }
