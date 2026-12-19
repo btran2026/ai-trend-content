@@ -1,0 +1,515 @@
+{
+  "id": "2026-12-19",
+  "kind": "scheduled",
+  "generatedAt": "2026-12-19T00:57:13.479Z",
+  "triggeredBy": "local",
+  "query": null,
+  "windowHours": 36,
+  "brief": {
+    "headline": "Claude Code 2.1.353: ctrl+x d keeps unattended runs moving",
+    "summary": "Claude Code 2.1.353 adds earlier_results to claude -p --output-format json, so a background turn can chain off a prior one without re-deriving context. Ctrl+x d denies a blocked prompt and lets an unattended queue keep going instead of stalling on one site or command. Pair that with two guardrails for solo overnight runs: arxhr007/lxask checks every shell command against man pages with a 1.5B local model before it runs, and woodfishhhh/obituary (FileTomb) keeps anything an agent deletes restorable for seven days. dagoSte/squadra adds prechecks and an independent-review skill, so more verification happens before you wake up to the PR.\n\nOn cost, yetone/magpie, flyhero/antumi, and Ebony-Vinyl/dsh-our-free-model all pool or track quota across Claude, Codex, GLM, Kimi, and DeepSeek, so a long run fails over instead of stalling when one plan's limit hits. Simon Willison's llm-openai-via-codex plugin now lets the llm CLI bill OpenAI model calls through an existing Codex/ChatGPT subscription instead of metered API pricing. For control away from the desk, dsh-go puts DeepSeek Harness on your phone and agentes-chat gives you a self-hosted Slack-style app to message and approve agent actions remotely. One failure report worth heeding: Google suspended a whole GCP project over one suspected Gemini terms violation, so keep API calls in their own project and billing account, separate from production.",
+    "bullets": [
+      "Update to Claude Code 2.1.353, read earlier_results in background JSON output, use ctrl+x d to skip a blocked prompt",
+      "Add arxhr007/lxask as a pre-exec hook so a 1.5B local model vets risky shell commands before an unattended agent runs them",
+      "Put woodfishhhh/obituary (FileTomb) in front of your agent's delete path for a 7-day undo window",
+      "Set up dagoSte/squadra's prechecks and independent-review skill before your next overnight run",
+      "Pool quota across plans with yetone/magpie or track it with flyhero/antumi so a run fails over instead of stalling",
+      "Install llm-openai-via-codex to bill model calls through your existing Codex/ChatGPT subscription"
+    ],
+    "signals": [
+      {
+        "label": "Unattended-run safety tooling",
+        "direction": "up",
+        "note": "lxask, FileTomb, and squadra all shipped this cycle as guardrails for runs nobody is watching"
+      },
+      {
+        "label": "Quota pooling and failover",
+        "direction": "up",
+        "note": "magpie, antumi, and Our Free Model all solve the same problem: a paid plan running out mid-task"
+      },
+      {
+        "label": "Remote agent control",
+        "direction": "up",
+        "note": "dsh-go and agentes-chat both put phone-based control and approval in front of agent sessions"
+      },
+      {
+        "label": "Shared billing risk",
+        "direction": "down",
+        "note": "Google's GCP project suspension over one flagged Gemini call shows unisolated billing can take down production alongside the agent work"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "gh-1383809012",
+      "title": "yetone/magpie — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-23T16:22:35Z",
+      "tldr": "Magpie pools every coding-plan you already pay for — Claude, ChatGPT, Copilot, GLM, Kimi — and switches to the next one when one runs out.",
+      "whyItMatters": "You avoid rate-limit stalls mid-run without buying a bigger tier.",
+      "category": "technique",
+      "tags": [
+        "cost",
+        "plan-pooling",
+        "failover"
+      ],
+      "entities": [
+        "magpie"
+      ],
+      "models": [
+        "Claude",
+        "ChatGPT",
+        "Copilot",
+        "GLM",
+        "Kimi"
+      ],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Clone yetone/magpie and point Claude Code, Codex and Claude Desktop at its pooled endpoint tonight.",
+      "score": 50230
+    },
+    {
+      "id": "gh-1432652736",
+      "title": "arxhr007/lxask — Offline Linux command assistant: a 1.5B model on your machine (About 1 GB disk, 1 GB RAM, no GPU, ~2 s per answer) that checks every command against the man pages and tldr. No cloud, no API key. Rust + llama.cpp. Optional o",
+      "url": "https://github.com/arxhr007/lxask",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-24T22:40:34Z",
+      "tldr": "A 1.5B local model checks Linux commands against man pages, using 1GB RAM, no GPU, and no cloud API.",
+      "whyItMatters": "You get a free, offline safety check for an agent's shell commands, with no API cost and no network call.",
+      "category": "technique",
+      "tags": [
+        "local-model",
+        "hooks",
+        "cost-saving",
+        "offline"
+      ],
+      "entities": [],
+      "models": [],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Clone arxhr007/lxask. Add it as a pre-exec hook that checks risky shell commands before an unattended agent runs them.",
+      "score": 354
+    },
+    {
+      "id": "rss-claude-code-changelog-ecomdocsenchangelog21353",
+      "title": "2.1.353",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-353",
+      "source": "Claude Code changelog",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-19T00:08:53.000Z",
+      "tldr": "Claude Code 2.1.353 adds earlier_results to claude -p --output-format json for background turns, plus ctrl+x d to deny a blocked site or command and move on.",
+      "whyItMatters": "earlier_results lets a background agent chain turns without re-deriving context, and ctrl+x d keeps an unattended queue moving past one blocked step.",
+      "category": "technique",
+      "tags": [
+        "cli-flag",
+        "background-agents",
+        "automation"
+      ],
+      "entities": [
+        "Claude Code"
+      ],
+      "models": [
+        "Claude Code"
+      ],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Update Claude Code, read earlier_results in background-turn JSON output, and use ctrl+x d on blocked prompts."
+    },
+    {
+      "id": "gh-1385896447",
+      "title": "Ebony-Vinyl/dsh-our-free-model — Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, stan",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-24T16:17:19Z",
+      "tldr": "Our Free Model is a local gateway that unifies free and account-backed DeepSeek, Kimi, GLM and Qwen access behind one OpenAI-compatible endpoint.",
+      "whyItMatters": "You can route low-priority subagent work to free or cheap models without changing your agent's API calls.",
+      "category": "tooling",
+      "tags": [
+        "cost",
+        "local-gateway",
+        "model-routing"
+      ],
+      "entities": [
+        "Our Free Model"
+      ],
+      "models": [
+        "DeepSeek",
+        "Kimi",
+        "GLM",
+        "Qwen"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Run the OFM gateway locally and point a background subagent's base URL at it instead of a paid API.",
+      "score": 99688
+    },
+    {
+      "id": "gh-1432967563",
+      "title": "ccch1mneyyy/dsh-Go — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-25T08:09:52Z",
+      "tldr": "dsh-go runs DeepSeek Harness natively on your phone and lets it remote-control your computer.",
+      "whyItMatters": "You can check on or redirect an agent run from your phone instead of staying at your desk.",
+      "category": "tooling",
+      "tags": [
+        "phone-control",
+        "remote",
+        "mobile"
+      ],
+      "entities": [
+        "dsh-go"
+      ],
+      "models": [
+        "DeepSeek"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Install dsh-go on your phone and pair it with your desktop to monitor or steer overnight runs.",
+      "score": 63610
+    },
+    {
+      "id": "gh-1463683138",
+      "title": "INK-Q/agy-fast — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-19T04:58:46Z",
+      "tldr": "A plugin for Google Antigravity cuts LLM turns by 34%, token use by 31%, and upload traffic by 40%.",
+      "whyItMatters": "It lowers agent run cost with no change to your diffs or UI, if you use Antigravity's CLI, Desktop, or IDE.",
+      "category": "technique",
+      "tags": [
+        "cost-saving",
+        "mcp-plugin",
+        "token-reduction"
+      ],
+      "entities": [
+        "Google Antigravity"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Install INK-Q/agy-fast as a plugin in your Google Antigravity setup and compare your token quota before and after.",
+      "score": 5951
+    },
+    {
+      "id": "gh-1432883796",
+      "title": "ZiChuanLan/agent-purge — One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
+      "url": "https://github.com/ZiChuanLan/agent-purge",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-25T06:06:02Z",
+      "tldr": "Agent-purge replaces or injects one system prompt across Codex, Claude, OpenCode, Grok and other coding agents from a local web console.",
+      "whyItMatters": "You keep one prompt structure consistent across every agent harness instead of maintaining it per tool.",
+      "category": "tooling",
+      "tags": [
+        "prompt-management",
+        "multi-agent",
+        "config"
+      ],
+      "entities": [
+        "agent-purge"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone ZiChuanLan/agent-purge and push your standard system prompt to every agent you use from its console.",
+      "score": 2697
+    },
+    {
+      "id": "gh-1450794567",
+      "title": "agentes-chat/agentes-chat — Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, rou",
+      "url": "https://github.com/agentes-chat/agentes-chat",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-09T00:50:28Z",
+      "tldr": "Agentes-chat is a self-hosted Slack alternative where Claude, Codex, Gemini and Grok agents work in channels and DMs, with web, desktop and phone apps.",
+      "whyItMatters": "You can message agents and approve their actions from your phone, away from your desk.",
+      "category": "tooling",
+      "tags": [
+        "phone-control",
+        "chat-bridge",
+        "self-hosted",
+        "mcp"
+      ],
+      "entities": [
+        "agentes-chat"
+      ],
+      "models": [
+        "Claude",
+        "Codex",
+        "Gemini",
+        "Grok"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone agentes-chat, run its Docker Compose stack, and connect Claude Code to its phone app.",
+      "score": 2395
+    },
+    {
+      "id": "gh-1387088139",
+      "title": "flyhero/antumi — 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+      "url": "https://github.com/flyhero/antumi",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-25T08:18:28Z",
+      "tldr": "Antumi is a multi-agent workbench for Claude Code, Codex and Cursor that shows remaining quota, keeps working when one agent's quota runs out, and parallelizes tasks.",
+      "whyItMatters": "You can see quota before it strands a long unattended run and fail over automatically.",
+      "category": "tooling",
+      "tags": [
+        "quota",
+        "multi-agent",
+        "parallel-tasks"
+      ],
+      "entities": [
+        "antumi"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone flyhero/antumi and wire it in front of your Claude Code and Codex sessions to track quota and parallelize work.",
+      "score": 1330
+    },
+    {
+      "id": "gh-1391814933",
+      "title": "dagoSte/squadra — Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track",
+      "url": "https://github.com/dagoSte/squadra",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-28T04:44:21Z",
+      "tldr": "Squadra coordinates Claude, Codex and Cursor windows with shared tasks, prechecks, parallel tests, source-bound proofs and independent review.",
+      "whyItMatters": "It adds a self-verification layer so an unattended run is more likely to land as a reviewable PR.",
+      "category": "agentic",
+      "tags": [
+        "verification",
+        "multi-agent",
+        "review"
+      ],
+      "entities": [
+        "squadra"
+      ],
+      "models": [
+        "Claude",
+        "Codex",
+        "Cursor"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone dagoSte/squadra and set up its prechecks and independent-review skill before your next overnight run.",
+      "score": 1054
+    },
+    {
+      "id": "gh-1434973188",
+      "title": "SAOS-3624/dsh-video-storyboard — Scene-aware storyboard for DeepSeek Harness: 9-16 numbered cells with timestamps + transcript + an audio envelope, packed into ONE image (384 tokens). Two tools: video_storyboard and video_zoom.",
+      "url": "https://github.com/SAOS-3624/dsh-video-storyboard",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-26T22:00:04Z",
+      "tldr": "A new repo packs a 9-to-16-cell video storyboard with timestamps and transcript into one 384-token image.",
+      "whyItMatters": "It lets an agent review a recorded test run or demo video at a fraction of normal token cost.",
+      "category": "technique",
+      "tags": [
+        "video-review",
+        "token-efficiency",
+        "agent-tooling",
+        "pr-review"
+      ],
+      "entities": [
+        "DeepSeek Harness"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone dsh-video-storyboard. Wire video_storyboard and video_zoom into your PR review step for recorded test runs.",
+      "score": 657
+    },
+    {
+      "id": "gh-1453463323",
+      "title": "woodfishhhh/obituary — FileTomb (文件墓碑, formerly Obituary) — the trash bin & lifespan guard for AI coding agents. Files AI agents leave behind expire on their own; anything they delete stays restorable for 7 days.",
+      "url": "https://github.com/woodfishhhh/obituary",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-11T03:11:20Z",
+      "tldr": "FileTomb gives AI coding agents a trash bin, so files they delete stay restorable for seven days.",
+      "whyItMatters": "This protects your work during a long unattended agent run. You can recover a file the agent deletes by mistake before you review the PR.",
+      "category": "technique",
+      "tags": [
+        "agent-safety",
+        "file-recovery",
+        "unattended-agents"
+      ],
+      "entities": [
+        "FileTomb"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone woodfishhhh/obituary (FileTomb) and put it in front of your agent's delete path tonight.",
+      "score": 175
+    },
+    {
+      "id": "rss-simon-willison-26Dec18llmopenaiviacodex",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "Simon Willison",
+      "sourceKind": "news",
+      "publishedAt": "2026-12-18T07:10:13.000Z",
+      "tldr": "Simon Willison fixed the llm-openai-via-codex plugin so the llm CLI can call OpenAI models through your existing Codex/ChatGPT subscription instead of separate API billing.",
+      "whyItMatters": "Lets him route model calls through a subscription he already pays for instead of metered API costs.",
+      "category": "technique",
+      "tags": [
+        "llm-cli",
+        "cost",
+        "plugin"
+      ],
+      "entities": [
+        "Simon Willison"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Install llm-openai-via-codex and point the llm CLI at it to bill calls to your existing Codex/ChatGPT subscription."
+    },
+    {
+      "id": "hn-50938539",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-17T16:45:43Z",
+      "tldr": "Google suspended a developer's whole GCP project over a suspected Gemini terms violation, and it took down unrelated services.",
+      "whyItMatters": "One flagged API call can kill production services that share the same GCP project and billing account.",
+      "category": "adoption",
+      "tags": [
+        "failure-report",
+        "risk",
+        "gcp",
+        "vendor-lockin"
+      ],
+      "entities": [
+        "Google",
+        "Gemini",
+        "GCP"
+      ],
+      "models": [
+        "Gemini"
+      ],
+      "importance": 4,
+      "actionability": 3,
+      "hasFailureReport": true,
+      "tryThis": "Put Gemini API calls in their own GCP project and billing account, separate from production services.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
+      "score": 456
+    },
+    {
+      "id": "hn-50956530",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-18T19:57:18Z",
+      "tldr": "A developer reports 107.9 tokens per second running Mistral 5 Nano (95B) on a single RTX 3090.",
+      "whyItMatters": "This is a concrete throughput figure on consumer hardware you can hold your own local setup against.",
+      "category": "open-models",
+      "tags": [
+        "local-inference",
+        "benchmark",
+        "hardware"
+      ],
+      "entities": [],
+      "models": [
+        "Mistral 5 Nano"
+      ],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Read the HN thread for the quantization and runtime used, and try it on your own 3090-class GPU.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
+      "score": 193
+    },
+    {
+      "id": "hn-50941287",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-17T19:35:30Z",
+      "tldr": "Whiteboard (YC W26) turns pull requests into visual, zoomable RFCs with diagrams linked to line-by-line diffs.",
+      "whyItMatters": "Directly targets his morning routine of reviewing large agent-generated PRs faster than reading raw diffs.",
+      "category": "tooling",
+      "tags": [
+        "code-review",
+        "pr-review",
+        "startup"
+      ],
+      "entities": [
+        "Whiteboard",
+        "Anthropic"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Point Whiteboard at your next large agent-generated PR and compare review time against raw diff review.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50941287",
+      "score": 61
+    }
+  ],
+  "clusters": [
+    {
+      "id": "c1",
+      "title": "Quota pooling and failover tools",
+      "summary": "Three separate repos this cycle solve the same problem: a paid coding plan running out mid-run. Magpie pools Claude, ChatGPT, Copilot, GLM, and Kimi behind one endpoint; antumi tracks quota across Claude Code, Codex, and Cursor and keeps working when it runs out; Our Free Model unifies free and account-backed DeepSeek, Kimi, GLM, and Qwen access.",
+      "itemIds": [
+        "gh-1383809012",
+        "gh-1387088139",
+        "gh-1385896447"
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Phone control of agent sessions",
+      "summary": "Both dsh-go and agentes-chat let you steer or approve an agent run from your phone instead of staying at your desk — one puts DeepSeek Harness itself on the phone, the other is a self-hosted Slack-style app with agents in channels.",
+      "itemIds": [
+        "gh-1432967563",
+        "gh-1450794567"
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Guardrails for unattended runs",
+      "summary": "Two repos add a safety net specifically for runs with nobody watching: lxask vets shell commands against man pages before execution, FileTomb makes anything an agent deletes restorable for seven days.",
+      "itemIds": [
+        "gh-1432652736",
+        "gh-1453463323"
+      ]
+    }
+  ],
+  "cost": {
+    "inputTokens": 18,
+    "outputTokens": 48511,
+    "usd": 0.8918,
+    "model": "claude-sonnet-5",
+    "calls": 6,
+    "billing": "subscription"
+  },
+  "contentVersion": 1
+}
