@@ -1,0 +1,388 @@
+{
+  "id": "2026-12-21",
+  "kind": "scheduled",
+  "generatedAt": "2026-12-21T16:45:20.823Z",
+  "triggeredBy": "local",
+  "query": null,
+  "windowHours": 36,
+  "brief": {
+    "headline": "Preset hooks and skills can cap frontier models, trim them",
+    "summary": "Microsoft's FreeHand strips its own agent harness to one bash tool, a 200-word prompt, and a context the model manages itself. The authors argue preset workflows help weak models but hold frontier ones back. Tonight, trim one of your own skills or hooks toward that shape and see if the agent does better with less scaffolding, not more.\n\nFor runs you don't watch, pair FileTomb (woodfishhhh/obituary) in front of agent deletes, a 7-day restorable trash, with Aenvo/MuseLink's approval-and-Git-evidence flow for dispatching tasks to local agents. That is close to your actual loop: the agent acts, evidence waits for your morning review. Separately, a judge-bias paper matters if you score PRs with an LLM: rewrite your judge prompts in flat literal language, since metaphor, sarcasm, or hyperbole measurably push scores harsher.",
+    "bullets": [
+      "Trim one skill or hook toward FreeHand's one-bash-tool, 200-word-prompt design (microsoft/FreeHand)",
+      "Put woodfishhhh/obituary (FileTomb) in front of agent deletes, it restores anything for 7 days",
+      "Route overnight tasks through Aenvo/MuseLink's approval and Git-evidence review before you merge",
+      "Rewrite LLM-judge and PR-review prompts in flat literal language, figurative wording skews scores harsher",
+      "Benchmark microsoft/TokenEconomizer or INK-Q/agy-fast on one recurring task to measure the token-cost cut",
+      "Offload narrow checks, like command verification, to a local tiny model, see arxhr007/lxask, 1GB RAM, no GPU"
+    ],
+    "signals": [
+      {
+        "label": "Harness minimalism",
+        "direction": "up",
+        "note": "FreeHand's one-tool, 200-word-prompt design argues against the hooks-and-skills buildup pattern you run now"
+      },
+      {
+        "label": "Agent cost tooling",
+        "direction": "up",
+        "note": "TokenEconomizer, agy-fast, and lxask all shipped this cycle, each targeting agent token spend from a different angle"
+      },
+      {
+        "label": "Remote and phone control of agents",
+        "direction": "up",
+        "note": "freefall, OpenCode's GUI plugins, phonebox, and infinitary-apps all ship phone or remote-server control this cycle"
+      },
+      {
+        "label": "Failure transparency",
+        "direction": "down",
+        "note": "every item this cycle is a launch; none report a failed unattended run, despite that being the highest-value report type"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "gh-1497050842",
+      "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-12-15T00:03:35Z",
+      "tldr": "Freefall is an open-source voice-and-screen agent for macOS, built as an alternative to OpenAI Skydive.",
+      "whyItMatters": "You can control a coding agent by voice, away from the keyboard. It works with any model, not just one vendor.",
+      "category": "technique",
+      "tags": [
+        "voice-control",
+        "macos",
+        "agents"
+      ],
+      "entities": [
+        "walidboulanouar",
+        "OpenAI"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Install freefall on macOS and voice-drive one agent task tonight.",
+      "score": 38035
+    },
+    {
+      "id": "gh-1461163610",
+      "title": "microsoft/FreeHand — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for ",
+      "url": "https://github.com/microsoft/FreeHand",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-17T09:07:41Z",
+      "tldr": "FreeHand strips Microsoft's agent harness to one bash tool, a 200-word prompt, and a cost/context/time meter.",
+      "whyItMatters": "Preset workflows can cap frontier models. Trim your own hooks and skills toward this minimal design this week.",
+      "category": "technique",
+      "tags": [
+        "agent-harness",
+        "prompt-design",
+        "claude-code"
+      ],
+      "entities": [
+        "Microsoft"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Trim one of your own hooks or skills toward FreeHand's minimal one-tool, 200-word-prompt design.",
+      "score": 14013
+    },
+    {
+      "id": "gh-1469638984",
+      "title": "Aenvo/MuseLink — MuseLink extends what Muse can do on your own computers: dispatch tasks to local coding agents with approval and Git-evidence review, run sandboxed commands, and manage multiple devices — through Muse's official connector, ",
+      "url": "https://github.com/Aenvo/MuseLink",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-24T04:17:14Z",
+      "tldr": "MuseLink dispatches tasks from Muse to your local coding agents, with approval gates and Git-evidence review.",
+      "whyItMatters": "You trigger a remote task, then review the Git evidence before you approve it. This matches the workflow you want: describe work, then review a finished PR.",
+      "category": "technique",
+      "tags": [
+        "remote-control",
+        "approval-gate",
+        "git-review"
+      ],
+      "entities": [
+        "Aenvo",
+        "Muse"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Install Aenvo/MuseLink's connector and route one overnight task through its approval and Git-evidence review flow.",
+      "score": 895
+    },
+    {
+      "id": "gh-1432652736",
+      "title": "arxhr007/lxask — Offline Linux command assistant: a 1.5B model on your machine (About 1 GB disk, 1 GB RAM, no GPU, ~2 s per answer) that checks every command against the man pages and tldr. No cloud, no API key. Rust + llama.cpp. Optional o",
+      "url": "https://github.com/arxhr007/lxask",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-24T22:40:34Z",
+      "tldr": "lxask runs a 1.5B offline command assistant on your machine, needs no GPU and 1GB RAM, and checks commands against man pages and tldr.",
+      "whyItMatters": "A tiny local model can handle a narrow verification task offline. Route similar narrow checks to a local model instead of a cloud call.",
+      "category": "technique",
+      "tags": [
+        "local-llm",
+        "offline",
+        "cli",
+        "llama.cpp"
+      ],
+      "entities": [
+        "arxhr007"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone arxhr007/lxask and run it locally with llama.cpp to test offline command verification.",
+      "score": 362
+    },
+    {
+      "id": "gh-1453463323",
+      "title": "woodfishhhh/obituary — FileTomb (文件墓碑, formerly Obituary) — the trash bin & lifespan guard for AI coding agents. Files AI agents leave behind expire on their own; anything they delete stays restorable for 7 days.",
+      "url": "https://github.com/woodfishhhh/obituary",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-11T03:11:20Z",
+      "tldr": "FileTomb gives AI coding agents a trash bin that keeps deleted files restorable for seven days.",
+      "whyItMatters": "An agent that deletes files overnight becomes reversible, not risky. You can let a long unattended run finish without watching every delete.",
+      "category": "technique",
+      "tags": [
+        "safety",
+        "coding-agents",
+        "file-recovery"
+      ],
+      "entities": [
+        "woodfishhhh"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone woodfishhhh/obituary (FileTomb) and route your agent's file deletions through it before your next overnight run.",
+      "score": 168
+    },
+    {
+      "id": "rss-opencode-releases-oopencodereleasestagv266",
+      "title": "v2.6.6",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+      "source": "OpenCode releases",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-20T07:28:46.000Z",
+      "tldr": "OpenCode v2.6.6 adds GUI plugins on OpenCode Web and remote servers, isolated per server, plus a refined sidebar and infinite scroll in the Media panel.",
+      "whyItMatters": "You can now drive a remote OpenCode session through a full GUI plugin instead of a bare terminal, a step toward controlling agents away from your desk.",
+      "category": "tooling",
+      "tags": [
+        "opencode",
+        "remote",
+        "gui-plugins"
+      ],
+      "entities": [
+        "OpenCode"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Update OpenCode to v2.6.6 and test a GUI plugin against a remote server."
+    },
+    {
+      "id": "gh-1449548089",
+      "title": "ersinkoc/phonebox — Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 lang",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-07T16:45:16Z",
+      "tldr": "phonebox turns an old Android phone into a desk panel showing PC stats and AI coding agent quotas and sessions.",
+      "whyItMatters": "You get a dedicated, local screen for agent quota and session status. It needs no root, no account, and no cloud.",
+      "category": "technique",
+      "tags": [
+        "monitoring",
+        "mobile",
+        "agent-quota"
+      ],
+      "entities": [
+        "ersinkoc"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Install phonebox on a spare Android phone and add the AI coding session widget to watch Claude Code quota.",
+      "score": 18877
+    },
+    {
+      "id": "gh-1459971684",
+      "title": "erkamyaman/rust-anything — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-16T12:10:36Z",
+      "tldr": "rust-anything rewrites an app into Rust piece by piece, checking each step against the original.",
+      "whyItMatters": "The step-by-step verification pattern is a model for any agent-driven rewrite. Copy it into your own migration prompts to catch drift early.",
+      "category": "technique",
+      "tags": [
+        "migration",
+        "verification",
+        "rust"
+      ],
+      "entities": [
+        "erkamyaman"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Before your next language migration, read rust-anything's step-verification loop and copy the pattern into your prompts.",
+      "score": 17836
+    },
+    {
+      "id": "gh-1416442720",
+      "title": "microsoft/TokenEconomizer — Experience-Driven Black-Box Cost Control for Coding Agents",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-13T04:16:50Z",
+      "tldr": "Microsoft's TokenEconomizer is a black-box, experience-driven cost-control framework for coding agents.",
+      "whyItMatters": "It targets cutting your per-task agent spend without changing which model you call. The repo is open and named, so you can test it directly.",
+      "category": "technique",
+      "tags": [
+        "cost-control",
+        "coding-agents"
+      ],
+      "entities": [
+        "Microsoft"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Clone microsoft/TokenEconomizer and run it against one recurring agent task to measure the token-cost cut.",
+      "score": 9570
+    },
+    {
+      "id": "gh-1463683138",
+      "title": "INK-Q/agy-fast — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-19T04:58:46Z",
+      "tldr": "agy-fast is a plugin for Google Antigravity that cuts LLM turns 34%, token quota 31%, and upload traffic 40%, without changing the UI or diffs.",
+      "whyItMatters": "This is a concrete cost cut for agent token spend. The same cache-and-trim pattern is worth copying into your own harness.",
+      "category": "technique",
+      "tags": [
+        "mcp",
+        "cost",
+        "token-usage",
+        "plugin"
+      ],
+      "entities": [
+        "Google Antigravity",
+        "INK-Q"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Install INK-Q/agy-fast in Google Antigravity and compare your token quota before and after.",
+      "score": 6118
+    },
+    {
+      "id": "gh-1464393445",
+      "title": "infinitary-labs/infinitary-apps — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-19T16:28:22Z",
+      "tldr": "Infinitary Apps ships an open-source AI agent studio with an iPhone and iPad companion app.",
+      "whyItMatters": "You get a phone app to check and steer agent runs away from your desk. This moves you closer to reviewing finished work in the morning.",
+      "category": "technique",
+      "tags": [
+        "remote-control",
+        "mobile",
+        "agents"
+      ],
+      "entities": [
+        "infinitary-labs"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Install infinitary-apps on your desktop and pair the iPhone or iPad companion app to check runs remotely.",
+      "score": 1756
+    },
+    {
+      "id": "arxiv-2612.29571",
+      "title": "LLMs Judge You Harshly When You Speak Figuratively",
+      "url": "https://arxiv.org/abs/2612.29571",
+      "source": "arXiv cs.CL",
+      "sourceKind": "paper",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "tldr": "Nine LLM judges across six model families score the same moral scenario harsher when the question is phrased as metaphor, hyperbole, simile, or sarcasm.",
+      "whyItMatters": "If you use an LLM judge to verify agent output or score a PR, figurative wording in your prompt skews the result toward a harsher score.",
+      "category": "research",
+      "tags": [
+        "llm-judge",
+        "prompt-design",
+        "evaluation",
+        "bias"
+      ],
+      "entities": [],
+      "models": [
+        "GPT-5.6 Sol"
+      ],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Rewrite your LLM-judge and review prompts in plain literal language, and remove metaphors or sarcasm."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "c1",
+      "title": "Controlling agents away from the desk",
+      "summary": "Voice, remote GUI, and phone-panel options for steering or watching agents without sitting at the keyboard.",
+      "itemIds": [
+        "gh-1497050842",
+        "rss-opencode-releases-oopencodereleasestagv266",
+        "gh-1449548089",
+        "gh-1464393445"
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Cutting per-task token spend",
+      "summary": "Three separate tools attack agent cost from different layers: a cost-control framework, an MCP-level cache, and offloading narrow checks to a tiny local model.",
+      "itemIds": [
+        "gh-1416442720",
+        "gh-1463683138",
+        "gh-1432652736"
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Safety nets for unattended runs",
+      "summary": "A reversible-delete trash and an approval-plus-Git-evidence gate make it safer to let an agent run all night unwatched.",
+      "itemIds": [
+        "gh-1453463323",
+        "gh-1469638984"
+      ]
+    }
+  ],
+  "cost": {
+    "inputTokens": 16,
+    "outputTokens": 33104,
+    "usd": 0.5947,
+    "model": "claude-sonnet-5",
+    "calls": 5,
+    "billing": "subscription"
+  },
+  "contentVersion": 1
+}
