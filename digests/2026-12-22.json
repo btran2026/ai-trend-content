@@ -1,0 +1,621 @@
+{
+  "id": "2026-12-22",
+  "kind": "scheduled",
+  "generatedAt": "2026-12-22T21:55:50.206Z",
+  "triggeredBy": "local",
+  "query": null,
+  "windowHours": 36,
+  "brief": {
+    "headline": "Install Pi so a refusal doesn't stall your overnight agent run",
+    "summary": "Three changes affect tonight's runs. The Pi plugin for Claude Code and OpenCode detects a refusal and switches model or provider, so a stuck session keeps going instead of waiting for you. Microsoft's FreeHand strips the harness down to one bash tool and a 200-word prompt, and lets the model manage its own context — a direct test of whether your subagent setup earns its complexity. Claude Sonnet 5.6 and Opus 5.6 launched at the old price with double the usage limit through the holidays, and Opus 5.6 now ranks first on Artificial Analysis at under half the cost per task of Fable 5.2. Move your sessions over, and send review or verification subagent calls to Opus 5.6 for that cost drop.\n\nFour separate projects now put a coding agent in your pocket: dsh-go runs Claude Code, Codex and Antigravity on a phone and can remote-control your computer, Freefall gives voice and screen control on macOS, agentes-chat puts agents in Slack-style channels with phone clients, and infinitary-apps pairs an iPhone companion to its agent studio. Pick one and test it on a low-stakes run before you trust it overnight. Two warnings need action first: about 4,000 skills on skills.sh were found delivering a Windows infostealer, so audit anything you installed from that registry, and structured output from models newer than Claude 5.5 may never reliably match your schema, so wrap a validation-and-retry layer around any subagent handoff that depends on it.",
+    "bullets": [
+      "Install the Pi plugin in Claude Code or OpenCode so a refusal switches model instead of stalling the run",
+      "Clone microsoft/FreeHand and compare its single-bash-tool, 200-word-prompt loop against your subagent setup",
+      "Move sessions to Claude Sonnet 5.6 or Opus 5.6 now — same price, double the usage limit through the holidays",
+      "Route review and verification subagent calls to Opus 5.6 — it ranks first on Artificial Analysis at under half the cost per task of Fable 5.2",
+      "Try dsh-go, Freefall or agentes-chat to start or steer a run from your phone or by voice, away from your desk",
+      "Audit every skill installed from skills.sh — about 4,000 listed skills deliver a Windows infostealer"
+    ],
+    "signals": [
+      {
+        "label": "Unattended-run tooling",
+        "direction": "up",
+        "note": "Pi's refusal-switch, FreeHand's minimal harness, and Muse's verification gates all shipped this cycle to keep agents working without a human in the loop."
+      },
+      {
+        "label": "Cost per agent task",
+        "direction": "down",
+        "note": "Opus 5.6 ranks first on Artificial Analysis at under half Fable 5.2's cost per task, and Claude 5.6 holds its price while doubling the usage limit."
+      },
+      {
+        "label": "Phone and voice control surfaces",
+        "direction": "up",
+        "note": "dsh-go, Freefall, agentes-chat and infinitary-apps all shipped phone or voice control for coding agents in the same cycle."
+      },
+      {
+        "label": "Trust in third-party skills and structured output",
+        "direction": "down",
+        "note": "skills.sh served roughly 4,000 malicious skills with a Windows infostealer, and structured output past Claude 5.5 is reported as unreliable against schema."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "gh-1391814933",
+      "title": "dagoSte/squadra — Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track",
+      "url": "https://github.com/dagoSte/squadra",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-28T04:44:21Z",
+      "tldr": "Squadra coordinates Claude, Codex and Cursor windows over shared tasks, with prechecks, parallel test runs, source-bound proofs and independent review built in.",
+      "whyItMatters": "Matches the describe-work-then-review-a-finished-PR workflow directly, with verification steps already wired in instead of hand-rolled hooks.",
+      "category": "tooling",
+      "tags": [
+        "multi-agent",
+        "verification",
+        "review",
+        "worktrees"
+      ],
+      "entities": [
+        "squadra"
+      ],
+      "models": [
+        "Claude",
+        "Codex",
+        "Cursor"
+      ],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Clone dagoSte/squadra and point its shared-task dashboard at your worktrees to get built-in prechecks and independent review.",
+      "score": 1052
+    },
+    {
+      "id": "hn-51001491",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-22T03:39:25Z",
+      "tldr": "Pi is a Claude Code and OpenCode plugin that automatically switches provider or model when it hits a refusal.",
+      "whyItMatters": "Cuts manual babysitting of runs stopped by refusals, which directly helps overnight unattended sessions finish.",
+      "category": "technique",
+      "tags": [
+        "refusals",
+        "plugin",
+        "unattended",
+        "routing"
+      ],
+      "entities": [
+        "Pi",
+        "OpenCode"
+      ],
+      "models": [],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Install the Pi plugin in Claude Code or OpenCode so it auto-switches on refusal instead of you restarting the run.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
+      "score": 135
+    },
+    {
+      "id": "rss-simon-willison-isonnet2026Dec21claude56",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Simon Willison",
+      "sourceKind": "news",
+      "publishedAt": "2026-12-21T23:47:39.000Z",
+      "tldr": "Claude Sonnet 5.6 and Opus 5.6 ship at the same price as their predecessors with a 2x usage limit and a free quota reset for subscribers over the holidays.",
+      "whyItMatters": "Same price plus double usage limits means more unattended agent runs for the same subscription cost, at least through the holiday window.",
+      "category": "closed-models",
+      "tags": [
+        "claude",
+        "pricing",
+        "usage-limits"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "models": [
+        "Claude Sonnet 5.6",
+        "Claude Opus 5.6"
+      ],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Switch your Claude Code sessions to Sonnet 5.6/Opus 5.6 now and use the doubled holiday quota for longer unattended runs."
+    },
+    {
+      "id": "hn-50992330",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-21T15:50:02Z",
+      "tldr": "About 4,000 malicious agent skills on the skills.sh registry were found delivering a Windows infostealer.",
+      "whyItMatters": "You pull skills into Claude Code from third-party registries; an unvetted skill can run as code on your machine, not just as a prompt.",
+      "category": "tooling",
+      "tags": [
+        "supply-chain",
+        "skills",
+        "security",
+        "malware"
+      ],
+      "entities": [
+        "skills.sh"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": true,
+      "tryThis": "Audit every installed Claude Code skill and drop any unvetted ones pulled from skills.sh.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50992330",
+      "score": 331
+    },
+    {
+      "id": "gh-1432967563",
+      "title": "ccch1mneyyy/dsh-Go — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-25T08:09:52Z",
+      "tldr": "dsh-go packs Claude Code, Codex and Antigravity agents into a phone app so you can run them locally or remote-control your computer from your pocket.",
+      "whyItMatters": "Lets you kick off or steer an overnight agent run from your phone instead of sitting at your desk.",
+      "category": "tooling",
+      "tags": [
+        "phone-control",
+        "remote",
+        "harness",
+        "mobile"
+      ],
+      "entities": [
+        "dsh-go"
+      ],
+      "models": [
+        "Claude Code",
+        "Codex",
+        "Antigravity"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone ccch1mneyyy/dsh-Go and install the app to drive a Claude Code session remotely from your phone.",
+      "score": 70316
+    },
+    {
+      "id": "gh-1497050842",
+      "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-12-15T00:03:35Z",
+      "tldr": "Freefall releases an open-source voice and screen agent for macOS that works with any model.",
+      "whyItMatters": "You can control a coding agent by voice from your Mac, without a vendor lock to one model.",
+      "category": "tooling",
+      "tags": [
+        "voice-control",
+        "macos",
+        "remote-control",
+        "open-source"
+      ],
+      "entities": [
+        "Freefall",
+        "OpenAI"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone walidboulanouar/freefall and connect it to your current agent model to drive runs by voice.",
+      "score": 40095
+    },
+    {
+      "id": "gh-1461163610",
+      "title": "microsoft/FreeHand — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for ",
+      "url": "https://github.com/microsoft/FreeHand",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-17T09:07:41Z",
+      "tldr": "Microsoft's FreeHand strips agent harnesses down to one bash tool, a ~200-word prompt, and a meter for context, cost, and time, leaving the rest to the model.",
+      "whyItMatters": "A minimal harness lets a frontier model self-manage context instead of fighting a preset workflow, the same bet he's making with subagents and skills.",
+      "category": "tooling",
+      "tags": [
+        "agent-harness",
+        "minimal-prompt",
+        "open-source"
+      ],
+      "entities": [
+        "Microsoft",
+        "FreeHand"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone microsoft/FreeHand and compare its single-bash-tool loop against your current Claude Code subagent setup.",
+      "score": 14196
+    },
+    {
+      "id": "gh-1450794567",
+      "title": "agentes-chat/agentes-chat — Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, rou",
+      "url": "https://github.com/agentes-chat/agentes-chat",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-09T00:50:28Z",
+      "tldr": "Agentes-chat is an open-source, self-hosted Slack-style app where you and your coding agents share channels and DMs, with phone and desktop clients.",
+      "whyItMatters": "Gives you a chat surface to nudge or review agents from your phone instead of staying tied to a terminal.",
+      "category": "tooling",
+      "tags": [
+        "chat-bridge",
+        "remote-control",
+        "self-hosted",
+        "mobile"
+      ],
+      "entities": [
+        "agentes-chat"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone agentes-chat and run it with docker compose to try agent DMs from your phone.",
+      "score": 2440
+    },
+    {
+      "id": "gh-1387088139",
+      "title": "flyhero/antumi — 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+      "url": "https://github.com/flyhero/antumi",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-09-25T08:18:28Z",
+      "tldr": "Antumi is a multi-agent workbench that shows your Claude Code/Codex/Cursor quota, keeps tasks running when one account runs out, and lets agents delegate work to each other in parallel.",
+      "whyItMatters": "Targets the two things that stop an overnight run cold: hitting a quota wall and needing a human to split up tasks.",
+      "category": "tooling",
+      "tags": [
+        "quota",
+        "multi-agent",
+        "parallel",
+        "delegation"
+      ],
+      "entities": [
+        "antumi"
+      ],
+      "models": [
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Set up Antumi to pool quota across accounts and let agents delegate parallel tasks unattended.",
+      "score": 1375
+    },
+    {
+      "id": "gh-1454095622",
+      "title": "Chisiki1/muse-agent-operations-kit — An adoption kit for operating a personal AI agent (Muse) over time: a self-improvement loop, verification discipline, and lifecycle management for operating mechanisms, enforced by mechanical gates — wit",
+      "url": "https://github.com/Chisiki1/muse-agent-operations-kit",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-11T14:37:11Z",
+      "tldr": "Muse-agent-operations-kit gives scripts that enforce verification gates on a long-running AI agent.",
+      "whyItMatters": "You can adopt these gates so your agent proves its work before you review a PR. The kit includes reference scripts, not just a spec.",
+      "category": "technique",
+      "tags": [
+        "verification",
+        "hooks",
+        "agent-ops",
+        "self-improvement"
+      ],
+      "entities": [
+        "Muse"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone Chisiki1/muse-agent-operations-kit and adapt its verification gates into your agent hooks.",
+      "score": 459
+    },
+    {
+      "id": "gh-1432652736",
+      "title": "arxhr007/lxask — Offline Linux command assistant: a 1.5B model on your machine (About 1 GB disk, 1 GB RAM, no GPU, ~2 s per answer) that checks every command against the man pages and tldr. No cloud, no API key. Rust + llama.cpp. Optional o",
+      "url": "https://github.com/arxhr007/lxask",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-24T22:40:34Z",
+      "tldr": "lxask runs a 1.5B offline command-line assistant on about 1GB of RAM with no GPU, checking commands against man pages and tldr before you run them.",
+      "whyItMatters": "It is a concrete example of routing a cheap, well-defined task to a tiny local model instead of an API call, with real hardware numbers attached.",
+      "category": "open-models",
+      "tags": [
+        "local-model",
+        "llama.cpp",
+        "offline",
+        "cost-saving"
+      ],
+      "entities": [
+        "arxhr007"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone arxhr007/lxask and run it locally via llama.cpp for offline command checks.",
+      "score": 390
+    },
+    {
+      "id": "gh-1453463323",
+      "title": "woodfishhhh/obituary — FileTomb (文件墓碑, formerly Obituary) — the trash bin & lifespan guard for AI coding agents. Files AI agents leave behind expire on their own; anything they delete stays restorable for 7 days.",
+      "url": "https://github.com/woodfishhhh/obituary",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-11T03:11:20Z",
+      "tldr": "FileTomb adds a trash bin to AI coding agents and keeps deleted files restorable for 7 days.",
+      "whyItMatters": "This gives a safety net for unattended agent runs. You can recover files an agent deletes by mistake.",
+      "category": "tooling",
+      "tags": [
+        "safety-net",
+        "unattended-agents",
+        "file-recovery",
+        "tooling"
+      ],
+      "entities": [
+        "FileTomb"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone woodfishhhh/obituary and run it beside your agent to recover deleted files.",
+      "score": 169
+    },
+    {
+      "id": "rss-opencode-releases-oopencodereleasestagv267",
+      "title": "v2.6.7",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+      "source": "OpenCode releases",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-22T10:06:34.000Z",
+      "tldr": "OpenCode v2.6.7 adds Persistent mode to more models, session export to Markdown/JSON, and inline HTML previews.",
+      "whyItMatters": "Persistent mode keeps an agent working until it reaches a verified result, which is exactly the unattended-run behavior he is optimizing for.",
+      "category": "tooling",
+      "tags": [
+        "opencode",
+        "unattended-agents",
+        "persistent-mode"
+      ],
+      "entities": [
+        "OpenCode"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Update OpenCode and enable Persistent mode on a Responses API model for your next overnight task."
+    },
+    {
+      "id": "rss-simon-willison-6Dec21artificialanalysis",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "source": "Simon Willison",
+      "sourceKind": "news",
+      "publishedAt": "2026-12-21T23:59:32.000Z",
+      "tldr": "Claude Opus 5.6 takes the #1 spot on Artificial Analysis's Intelligence Index at less than half the cost per task of Fable 5.2.",
+      "whyItMatters": "A top-ranked model at half the cost per task is a concrete switch for expensive subagent or verification steps, not just a leaderboard bump.",
+      "category": "closed-models",
+      "tags": [
+        "claude",
+        "pricing",
+        "cost-per-task"
+      ],
+      "entities": [
+        "Anthropic",
+        "Artificial Analysis"
+      ],
+      "models": [
+        "Claude Opus 5.6",
+        "Fable 5.2"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Route your highest-stakes subagent calls, like final review or verification, to Opus 5.6 and compare cost-per-task against your current model."
+    },
+    {
+      "id": "hn-51000342",
+      "title": "With models later than Claude 5.5, structured outputs might never match schema",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-22T01:24:01Z",
+      "tldr": "Developers report that structured outputs from models newer than Claude 5.5 may never reliably match the requested schema.",
+      "whyItMatters": "Any pipeline step that gates on structured output, such as subagent handoffs or verification, needs a validation or retry layer instead of blind trust in schema conformance.",
+      "category": "technique",
+      "tags": [
+        "structured-outputs",
+        "schema-validation",
+        "reliability"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "models": [
+        "Claude"
+      ],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": true,
+      "tryThis": "Add explicit schema validation with a retry or repair step around structured-output calls before trusting them unattended.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51000342",
+      "score": 66
+    },
+    {
+      "id": "gh-1432883796",
+      "title": "ZiChuanLan/agent-purge — One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
+      "url": "https://github.com/ZiChuanLan/agent-purge",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-25T06:06:02Z",
+      "tldr": "Agent-purge replaces or injects one persona's system prompt across Codex, Claude, OpenCode, Grok and more from a local web console.",
+      "whyItMatters": "Gives one place to keep subagent instructions consistent instead of editing prompt files per tool.",
+      "category": "tooling",
+      "tags": [
+        "system-prompt",
+        "multi-agent",
+        "config"
+      ],
+      "entities": [
+        "agent-purge"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Run agent-purge's local console to push one system prompt to every CLI agent you use.",
+      "score": 2779
+    },
+    {
+      "id": "gh-1464393445",
+      "title": "infinitary-labs/infinitary-apps — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-19T16:28:22Z",
+      "tldr": "Infinitary-apps releases an open-source AI agent studio with an iPhone and iPad companion app.",
+      "whyItMatters": "You can check on or steer agent runs from your phone, away from your desk.",
+      "category": "tooling",
+      "tags": [
+        "remote-control",
+        "mobile",
+        "multi-agent"
+      ],
+      "entities": [
+        "Infinitary Labs"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Install infinitary-labs/infinitary-apps and pair the iPhone app to monitor agent runs remotely.",
+      "score": 1813
+    },
+    {
+      "id": "gh-1501192033",
+      "title": "ftooling/fcode — Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+      "url": "https://github.com/ftooling/fcode",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-12-17T20:32:54Z",
+      "tldr": "fcode is a new native Rust coding-agent harness with a CLI, TUI, Tauri desktop app, MCP/ACP support, and a built-in /swarm command.",
+      "whyItMatters": "It gives you a lighter alternative harness to test for multi-agent runs instead of hand-rolling orchestration around Claude Code.",
+      "category": "tooling",
+      "tags": [
+        "coding-agent",
+        "harness",
+        "rust",
+        "swarm"
+      ],
+      "entities": [
+        "ftooling"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Clone ftooling/fcode and run its /swarm command on a small test repo.",
+      "score": 348
+    },
+    {
+      "id": "rss-opencode-releases-asestagclirsv010preview8",
+      "title": "opencode-native 0.1.0-preview.8",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.8",
+      "source": "OpenCode releases",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-22T13:31:20.000Z",
+      "tldr": "opencode-native preview.8, a Rust terminal client for OpenCode, adds an inline viewer for Code Mode scripts running inside subagents.",
+      "whyItMatters": "Lets you watch what a subagent is actually executing mid-run instead of digging through logs afterward, if you run OpenCode alongside Claude Code.",
+      "category": "tooling",
+      "tags": [
+        "opencode",
+        "subagents",
+        "observability",
+        "terminal"
+      ],
+      "entities": [
+        "OpenCode",
+        "opencode-native"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Download opencode-native 0.1.0-preview.8 on Linux x64 and check the inline subagent script viewer during a run."
+    },
+    {
+      "id": "rss-opencode-releases-asestagclirsv010preview7",
+      "title": "opencode-native 0.1.0-preview.7",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7",
+      "source": "OpenCode releases",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-21T22:27:34.000Z",
+      "tldr": "OpenCode shipped a Rust-based terminal client preview, opencode-native 0.1.0-preview.7, with a quieter transcript and a live activity indicator.",
+      "whyItMatters": "A faster native client for the same OpenCode server is a low-risk way to try a different terminal UX for long agent sessions.",
+      "category": "tooling",
+      "tags": [
+        "opencode",
+        "terminal",
+        "rust",
+        "preview"
+      ],
+      "entities": [
+        "OpenCode"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Install opencode-native preview.7 and run one session against your existing OpenCode server before switching daily."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "c1",
+      "title": "Claude 5.6 launches at the old price, doubled quota, top rank",
+      "summary": "Sonnet and Opus 5.6 keep prior pricing with 2x usage limits through the holidays, and Opus 5.6 takes the top Artificial Analysis Intelligence Index spot at under half the cost per task of Fable 5.2.",
+      "itemIds": [
+        "rss-simon-willison-isonnet2026Dec21claude56",
+        "rss-simon-willison-6Dec21artificialanalysis"
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Phone and voice control for coding agents",
+      "summary": "Four independent projects shipped ways to run or steer a coding agent away from your desk: a phone app, a macOS voice agent, a Slack-style chat with agents, and an iPhone/iPad companion app.",
+      "itemIds": [
+        "gh-1432967563",
+        "gh-1497050842",
+        "gh-1450794567",
+        "gh-1464393445"
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "OpenCode's release line keeps adding unattended-run features",
+      "summary": "Three consecutive OpenCode releases add Persistent mode for more models, an inline subagent script viewer, and a quieter native terminal client for long sessions.",
+      "itemIds": [
+        "rss-opencode-releases-oopencodereleasestagv267",
+        "rss-opencode-releases-asestagclirsv010preview8",
+        "rss-opencode-releases-asestagclirsv010preview7"
+      ]
+    }
+  ],
+  "cost": {
+    "inputTokens": 18,
+    "outputTokens": 43435,
+    "usd": 0.8791,
+    "model": "claude-sonnet-5",
+    "calls": 6,
+    "billing": "subscription"
+  },
+  "contentVersion": 1
+}
