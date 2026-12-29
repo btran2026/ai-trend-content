@@ -1,7 +1,7 @@
 {
   "lane": "ai",
-  "generatedAt": "2026-12-24T09:40:12.451Z",
-  "contentVersion": 97,
+  "generatedAt": "2026-12-29T17:37:27.148Z",
+  "contentVersion": 98,
   "stories": [
     {
       "id": "ai-tutorial-software-factory-seven-agents",
@@ -123,7 +123,321 @@
           "Record per-task runtime and token cost so expensive stages can be redesigned"
         ]
       },
-      "updatedAt": "2026-12-24T09:40:12.451Z"
+      "updatedAt": "2026-12-29T17:37:27.148Z"
+    },
+    {
+      "id": "ai-4079601c7c",
+      "slug": "google-says-an-attacker-copied-code-for-two-gemini-4-models",
+      "lane": "ai",
+      "title": "Google says an attacker copied code for two Gemini 4 models",
+      "summary": "Google reported that an attacker copied source code linked to two Gemini 4 models, internally named Hydrogen and Carbon. The report surfaced via a blog post shared on Hacker News. The scope of the breach and the attacker's identity are not yet known from the available details.",
+      "whyItMatters": "A code leak at a top AI lab raises questions about security around frontier model development.",
+      "whatToWatch": [
+        "An official Google statement with more detail",
+        "Security researcher analysis of the exposure"
+      ],
+      "questions": [
+        "How much code did the attacker obtain?",
+        "Were model weights involved, or only code?"
+      ],
+      "sources": [
+        {
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-29T14:16:35Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T14:16:35Z",
+      "updatedAt": "2026-12-29T17:37:27.148Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
+      "badge": "Breaking",
+      "trendScore": 55,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-c176134939",
+      "slug": "a-new-video-walks-through-building-a-language-model-from-scratch",
+      "lane": "ai",
+      "title": "A new video walks through building a language model from scratch",
+      "summary": "A video tutorial on building a language model from scratch is circulating on Hacker News. It appears to target developers who want to understand LLM internals, not just use existing APIs. The listing gives no further detail on the presenter or the video's depth.",
+      "whyItMatters": "Tutorials like this help engineers understand the mechanics behind the models reshaping the industry.",
+      "whatToWatch": [],
+      "questions": [
+        "Who made the video, and how deep does it go technically?"
+      ],
+      "sources": [
+        {
+          "title": "Building language models from scratch [video]",
+          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-29T16:30:26Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T16:30:26Z",
+      "updatedAt": "2026-12-29T17:37:27.148Z",
+      "imageUrl": "https://static.media.ccc.de/media/congress/2026/3594-02a3e117-54a5-5cb9-9cba-91356447ac05_preview.jpg",
+      "trendScore": 53,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-f343a8a2fb",
+      "slug": "open-source-kanti-tts-model-runs-in-254kb-on-cpu-alone",
+      "lane": "ai",
+      "title": "Open-source Kanti TTS model runs in 254KB on CPU alone",
+      "summary": "A developer released Kanti TTS, a neural text-to-speech model, via Hacker News's Show HN. It is open source, 254KB in size, and runs on CPU without a GPU. It joins a wider push toward small, open models built for constrained devices.",
+      "whyItMatters": "Small, CPU-only speech models expand where AI voice tools can run, from browsers to embedded hardware.",
+      "whatToWatch": [
+        "Community testing of audio quality against larger TTS models",
+        "Adoption in other open-source projects"
+      ],
+      "questions": [
+        "How does its audio quality compare with larger TTS systems?"
+      ],
+      "sources": [
+        {
+          "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+          "url": "https://kantiai.com/",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-29T14:34:56Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T14:34:56Z",
+      "updatedAt": "2026-12-29T17:37:27.148Z",
+      "imageUrl": "https://kantiai.com/og-image.png",
+      "badge": "Open Source",
+      "trendScore": 47,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-d6cac1181b",
+      "slug": "hacker-news-asks-why-build-a-software-factory",
+      "lane": "ai",
+      "title": "Hacker News asks: why build a 'software factory'?",
+      "summary": "A Hacker News thread asks why companies are building so-called 'software factories,' a term tied to high-volume, AI-assisted code generation. The post poses a question to the community rather than reporting on one specific company or product. No further detail is available beyond the question itself.",
+      "whyItMatters": "The debate reflects a broader industry question: whether AI coding tools change how software gets built, or just how fast it gets built.",
+      "whatToWatch": [],
+      "questions": [
+        "What companies or products prompted this question?",
+        "Does 'software factory' describe a product or an internal process?"
+      ],
+      "sources": [
+        {
+          "title": "Ask HN: Why Build a Software Factory?",
+          "url": "https://news.ycombinator.com/item?id=51103021",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-29T13:01:28Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T13:01:28Z",
+      "updatedAt": "2026-12-29T17:37:27.148Z",
+      "badge": "Discussion",
+      "trendScore": 45,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-1c94844603",
+      "slug": "developer-sentiment-toward-anthropic-drops-as-its-valuation-reportedly",
+      "lane": "ai",
+      "title": "Developer sentiment toward Anthropic drops as its valuation reportedly tops $2 trillion",
+      "summary": "A Latent Space newsletter roundup describes falling developer sentiment toward Anthropic, under the tag '#DeClaude,' even as the company's valuation, referred to as $ANT, reportedly passes $2 trillion. The item reads as a news roundup, not a single reported event. The cause of the sentiment shift is not detailed.",
+      "whyItMatters": "A gap between developer sentiment and market valuation, if real, could point to brewing discontent with a leading AI lab even as investors stay bullish.",
+      "whatToWatch": [
+        "Whether other outlets confirm the valuation figure",
+        "Any Anthropic response to developer complaints"
+      ],
+      "questions": [
+        "What is driving the sentiment drop?",
+        "Is the $2 trillion figure a valuation, a funding round, or something else?"
+      ],
+      "sources": [
+        {
+          "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+          "url": "https://latent.space/p/ainews-declaude/",
+          "publisher": "Latent Space",
+          "publishedAt": "2026-12-29T06:27:20.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T06:27:20.000Z",
+      "updatedAt": "2026-12-29T17:37:27.148Z",
+      "imageUrl": "https://latent.space/og/card/post/ainews-declaude/1fadfe56399a39b72e34489839ea93141474b283d9d61a98d33bd184ebfb0b93.png",
+      "badge": "Analysis",
+      "trendScore": 43,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-555a67047e",
+      "slug": "hacker-news-post-i-am-still-not-convinced",
+      "lane": "ai",
+      "title": "Hacker News post: 'I am still not convinced'",
+      "summary": "A Hacker News 'Tell HN' post titled 'I am still not convinced' is trending. The supplied listing gives no detail on its subject matter. It reads as a personal opinion post rather than a news report.",
+      "whyItMatters": "Its traction suggests unresolved skepticism in the developer community, though the exact subject isn't clear from the title alone.",
+      "whatToWatch": [],
+      "questions": [
+        "What exactly is the author not convinced about?"
+      ],
+      "sources": [
+        {
+          "title": "Tell HN: I am still not convinced",
+          "url": "https://news.ycombinator.com/item?id=51092820",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-28T19:28:44Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-28T19:28:44Z",
+      "updatedAt": "2026-12-29T17:37:27.148Z",
+      "trendScore": 38,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-252875d15a",
+      "slug": "geoffrey-hinton-calls-for-a-ban-on-open-weight-ai-models",
+      "lane": "ai",
+      "title": "Geoffrey Hinton calls for a ban on open-weight AI models",
+      "summary": "Geoffrey Hinton, a prominent AI researcher, has called for open-weight AI models to be banned, according to a report circulating on Hacker News. The report gives no further detail on his specific reasoning or proposed mechanism. It adds to an ongoing debate over whether releasing model weights openly carries unacceptable risk.",
+      "whyItMatters": "A call from a figure of Hinton's stature could sharpen the policy fight between open-weight advocates and safety-focused critics.",
+      "whatToWatch": [
+        "Reaction from open-source AI labs and advocacy groups",
+        "Whether any regulator takes up the proposal"
+      ],
+      "questions": [
+        "What specific risks is Hinton citing?",
+        "Would the ban cover all open weights, or only certain capability levels?"
+      ],
+      "sources": [
+        {
+          "title": "Geoffrey Hinton wants open weights banned",
+          "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-28T16:47:41Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-28T16:47:41Z",
+      "updatedAt": "2026-12-29T17:37:27.148Z",
+      "imageUrl": "https://media.thenextweb.com/2026/12/geoffrey-hinton-collision-jun-2024-8.jpg",
+      "badge": "Regulatory",
+      "trendScore": 36,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-85d71fbcc7",
+      "slug": "op-ed-us-companies-must-defend-open-weight-ai-from-regulatory-capture",
+      "lane": "ai",
+      "title": "Op-ed: US companies must defend open-weight AI from regulatory capture",
+      "summary": "A Fortune opinion piece argues that American companies must protect open-weight AI models from regulatory capture. It was surfaced via Hacker News. The piece represents one side of the wider debate over how open-weight models should be regulated.",
+      "whyItMatters": "The outcome of this debate will help decide whether open-weight models stay widely available or face new restrictions, shaping competition between open and closed AI labs.",
+      "whatToWatch": [
+        "Any US regulatory proposals targeting open-weight models",
+        "Industry coalition responses"
+      ],
+      "questions": [
+        "Who specifically is accused of pursuing regulatory capture?"
+      ],
+      "sources": [
+        {
+          "title": "American companies must protect 'open-weight' AI from regulatory capture",
+          "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-28T23:38:45Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-28T23:38:45Z",
+      "updatedAt": "2026-12-29T17:37:27.148Z",
+      "imageUrl": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305353795-e1797944928882.jpg?resize=1200,600",
+      "badge": "Policy",
+      "trendScore": 35,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-2a48b3e683",
+      "slug": "new-open-source-model-stem-fission-separates-music-into-stems",
+      "lane": "ai",
+      "title": "New open-source model 'Stem Fission' separates music into stems",
+      "summary": "A developer released Stem Fission, a new music source separation model, on GitHub and shared it via Hacker News's Show HN. The tool splits songs into individual stems, such as vocals and instruments. Further technical detail is not available from the listing.",
+      "whyItMatters": "Open-source audio separation tools lower the barrier for musicians and hobbyists to remix and analyze existing recordings.",
+      "whatToWatch": [
+        "Comparisons against existing stem-separation tools",
+        "License terms for commercial use"
+      ],
+      "questions": [
+        "How does it perform against established tools in this space?"
+      ],
+      "sources": [
+        {
+          "title": "Show HN: Stem Fission, a new music source separation model",
+          "url": "https://github.com/facebookresearch/stem-fission",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-28T21:28:47Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-28T21:28:47Z",
+      "updatedAt": "2026-12-29T17:37:27.148Z",
+      "imageUrl": "https://opengraph.githubassets.com/c363debdbf3f66403c377f959b03edbbfc150207bcd6276e70721cf4e1f80d68/facebookresearch/stem-fission",
+      "badge": "Open Source",
+      "trendScore": 33,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-1ade9793ca",
+      "slug": "regulators-say-riders-not-the-ride-caused-six-flags-coaster-brain-inju",
+      "lane": "ai",
+      "title": "Regulators say riders, not the ride, caused Six Flags coaster brain injuries",
+      "summary": "A report shared on Hacker News says regulators attributed brain injuries linked to a Six Flags roller coaster to the riders themselves, not a defect in the ride. The supplied details don't show any connection to AI systems. It is included here only because it appeared in the source list for this lane.",
+      "whyItMatters": "Based on the available details, this story's link to the AI industry isn't clear, so treat it as general interest rather than an AI development.",
+      "whatToWatch": [],
+      "questions": [
+        "Why was this story placed in an AI news lane?",
+        "Which coaster and which regulator are involved?"
+      ],
+      "sources": [
+        {
+          "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+          "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-28T20:39:24Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-28T20:39:24Z",
+      "updatedAt": "2026-12-29T17:37:27.148Z",
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/067cee50-11b7-4f14-9d83-7f99d00ca5b5/CROPPED-X2_at_Six_Flags_Magic_Mountain__13207997173_.jpg?t=1794861540",
+      "trendScore": 33,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-3956104355",
+      "slug": "essay-asks-why-is-everyone-excited-to-be-unemployed",
+      "lane": "ai",
+      "title": "Essay asks: why is everyone excited to be unemployed?",
+      "summary": "An essay shared via Hacker News questions why people seem enthusiastic about AI-driven job loss. It reads as an opinion piece reacting to optimistic talk about AI replacing jobs. The author and original publication are not given in the available details.",
+      "whyItMatters": "It captures a recurring tension in the AI debate: optimism about productivity gains versus anxiety over job loss.",
+      "whatToWatch": [],
+      "questions": [
+        "What specific trend or statement prompted the essay?"
+      ],
+      "sources": [
+        {
+          "title": "Why is everyone excited to be unemployed?",
+          "url": "https://foal.neocities.org/post/llm_programming",
+          "publisher": "Hacker News",
+          "publishedAt": "2026-12-28T18:39:27Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-28T18:39:27Z",
+      "updatedAt": "2026-12-29T17:37:27.148Z",
+      "badge": "Analysis",
+      "trendScore": 30,
+      "confidence": "low"
     }
   ]
 }

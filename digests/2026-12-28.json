@@ -1,0 +1,595 @@
+{
+  "id": "2026-12-28",
+  "kind": "scheduled",
+  "generatedAt": "2026-12-28T21:01:01.087Z",
+  "triggeredBy": "local",
+  "query": null,
+  "windowHours": 36,
+  "brief": {
+    "headline": "Strip your agent harness to one bash tool, test it tonight",
+    "summary": "Two repos bet against scaffolding: microsoft/FreeHand and govijr/Pikachu cut the harness down to one bash tool, a ~200-word prompt, and a context the model manages itself, on the theory that preset workflows help weak models but hold frontier ones back. Pair that with real safety nets before trusting a longer unattended run — woodfishhhh/obituary (FileTomb) keeps anything an agent deletes restorable for seven days, and Chisiki1/muse-agent-operations-kit has mechanical gate scripts you can adapt into a pre-PR verification hook. If your backend is FastAPI, FastMCP now auto-exposes routes as MCP tools, no hand-rolled MCP server needed.\n\nOn spend, route command and man-page lookups to arxhr007/lxask, a 1.5B local model needing no GPU that answers in about 2 seconds, instead of burning Claude Code tokens on them. TokenEconomizer and agy-fast both claim real token cuts (agy-fast: -34% turns, -31% quota, -40% upload on Antigravity) without changing which model does the work. Separately, eight different repos this cycle all build the same thing: a phone or chat bridge to start, approve, or watch an agent run away from your desk. Don't chase all eight — tarobird, dsh-go, and agentes-chat are the most complete, and agentes-chat's approval gate is the closest match to leaving a run going longer unsupervised.",
+    "bullets": [
+      "Clone microsoft/FreeHand, run it on one real task headless, compare unsupervised distance against your current Claude Code config",
+      "Drop woodfishhhh/obituary (FileTomb) into the agent workspace so deletes are restorable for 7 days instead of gone for good",
+      "Pull the gate scripts from Chisiki1/muse-agent-operations-kit and adapt one as a pre-PR verification hook",
+      "Add FastMCP to a FastAPI backend to auto-expose routes as MCP tools for Claude Code, skipping a hand-rolled server",
+      "Route man-page and command lookups to arxhr007/lxask (1.5B model, 1GB RAM, no GPU, ~2s) instead of spending Claude tokens on them",
+      "Pick one remote bridge to trial tonight — tarobird or agentes-chat for approval-gated phone control, dsh-go if you want it packaged as a phone app"
+    ],
+    "signals": [
+      {
+        "label": "Harness design",
+        "direction": "up",
+        "note": "FreeHand and Pikachu both strip scaffolding to a single tool and a short prompt, betting that less preset structure lets frontier models run further unsupervised."
+      },
+      {
+        "label": "Phone/chat control of agents",
+        "direction": "up",
+        "note": "Eight separate repos this cycle (freefall, MuseLink, dsh-go, phonebox, agentes-chat, infinitary-apps, tarobird, Mika) all build the same remote-bridge pattern — fast convergence, heavy redundancy."
+      },
+      {
+        "label": "Token cost control",
+        "direction": "up",
+        "note": "TokenEconomizer and agy-fast both report double-digit token and quota cuts from a wrapper layer, with no change to the underlying model."
+      },
+      {
+        "label": "Unattended-run failure reporting",
+        "direction": "down",
+        "note": "Zero items this cycle carry a real failure report — every entry is a launch, none a postmortem of a long unattended run."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "gh-1497050842",
+      "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-12-15T00:03:35Z",
+      "tldr": "Freefall is an open-source, model-agnostic voice-and-screen control agent for macOS, pitched as a free alternative to OpenAI Skydive.",
+      "whyItMatters": "Lets him direct or check on a running coding agent by voice on his Mac instead of typing, with any model including local ones.",
+      "category": "tooling",
+      "tags": [
+        "voice-control",
+        "macos",
+        "remote-control"
+      ],
+      "entities": [],
+      "models": [],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Clone walidboulanouar/freefall and set it up on macOS to test voice control of a running agent session.",
+      "score": 46212
+    },
+    {
+      "id": "gh-1469638984",
+      "title": "Aenvo/MuseLink — MuseLink extends what Muse can do on your own computers: dispatch tasks to local coding agents with approval and Git-evidence review, run sandboxed commands, and manage multiple devices — through Muse's official connector, ",
+      "url": "https://github.com/Aenvo/MuseLink",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-24T04:17:14Z",
+      "tldr": "MuseLink lets Muse dispatch tasks to local coding agents with approval gates and Git-evidence review, and manage multiple devices remotely.",
+      "whyItMatters": "Matches his target loop closely: trigger agent work from a chat bridge away from the desk and review a Git-backed diff before merging.",
+      "category": "tooling",
+      "tags": [
+        "remote-control",
+        "chat-bridge",
+        "git-review"
+      ],
+      "entities": [
+        "Aenvo",
+        "Muse"
+      ],
+      "models": [],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Clone Aenvo/MuseLink, connect it to Muse, and dispatch a task to a local agent with approval-gated execution.",
+      "score": 985
+    },
+    {
+      "id": "gh-1432652736",
+      "title": "arxhr007/lxask — Offline Linux command assistant: a 1.5B model on your machine (About 1 GB disk, 1 GB RAM, no GPU, ~2 s per answer) that checks every command against the man pages and tldr. No cloud, no API key. Rust + llama.cpp. Optional o",
+      "url": "https://github.com/arxhr007/lxask",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-24T22:40:34Z",
+      "tldr": "lxask is an offline Linux command assistant running a 1.5B model locally in about 1GB RAM and 1GB disk, no GPU, answering in about 2 seconds with no API key.",
+      "whyItMatters": "A concrete, free local model he can route cheap command/man-page lookups to instead of spending Claude Code tokens on them.",
+      "category": "technique",
+      "tags": [
+        "local-model",
+        "cost",
+        "offline",
+        "cli"
+      ],
+      "entities": [
+        "lxask"
+      ],
+      "models": [
+        "1.5B local model"
+      ],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Install lxask (Rust + llama.cpp) on a dev box to offload command/man-page lookups from your paid agent.",
+      "score": 406
+    },
+    {
+      "id": "gh-1453463323",
+      "title": "woodfishhhh/obituary — FileTomb (文件墓碑, formerly Obituary) — the trash bin & lifespan guard for AI coding agents. Files AI agents leave behind expire on their own; anything they delete stays restorable for 7 days.",
+      "url": "https://github.com/woodfishhhh/obituary",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-11T03:11:20Z",
+      "tldr": "FileTomb adds a trash bin and lifespan guard so files an AI coding agent deletes stay restorable for 7 days instead of vanishing immediately.",
+      "whyItMatters": "Removes the risk of an unattended overnight agent run destroying work with no way to recover it.",
+      "category": "tooling",
+      "tags": [
+        "safety",
+        "unattended-agents",
+        "file-recovery"
+      ],
+      "entities": [],
+      "models": [],
+      "importance": 5,
+      "actionability": 5,
+      "hasFailureReport": false,
+      "tryThis": "Clone woodfishhhh/obituary (FileTomb) and point it at the agent's workspace to intercept deletes.",
+      "score": 155
+    },
+    {
+      "id": "gh-1432967563",
+      "title": "ccch1mneyyy/dsh-Go — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-25T08:09:52Z",
+      "tldr": "dsh-go packages DeepSeek Harness, Claude Code, Codex and Antigravity agents into a phone app that runs locally and can remote-control your desktop sessions.",
+      "whyItMatters": "Concrete path to kick off or check an unattended Claude Code run from his phone instead of staying at his desk.",
+      "category": "tooling",
+      "tags": [
+        "phone",
+        "remote-control",
+        "claude-code"
+      ],
+      "entities": [
+        "dsh-go",
+        "DeepSeek Harness",
+        "Claude Code",
+        "Codex",
+        "Antigravity"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Install dsh-go and pair it with a running Claude Code session to drive it remotely from your phone.",
+      "score": 83309
+    },
+    {
+      "id": "gh-1449548089",
+      "title": "ersinkoc/phonebox — Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 lang",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-07T16:45:16Z",
+      "tldr": "Phonebox turns an old Android phone into a USB or Wi-Fi desk panel with widgets for PC stats and AI coding session/quota tracking.",
+      "whyItMatters": "Gives a dedicated always-on display for watching agent session status and quota burn without opening a laptop.",
+      "category": "tooling",
+      "tags": [
+        "monitoring",
+        "mobile-control",
+        "dashboard"
+      ],
+      "entities": [],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone ersinkoc/phonebox, flash an old Android phone, and enable the AI coding session widget.",
+      "score": 20614
+    },
+    {
+      "id": "gh-1461163610",
+      "title": "microsoft/FreeHand — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for ",
+      "url": "https://github.com/microsoft/FreeHand",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-17T09:07:41Z",
+      "tldr": "Microsoft's FreeHand harness strips agent scaffolding down to one bash tool, a ~200-word prompt, and a context/cost/time meter, leaving the rest to the model.",
+      "whyItMatters": "A directly testable alternative scaffolding philosophy for letting a frontier model run longer unattended without preset workflow steps getting in its way.",
+      "category": "agentic",
+      "tags": [
+        "harness",
+        "unattended",
+        "context-management"
+      ],
+      "entities": [
+        "Microsoft"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Try microsoft/FreeHand's single-bash-tool harness on one real task and compare how far it gets unsupervised versus your current setup.",
+      "score": 14987
+    },
+    {
+      "id": "gh-1403115747",
+      "title": "Jakeschincariol/replica-skill — Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+      "url": "https://github.com/Jakeschincariol/replica-skill",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-03T12:07:49Z",
+      "tldr": "A free MIT repo ships eleven Claude skills that reverse-engineer, rebuild, test, and fix any app.",
+      "whyItMatters": "Gives you ready-made skills for an app-cloning and bug-fixing pipeline instead of writing that prompt structure yourself.",
+      "category": "tooling",
+      "tags": [
+        "claude-skills",
+        "reverse-engineering",
+        "mit"
+      ],
+      "entities": [
+        "Claude"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone Jakeschincariol/replica-skill and drop the skills into your Claude Code skills folder.",
+      "score": 13172
+    },
+    {
+      "id": "gh-1432883796",
+      "title": "ZiChuanLan/agent-purge — One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
+      "url": "https://github.com/ZiChuanLan/agent-purge",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-25T06:06:02Z",
+      "tldr": "agent-purge is a local web console that replaces or injects system prompts across Claude, Codex, OpenCode, Grok and five other coding agents from one place.",
+      "whyItMatters": "Lets him keep one tuned persona or prompt structure and push it to every agent harness he tests, instead of maintaining separate configs per tool.",
+      "category": "technique",
+      "tags": [
+        "system-prompt",
+        "multi-agent",
+        "config"
+      ],
+      "entities": [
+        "agent-purge"
+      ],
+      "models": [
+        "Claude",
+        "Codex",
+        "OpenCode",
+        "Grok",
+        "Hermes"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Run agent-purge locally and push your current Claude Code persona to another harness to compare behavior.",
+      "score": 2930
+    },
+    {
+      "id": "gh-1450794567",
+      "title": "agentes-chat/agentes-chat — Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, rou",
+      "url": "https://github.com/agentes-chat/agentes-chat",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-09T00:50:28Z",
+      "tldr": "Agentes Chat is an open-source, self-hosted Slack-style app where Claude and other coding agents work alongside you in channels and DMs.",
+      "whyItMatters": "Gives agents their own computer, browser, memory and an approval flow inside a chat UI, with web, desktop and phone clients. That approval gate lets him leave runs unattended longer while still blocking risky actions.",
+      "category": "tooling",
+      "tags": [
+        "remote-control",
+        "multi-agent",
+        "self-hosted",
+        "phone"
+      ],
+      "entities": [
+        "agentes-chat"
+      ],
+      "models": [
+        "Claude",
+        "Codex",
+        "Gemini",
+        "Grok"
+      ],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone agentes-chat, run docker compose up with Postgres, and wire a Claude agent into a channel to test phone approvals.",
+      "score": 2494
+    },
+    {
+      "id": "gh-1464393445",
+      "title": "infinitary-labs/infinitary-apps — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-19T16:28:22Z",
+      "tldr": "Infinitary ships an open-source desktop AI agent studio with iPhone and iPad companion apps for directing a crew of agents.",
+      "whyItMatters": "Gives a free path to check on and steer running coding agents from a phone instead of staying at the desk.",
+      "category": "tooling",
+      "tags": [
+        "mobile-control",
+        "agent-harness",
+        "remote"
+      ],
+      "entities": [
+        "infinitary-labs"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Clone infinitary-labs/infinitary-apps, run the desktop studio, and pair the iPhone companion app.",
+      "score": 2014
+    },
+    {
+      "id": "gh-1446347272",
+      "title": "cloveric/tarobird — Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Run Claude Code, Codex, Antigravity and other CLI agents on your computer and remote control them from your phone. Free on m",
+      "url": "https://github.com/cloveric/tarobird",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-05T00:22:56Z",
+      "tldr": "Tarobird is a free, self-hosted chat-app-style environment that runs Claude Code, Codex, Antigravity and other CLI agents on your computer and remote-controls them from your phone.",
+      "whyItMatters": "Another concrete, no-cost way to describe work, walk away, and check or steer the agent's progress from his phone.",
+      "category": "tooling",
+      "tags": [
+        "phone",
+        "remote-control",
+        "self-hosted"
+      ],
+      "entities": [
+        "tarobird",
+        "Claude Code",
+        "Codex",
+        "Antigravity"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Install tarobird on macOS, point it at a Claude Code session, and test phone control from the iOS app.",
+      "score": 968
+    },
+    {
+      "id": "gh-1454095622",
+      "title": "Chisiki1/muse-agent-operations-kit — An adoption kit for operating a personal AI agent (Muse) over time: a self-improvement loop, verification discipline, and lifecycle management for operating mechanisms, enforced by mechanical gates — wit",
+      "url": "https://github.com/Chisiki1/muse-agent-operations-kit",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-11T14:37:11Z",
+      "tldr": "The muse-agent-operations-kit gives reference scripts for a self-improvement loop, verification discipline, and lifecycle gates when running a personal agent long-term.",
+      "whyItMatters": "Directly targets the verification and mechanical-gate discipline needed to trust an agent's output without watching it work.",
+      "category": "technique",
+      "tags": [
+        "verification",
+        "lifecycle",
+        "agent-ops"
+      ],
+      "entities": [
+        "Chisiki1",
+        "Muse"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Pull the mechanical-gate scripts from Chisiki1/muse-agent-operations-kit and adapt one as a pre-PR verification hook.",
+      "score": 497
+    },
+    {
+      "id": "hn-51086720",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-28T12:43:26Z",
+      "tldr": "FastAPI now has built-in MCP support via FastMCP, so a FastAPI backend can expose its endpoints as MCP tools directly.",
+      "whyItMatters": "If his app's backend is FastAPI, he can hand Claude Code real MCP tools against it without hand-rolling a separate MCP server.",
+      "category": "technique",
+      "tags": [
+        "mcp",
+        "fastapi",
+        "backend"
+      ],
+      "entities": [
+        "FastAPI",
+        "FastMCP"
+      ],
+      "models": [],
+      "importance": 4,
+      "actionability": 4,
+      "hasFailureReport": false,
+      "tryThis": "Add FastMCP to an existing FastAPI app and check which routes auto-expose as MCP tools for Claude Code.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51086720",
+      "score": 164
+    },
+    {
+      "id": "gh-1438540053",
+      "title": "wangzan101/Mika — An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "url": "https://github.com/wangzan101/Mika",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-29T14:34:07Z",
+      "tldr": "Mika is an on-device Android agent that operates apps and the web to complete tasks for you.",
+      "whyItMatters": "A concrete repo for controlling an agent from your phone instead of a desk-bound session.",
+      "category": "agentic",
+      "tags": [
+        "android",
+        "on-device",
+        "mobile-agent"
+      ],
+      "entities": [
+        "Mika"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Side-load wangzan101/Mika on a spare Android device and test it driving one real app task.",
+      "score": 12271
+    },
+    {
+      "id": "gh-1416442720",
+      "title": "microsoft/TokenEconomizer — Experience-Driven Black-Box Cost Control for Coding Agents",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-10-13T04:16:50Z",
+      "tldr": "Microsoft released TokenEconomizer, an open-source black-box cost control layer for coding agents that learns from run history.",
+      "whyItMatters": "A drop-in way to cut token spend on agent runs without switching which model does the work.",
+      "category": "technique",
+      "tags": [
+        "cost-control",
+        "coding-agents",
+        "microsoft"
+      ],
+      "entities": [
+        "Microsoft"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Clone microsoft/TokenEconomizer and wire it in front of an existing agent harness to measure cost reduction on real runs.",
+      "score": 9768
+    },
+    {
+      "id": "gh-1463683138",
+      "title": "INK-Q/agy-fast — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-19T04:58:46Z",
+      "tldr": "A non-invasive MCP accelerator plugin for Google Antigravity cuts LLM turns 34%, token quota 31%, and upload traffic 40%.",
+      "whyItMatters": "Concrete spend-reduction numbers for agentic coding sessions, if you run Antigravity alongside Claude Code.",
+      "category": "tooling",
+      "tags": [
+        "mcp",
+        "cost",
+        "antigravity"
+      ],
+      "entities": [
+        "Google Antigravity",
+        "INK-Q"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Install agy-fast against your Antigravity CLI/Desktop setup and compare token quota before and after.",
+      "score": 6457
+    },
+    {
+      "id": "gh-1476755175",
+      "title": "govijr/Pikachu — A Frontier harness smaller than a image, built on the principle of LESS WORK FOR THE MODEL.",
+      "url": "https://github.com/govijr/Pikachu",
+      "source": "GitHub",
+      "sourceKind": "repo",
+      "publishedAt": "2026-11-29T15:15:00Z",
+      "tldr": "Pikachu is a minimal C++ agent harness built on the principle of giving the model less preset work to do.",
+      "whyItMatters": "A second, smaller data point on stripped-down harness design you can compare against FreeHand for your own unattended setup.",
+      "category": "agentic",
+      "tags": [
+        "harness",
+        "minimal-scaffolding"
+      ],
+      "entities": [
+        "Pikachu"
+      ],
+      "models": [],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Skim govijr/Pikachu's harness code for scaffolding you can cut from your own agent setup.",
+      "score": 185
+    },
+    {
+      "id": "hn-51079145",
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "source": "Hacker News",
+      "sourceKind": "discussion",
+      "publishedAt": "2026-12-27T22:55:25Z",
+      "tldr": "A writeup optimizes DeepSeek-v4.1-Flash-1214 inference on a single NVIDIA GB10 box.",
+      "whyItMatters": "Direct data point on running a capable open-weight model on one affordable unified-memory machine instead of renting cloud GPUs.",
+      "category": "technique",
+      "tags": [
+        "local-inference",
+        "hardware",
+        "cost"
+      ],
+      "entities": [
+        "NVIDIA"
+      ],
+      "models": [
+        "DeepSeek-v4.1-Flash-1214"
+      ],
+      "importance": 3,
+      "actionability": 3,
+      "hasFailureReport": false,
+      "tryThis": "Read the GB10 optimization notes before pricing out local vs. cloud inference for background subagent work.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51079145",
+      "score": 72
+    }
+  ],
+  "clusters": [
+    {
+      "id": "c1",
+      "title": "Phone and chat bridges to control agents remotely",
+      "summary": "Eight repos this cycle independently build the same thing: a bridge that lets you start, approve, or watch a coding agent from a phone or chat app instead of staying at the desk.",
+      "itemIds": [
+        "gh-1497050842",
+        "gh-1469638984",
+        "gh-1432967563",
+        "gh-1449548089",
+        "gh-1450794567",
+        "gh-1464393445",
+        "gh-1446347272",
+        "gh-1438540053"
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Minimal harness design: less scaffolding for frontier models",
+      "summary": "FreeHand and Pikachu both cut agent harnesses down to one tool and a short prompt, arguing preset workflows help weak models but slow down frontier ones.",
+      "itemIds": [
+        "gh-1461163610",
+        "gh-1476755175"
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Wrapper layers that cut token spend",
+      "summary": "TokenEconomizer and agy-fast both sit in front of an existing agent harness and report real reductions in token and quota use without switching models.",
+      "itemIds": [
+        "gh-1416442720",
+        "gh-1463683138"
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "Cheap local inference for offloaded work",
+      "summary": "lxask runs a 1.5B model offline with no GPU for command lookups, and the GB10 writeup covers optimizing a capable open-weight model on one affordable box.",
+      "itemIds": [
+        "gh-1432652736",
+        "hn-51079145"
+      ]
+    }
+  ],
+  "cost": {
+    "inputTokens": 22,
+    "outputTokens": 32071,
+    "usd": 0.7472,
+    "model": "claude-sonnet-5",
+    "calls": 5,
+    "billing": "subscription"
+  },
+  "contentVersion": 1
+}
