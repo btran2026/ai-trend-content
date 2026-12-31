@@ -1,25 +1,37 @@
 {
   "lane": "crypto",
-  "generatedAt": "2026-12-30T19:49:49.439Z",
-  "contentVersion": 243,
+  "generatedAt": "2026-12-31T14:58:22.530Z",
+  "contentVersion": 244,
   "stories": [
     {
       "id": "crypto-535aae2f05",
       "slug": "ethereum-researcher-claims-ai-method-weakens-crypto-wallet-security",
       "lane": "crypto",
-      "title": "Ethereum Researcher Claims AI Method Weakens Crypto Wallet Security",
-      "summary": "An Ethereum researcher says an AI-assisted method beat the standard attack on two elliptic curves, the math that secures many crypto wallets. The researcher has not released details of the method. Ethereum separately said it will pause attester slashing because of the security concern.",
-      "whyItMatters": "Elliptic curve cryptography secures most crypto wallets and signatures, so a real weakness would threaten fund safety across the network.",
+      "title": "Ethereum researcher claims AI method beat standard attack on two elliptic curves",
+      "summary": "An Ethereum researcher says an AI-assisted method outperformed the standard attack on two elliptic curves. The researcher has not released technical details. The claim comes as Ethereum discusses a move to quantum-resistant signatures, while most wallets still accept the older, vulnerable type.",
+      "whyItMatters": "Elliptic-curve signatures secure almost every crypto wallet. A real break in this math would be a system-wide risk, not a single bug.",
       "whatToWatch": [
-        "Whether the researcher publishes the method or submits it for peer review",
-        "Confirmation and duration of the attester slashing pause",
-        "Independent verification from other cryptographers"
+        "Whether the researcher releases proof or code",
+        "Responses from independent cryptographers",
+        "Progress on Ethereum's quantum-resistant signature plan"
       ],
       "questions": [
-        "Does the claimed method work beyond the two curves tested?",
-        "How long will Ethereum pause attester slashing?"
+        "Is the claimed AI advance reproducible?",
+        "Which two elliptic curves were targeted, and are they used in live wallets today?"
       ],
       "sources": [
+        {
+          "title": "Why faster internet cut the payoff from an Ethereum home node upgrade",
+          "url": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/",
+          "publisher": "CryptoSlate",
+          "publishedAt": "2026-12-31T14:45:42.000Z"
+        },
+        {
+          "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
+          "url": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
+          "publisher": "CryptoSlate",
+          "publishedAt": "2026-12-31T04:50:47.000Z"
+        },
         {
           "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
           "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -31,35 +43,118 @@
           "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
           "publisher": "The Block",
           "publishedAt": "2026-12-30T15:40:48.000Z"
-        },
-        {
-          "title": "Ethereum to pause attester slashing amid AI security concerns",
-          "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-29T20:35:54.000Z"
         }
       ],
-      "sourceCount": 2,
-      "publishedAt": "2026-12-29T20:35:54.000Z",
-      "updatedAt": "2026-12-30T19:49:49.439Z",
+      "sourceCount": 3,
+      "publishedAt": "2026-12-30T15:40:48.000Z",
+      "updatedAt": "2026-12-31T14:58:22.530Z",
       "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3VAPX3HA5BQFN72SC8YN9E/hi-what-is-brain-chip.png",
       "badge": "Security",
-      "trendScore": 79,
-      "confidence": "medium"
+      "trendScore": 87,
+      "confidence": "high"
+    },
+    {
+      "id": "crypto-3b2b7bc66b",
+      "slug": "bittensor-co-founder-pledges-to-repay-users-after-tao-hack",
+      "lane": "crypto",
+      "title": "Bittensor foundation says unapplied fix led to 229,000 TAO theft",
+      "summary": "The Bittensor foundation says developers did not apply a security fix before attackers stole about 229,000 TAO. Reports put the loss near $36-39 million. The project's co-founder has pledged to repay affected users.",
+      "whyItMatters": "The theft points to a gap between known fixes and applied fixes, a basic security failure with a large cost.",
+      "whatToWatch": [
+        "Details of the repayment plan and funding source",
+        "A full technical post-mortem from the foundation",
+        "Whether the fix is now applied network-wide"
+      ],
+      "questions": [
+        "Why was the known fix not applied before the attack?",
+        "How will the foundation fund full repayment?"
+      ],
+      "sources": [
+        {
+          "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-31T14:37:52.000Z"
+        },
+        {
+          "title": "Bittensor co-founder pledges to repay users after $39M hack",
+          "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publisher": "Cointelegraph",
+          "publishedAt": "2026-12-30T18:25:50.000Z"
+        },
+        {
+          "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+          "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+          "publisher": "CoinDesk",
+          "publishedAt": "2026-12-30T13:01:01.000Z"
+        }
+      ],
+      "sourceCount": 3,
+      "publishedAt": "2026-12-30T13:01:01.000Z",
+      "updatedAt": "2026-12-31T14:58:22.530Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2025/07/bittensor-tao-decentralized-ai.jpg",
+      "badge": "Security",
+      "trendScore": 87,
+      "confidence": "high"
+    },
+    {
+      "id": "crypto-2b55910352",
+      "slug": "nsa-urges-urgent-move-off-elliptic-curve-algorithms-as-ai-raises-risk",
+      "lane": "crypto",
+      "title": "NSA urges urgent move off elliptic-curve algorithms as AI raises risk",
+      "summary": "The NSA issued a follow-up notice naming cryptographic algorithms it says are at risk from AI advances. The notice calls for urgent migration to post-quantum alternatives. Other U.S. agencies joined the call.",
+      "whyItMatters": "Elliptic-curve math secures bitcoin and ethereum signatures today. A government warning like this adds pressure on the industry to move faster on quantum-safe upgrades.",
+      "whatToWatch": [
+        "A stated timeline for phase-out of named algorithms",
+        "How major crypto projects respond",
+        "Whether specific wallet or chain standards are named next"
+      ],
+      "questions": [
+        "Does this warning directly cover the signature schemes bitcoin and ethereum use now?",
+        "What is the actual phase-out deadline?"
+      ],
+      "sources": [
+        {
+          "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+          "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-31T07:42:59.000Z"
+        },
+        {
+          "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+          "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+          "publisher": "CoinDesk",
+          "publishedAt": "2026-12-31T07:29:15.000Z"
+        },
+        {
+          "title": "NSA names cryptographic algorithms at risk from AI advances",
+          "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publisher": "Cointelegraph",
+          "publishedAt": "2026-12-30T23:26:58.000Z"
+        }
+      ],
+      "sourceCount": 3,
+      "publishedAt": "2026-12-30T23:26:58.000Z",
+      "updatedAt": "2026-12-31T14:58:22.530Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2175850847-scaled-e1798698464838.jpg",
+      "badge": "Regulatory",
+      "trendScore": 77,
+      "confidence": "high"
     },
     {
       "id": "crypto-d9b56945a7",
       "slug": "new-york-updates-stablecoin-rules-ahead-of-genius-act-rollout",
       "lane": "crypto",
-      "title": "New York Updates Stablecoin Rules Ahead of GENIUS Act Rollout",
-      "summary": "New York's financial regulator revised its stablecoin rules to align with the federal GENIUS Act. Officials say the new regime meets GENIUS Act standards. The updated rules take effect in January.",
-      "whyItMatters": "Stablecoins underpin much of crypto trading and settlement, so New York's move shows how states are adapting to the new federal framework.",
+      "title": "New York aligns stablecoin rules with GENIUS Act ahead of January rollout",
+      "summary": "New York's financial regulator updated its stablecoin rules to match the federal GENIUS Act. The change comes ahead of a rollout set for January. The regulator says the new state regime now meets the federal standard.",
+      "whyItMatters": "New York regulates many major stablecoin issuers. Alignment with federal rules cuts compliance confusion for those firms.",
       "whatToWatch": [
-        "The January rollout of the new rules",
-        "Whether other states align their stablecoin rules the same way"
+        "The January rollout date and any transition rules",
+        "Which issuers must adjust practices first"
       ],
       "questions": [
-        "How will issuers already licensed under New York's old rules transition?"
+        "How will the state regime interact with federal oversight going forward?",
+        "Do any current NY-chartered issuers need to change reserves or disclosures?"
       ],
       "sources": [
         {
@@ -83,314 +178,255 @@
       ],
       "sourceCount": 3,
       "publishedAt": "2026-12-30T16:47:55.000Z",
-      "updatedAt": "2026-12-30T19:49:49.439Z",
+      "updatedAt": "2026-12-31T14:58:22.530Z",
       "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB42T3PJ9BH36EEQKZFSBAQ5/hi-how-to-buy-usd-coin-usdc-in-united-states-2.png",
       "badge": "Regulatory",
-      "trendScore": 78,
+      "trendScore": 62,
       "confidence": "high"
     },
     {
-      "id": "crypto-3b2b7bc66b",
-      "slug": "bittensor-co-founder-pledges-to-repay-users-after-tao-hack",
+      "id": "crypto-dac931006d",
+      "slug": "bitcoin-etfs-draw-53m-in-inflows-on-penultimate-trading-day-of-2026",
       "lane": "crypto",
-      "title": "Bittensor Co-Founder Pledges to Repay Users After TAO Hack",
-      "summary": "Bittensor's co-founder pledged to repay users after a hack of TAO tokens. Reported losses range from $36 million to $39 million, depending on the source.",
-      "whyItMatters": "The hack is one of the larger protocol incidents of the year and will test the project's ability to make affected users whole.",
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "summary": "U.S. spot bitcoin ETFs took in $53 million in net inflows on the second-to-last trading day of 2026. No further detail on fund-level flows was reported.",
+      "whyItMatters": "ETF flows are a clean read on institutional demand, separate from short-term price swings.",
       "whatToWatch": [
-        "Confirmation of the final loss amount",
-        "Details on how and when repayment happens"
+        "Final 2026 flow totals",
+        "Flow trends in the first trading days of 2027"
       ],
       "questions": [
-        "What caused the hack?",
-        "Will repayment come from the co-founder personally or from project funds?"
+        "Which specific funds drove the inflow?"
       ],
       "sources": [
         {
-          "title": "Bittensor co-founder pledges to repay users after $39M hack",
-          "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-30T18:25:50.000Z"
-        },
-        {
-          "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-          "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-30T13:01:01.000Z"
-        }
-      ],
-      "sourceCount": 2,
-      "publishedAt": "2026-12-30T13:01:01.000Z",
-      "updatedAt": "2026-12-30T19:49:49.439Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3W0MM2ZD86BSRWAWC45320/red-version.jpeg",
-      "badge": "Security",
-      "trendScore": 73,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-75c996e904",
-      "slug": "21shares-to-close-its-dogecoin-ethereum-and-solana-etfs",
-      "lane": "crypto",
-      "title": "21Shares to Close Its Dogecoin, Ethereum, and Solana ETFs",
-      "summary": "21Shares said it will close its Dogecoin, Ethereum, and Solana exchange-traded funds. The available report gives no detailed reason for the closures.",
-      "whyItMatters": "ETF closures point to thin investor demand for altcoin products and show issuers narrowing their lineups after this year's launch wave.",
-      "whatToWatch": [
-        "The official wind-down and redemption timeline for the three funds",
-        "Whether other issuers close similar altcoin ETFs"
-      ],
-      "questions": [
-        "Why did 21Shares choose these three funds to close?"
-      ],
-      "sources": [
-        {
-          "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-          "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-          "publisher": "Decrypt",
-          "publishedAt": "2026-12-30T17:01:02.000Z"
+          "publishedAt": "2026-12-31T08:38:29.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-30T17:01:02.000Z",
-      "updatedAt": "2026-12-30T19:49:49.439Z",
-      "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png@png",
-      "trendScore": 65,
-      "confidence": "low"
-    },
-    {
-      "id": "crypto-0828268b93",
-      "slug": "coinbase-puts-christmas-exploit-loss-at-87-5-million",
-      "lane": "crypto",
-      "title": "Coinbase Puts Christmas Exploit Loss at $87.5 Million",
-      "summary": "Coinbase said a Christmas Day exploit cost the company $87.5 million. The company's security chief said customer funds were not affected.",
-      "whyItMatters": "A loss of this size at a major exchange draws scrutiny even when customer funds are safe, since it tests internal controls.",
-      "whatToWatch": [
-        "Coinbase's public post-mortem on the exploit",
-        "Any regulatory inquiry into the incident"
-      ],
-      "questions": [
-        "What specific vulnerability allowed the exploit?"
-      ],
-      "sources": [
-        {
-          "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
-          "url": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
-          "publisher": "Bitcoin Magazine",
-          "publishedAt": "2026-12-30T16:16:26.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-30T16:16:26.000Z",
-      "updatedAt": "2026-12-30T19:49:49.439Z",
-      "imageUrl": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg",
-      "badge": "Security",
-      "trendScore": 64,
-      "confidence": "low"
-    },
-    {
-      "id": "crypto-01c84bae1b",
-      "slug": "bitcoin-tests-49-000-as-markets-await-fed-minutes",
-      "lane": "crypto",
-      "title": "Bitcoin Tests $49,000 as Markets Await Fed Minutes",
-      "summary": "Bitcoin's price moved toward $49,000 while traders waited for the latest Federal Reserve meeting minutes. One data point from CryptoSlate found this year's 30-minute price moves after Fed minutes releases outpaced the following two-hour moves.",
-      "whyItMatters": "Fed policy signals keep driving short-term crypto price swings, so the minutes release is a near-term volatility event worth tracking rather than a trading call.",
-      "whatToWatch": [
-        "The Fed minutes release and bitcoin's immediate reaction",
-        "Whether the $49,000 level holds as support or resistance"
-      ],
-      "questions": [
-        "Why have Fed-minutes price reactions this year front-loaded into the first 30 minutes?"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year",
-          "url": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
-          "publisher": "CryptoSlate",
-          "publishedAt": "2026-12-30T16:00:51.000Z"
-        },
-        {
-          "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-          "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-30T15:59:01.000Z"
-        }
-      ],
-      "sourceCount": 2,
-      "publishedAt": "2026-12-30T15:59:01.000Z",
-      "updatedAt": "2026-12-30T19:49:49.439Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp",
+      "publishedAt": "2026-12-31T08:38:29.000Z",
+      "updatedAt": "2026-12-31T14:58:22.530Z",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4824V2PK2P4PSFCXS89MPH7/hi-time-is-our-best-friend-bitcoins-12-month-trajectory-to-etf.jpg",
       "badge": "Markets",
-      "trendScore": 61,
+      "trendScore": 56,
       "confidence": "medium"
     },
     {
-      "id": "crypto-1967b9e174",
-      "slug": "the-block-examines-a-trillion-dollar-haircut-in-crypto-markets",
+      "id": "crypto-d63866b017",
+      "slug": "bitcoin-briefly-tops-51k-as-350m-in-shorts-get-liquidated",
       "lane": "crypto",
-      "title": "The Block Examines a \"Trillion-Dollar Haircut\" in Crypto Markets",
-      "summary": "The Block published a newsletter piece titled \"The Trillion-Dollar Haircut.\" The available information does not say which assets or time period the figure covers.",
-      "whyItMatters": "If the piece quantifies a market-wide valuation drop, it matters to anyone tracking overall crypto market health heading into 2027.",
+      "title": "Bitcoin briefly tops $51K as $350M in shorts get liquidated",
+      "summary": "Bitcoin briefly rose above $51,000. The move triggered about $350 million in liquidated short positions. The report gives no stated cause for the spike.",
+      "whyItMatters": "Large liquidation events show how much leveraged betting still drives short-term bitcoin price swings, apart from underlying demand.",
       "whatToWatch": [
-        "Further reporting that clarifies the scope of the figure"
+        "Whether the price holds above $51K or gives back the move"
       ],
       "questions": [
-        "What market or asset does the \"trillion-dollar haircut\" refer to?",
-        "Over what time period did the loss occur?"
+        "What triggered the spike?",
+        "Was the move driven by spot buying or short-covering alone?"
       ],
       "sources": [
         {
-          "title": "The Trillion-Dollar Haircut",
-          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
-          "publisher": "The Block",
-          "publishedAt": "2026-12-30T17:35:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-30T17:35:00.000Z",
-      "updatedAt": "2026-12-30T19:49:49.439Z",
-      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2182159386-scaled.jpg",
-      "badge": "Analysis",
-      "trendScore": 59,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-6d854a715a",
-      "slug": "coinbase-executive-links-another-1-billion-in-bitcoin-to-satoshi-nakam",
-      "lane": "crypto",
-      "title": "Coinbase Executive Links Another $1 Billion in Bitcoin to Satoshi Nakamoto",
-      "summary": "A Coinbase executive said another $1 billion worth of bitcoin can be traced to wallets linked to Satoshi Nakamoto, bitcoin's pseudonymous creator. The available report does not describe the method used to make the link.",
-      "whyItMatters": "Efforts to track Nakamoto-linked bitcoin affect supply estimates and feed recurring speculation about dormant wallets moving funds.",
-      "whatToWatch": [
-        "Any movement of the newly linked wallets",
-        "Independent confirmation of the attribution method"
-      ],
-      "questions": [
-        "What on-chain method did the executive use to make the link?"
-      ],
-      "sources": [
-        {
-          "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-          "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+          "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-30T11:44:23.000Z"
+          "publishedAt": "2026-12-31T02:14:05.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-30T11:44:23.000Z",
-      "updatedAt": "2026-12-30T19:49:49.439Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg",
-      "trendScore": 59,
+      "publishedAt": "2026-12-31T02:14:05.000Z",
+      "updatedAt": "2026-12-31T14:58:22.530Z",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg",
+      "badge": "Markets",
+      "trendScore": 55,
       "confidence": "medium"
     },
     {
-      "id": "crypto-e79b50a7f9",
-      "slug": "three-ways-crypto-could-deepen-ties-with-wall-street-in-2027",
+      "id": "crypto-f4399dbef4",
+      "slug": "bitcoin-developer-defends-waystone-compromise-despite-nsa-warning",
       "lane": "crypto",
-      "title": "Three Ways Crypto Could Deepen Ties With Wall Street in 2027",
-      "summary": "Cointelegraph outlined three ways the crypto industry could build closer ties with traditional Wall Street firms in 2027. The piece is forward-looking analysis, not a report on a specific event.",
-      "whyItMatters": "Deeper ties between crypto and traditional finance would shape liquidity, regulation, and institutional adoption in the coming year.",
+      "title": "Bitcoin developer defends 'Waystone' compromise despite NSA warning",
+      "summary": "A bitcoin developer is standing by a design choice called the Waystone compromise. This comes despite the NSA's recent warning about elliptic-curve algorithms at risk from AI. The source gives little detail on the compromise itself or who objects to it.",
+      "whyItMatters": "This dispute sits inside the same quantum-security debate now facing bitcoin and ethereum developers alike.",
       "whatToWatch": [
-        "Concrete deals or products announced along these lines in early 2027"
+        "Response from other bitcoin developers",
+        "Any change to the proposal under NSA pressure"
       ],
-      "questions": [],
+      "questions": [
+        "What does the Waystone compromise actually change?",
+        "Who in the developer community disputes it, and why?"
+      ],
       "sources": [
         {
-          "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-          "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+          "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-30T11:00:00.000Z"
+          "publishedAt": "2026-12-31T05:09:07.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-30T11:00:00.000Z",
-      "updatedAt": "2026-12-30T19:49:49.439Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4H0XP6WNKC7QCQ47ZA6YT3/hi-3-trends-that-will-make-crypto-mainstream.jpg",
-      "badge": "Analysis",
-      "trendScore": 59,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-7f21128e0d",
-      "slug": "21shares-cuts-most-of-its-u-s-etf-lineup-closing-dogecoin-ether-and-so",
-      "lane": "crypto",
-      "title": "21Shares Cuts Most of Its U.S. ETF Lineup, Closing Dogecoin, Ether, and Solana Funds",
-      "summary": "21Shares is closing its Dogecoin, Ether, and Solana exchange-traded funds as part of a broader cut to most of its U.S. product lineup.",
-      "whyItMatters": "A lineup-wide cut suggests weak demand across much of this year's altcoin ETF wave, not just isolated products.",
-      "whatToWatch": [
-        "Which 21Shares U.S. products remain after the cuts",
-        "The redemption timeline for the affected funds"
-      ],
-      "questions": [
-        "How many of 21Shares' total U.S. ETFs does this cut represent?"
-      ],
-      "sources": [
-        {
-          "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-          "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-30T05:04:37.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-30T05:04:37.000Z",
-      "updatedAt": "2026-12-30T19:49:49.439Z",
-      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/b5cd3bf36d1eac21a178cc65ec243a52a29b099a-1280x854.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "trendScore": 59,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-8a8a674b0b",
-      "slug": "coinbase-blames-solana-deposit-bug-for-87-5-million-hack-of-corporate-",
-      "lane": "crypto",
-      "title": "Coinbase Blames Solana Deposit Bug for $87.5 Million Hack of Corporate Funds",
-      "summary": "Coinbase said a bug in its Solana deposit process caused the $87.5 million loss from the recent hack of corporate funds. This is the same incident in which Coinbase's security chief said customer funds were not affected.",
-      "whyItMatters": "A specific deposit-handling bug points to an internal engineering failure rather than a broader exchange compromise, which matters for how exchanges harden deposit flows.",
-      "whatToWatch": [
-        "Coinbase's fix for the deposit bug",
-        "Whether other exchanges with similar Solana deposit flows check for the same issue"
-      ],
-      "questions": [
-        "How long was the bug present before it was exploited?"
-      ],
-      "sources": [
-        {
-          "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-          "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-30T15:11:40.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-30T15:11:40.000Z",
-      "updatedAt": "2026-12-30T19:49:49.439Z",
-      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "publishedAt": "2026-12-31T05:09:07.000Z",
+      "updatedAt": "2026-12-31T14:58:22.530Z",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB57QW1ECTR8D4DR70DA48GQ/stone-volatility-instability-balance-crypto-market-unstable-bitcoin-coin.jpg",
       "badge": "Security",
-      "trendScore": 57,
+      "trendScore": 53,
       "confidence": "medium"
     },
     {
-      "id": "crypto-d67051380c",
-      "slug": "coindesk-s-crypto-long-short-10-predictions-for-2027-and-a-2026-report",
+      "id": "crypto-de35e739f0",
+      "slug": "bitcoin-active-addresses-fall-11-in-a-week-to-lowest-since-2019",
       "lane": "crypto",
-      "title": "CoinDesk's Crypto Long & Short: 10 Predictions for 2027 and a 2026 Report Card",
-      "summary": "CoinDesk's Crypto Long & Short newsletter published 10 predictions for crypto in 2027 alongside a report card grading its own 2026 calls. The piece is an opinion and analysis roundup, not news of a specific event.",
-      "whyItMatters": "Year-ahead predictions paired with an honest look back at 2026 calls give readers a gauge of where informed analysts expect the market to move.",
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "summary": "The number of active bitcoin addresses dropped 11% over one week. That is the lowest level since 2019. No cause is given in the report.",
+      "whyItMatters": "Falling active addresses can signal weaker network usage, a different signal from price and worth tracking on its own.",
       "whatToWatch": [
-        "How CoinDesk's 2027 predictions compare with other outlets' year-ahead calls"
+        "Whether the metric recovers in coming weeks",
+        "Any correlation with price action or on-chain activity"
       ],
-      "questions": [],
+      "questions": [
+        "What is driving the drop: holiday timing, layer-2 migration, or lower retail activity?"
+      ],
       "sources": [
         {
-          "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-          "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-30T15:00:53.000Z"
+          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+          "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publisher": "Cointelegraph",
+          "publishedAt": "2026-12-31T10:25:50.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-30T15:00:53.000Z",
-      "updatedAt": "2026-12-30T19:49:49.439Z",
-      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/5c1b30719073edd47b8defd6fd0378cf907f8f4e-5120x2880.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "publishedAt": "2026-12-31T10:25:50.000Z",
+      "updatedAt": "2026-12-31T14:58:22.530Z",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB5QQMTYRZ7NQM7GDZZ9G7KQ/article-covers-246823-bitcoin-difficulty-drops-11-worst-2021-china-ban-960x640.webp",
       "badge": "Analysis",
-      "trendScore": 57,
+      "trendScore": 52,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-70b667d881",
+      "slug": "the-block-s-2027-outlook-bitcoin-recovery-quantum-security-a-600b-stab",
+      "lane": "crypto",
+      "title": "The Block's 2027 outlook: bitcoin recovery, quantum security, a $600B stablecoin market",
+      "summary": "The Block published a 2027 outlook piece covering three themes: a possible bitcoin price recovery, quantum security risk to crypto cryptography, and stablecoin market growth toward $600 billion. This is an analysis piece, not a news event.",
+      "whyItMatters": "These three themes now dominate the lane's news cycle, so the outlook frames what readers should watch into next year.",
+      "whatToWatch": [
+        "How the quantum-security debate develops through Q1 2027",
+        "Stablecoin market size data as the year progresses"
+      ],
+      "questions": [
+        "What specific drivers support a $600 billion stablecoin market estimate?"
+      ],
+      "sources": [
+        {
+          "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+          "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-30T22:31:02.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-30T22:31:02.000Z",
+      "updatedAt": "2026-12-31T14:58:22.530Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2297382972-scaled.jpg",
+      "badge": "Analysis",
+      "trendScore": 52,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-6917134645",
+      "slug": "vitalik-buterin-details-ethereum-s-planned-switch-to-quantum-safe-wall",
+      "lane": "crypto",
+      "title": "Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets",
+      "summary": "Ethereum co-founder Vitalik Buterin described how the network plans to move to quantum-safe wallet signatures. He said most of the work happens behind the scenes, without requiring major user action. No firm timeline was given in the report.",
+      "whyItMatters": "This is Ethereum's direct response to the quantum-threat warnings now coming from researchers and the NSA.",
+      "whatToWatch": [
+        "A published technical roadmap or timeline",
+        "Whether the switch requires a hard fork",
+        "Community and wallet-provider response"
+      ],
+      "questions": [
+        "When does the migration start, and how long does it take?",
+        "Does this require action from existing wallet holders at any point?"
+      ],
+      "sources": [
+        {
+          "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-30T22:00:42.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-30T22:00:42.000Z",
+      "updatedAt": "2026-12-31T14:58:22.530Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/jonathan-borba-7omTiFYwZyY-unsplash-scaled.jpg",
+      "badge": "Protocol",
+      "trendScore": 52,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-3e69232577",
+      "slug": "fake-android-vpn-app-stole-crypto-wallet-private-keys-kaspersky",
+      "lane": "crypto",
+      "title": "Fake Android VPN app stole crypto wallet private keys: Kaspersky",
+      "summary": "Kaspersky found a fake Android VPN app that gave attackers access to victims' crypto wallet private keys. The report does not state how many users were affected or which wallets were targeted.",
+      "whyItMatters": "This is a reminder that mobile malware remains a direct threat to retail wallet holders, separate from protocol-level hacks.",
+      "whatToWatch": [
+        "Whether Google removes the app from the Play Store",
+        "Further findings from Kaspersky on scale of impact"
+      ],
+      "questions": [
+        "How many users were affected?",
+        "Which wallet apps or chains were targeted?"
+      ],
+      "sources": [
+        {
+          "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-31T14:54:45.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-31T14:54:45.000Z",
+      "updatedAt": "2026-12-31T14:58:22.530Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2024/07/20240710_Cypherpunks_News_1.jpg",
+      "badge": "Security",
+      "trendScore": 51,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-8360627b4e",
+      "slug": "cambodia-detains-north-korean-man-over-fraud-tied-to-1-2b-in-bitcoin-t",
+      "lane": "crypto",
+      "title": "Cambodia detains North Korean man over fraud tied to $1.2B in bitcoin transfers",
+      "summary": "Cambodian authorities detained a North Korean national on fraud and money laundering charges. The charges are linked to a reported $1.2 billion in bitcoin transfers. This is based on a single report, and further details are not yet confirmed.",
+      "whyItMatters": "This feeds into ongoing concern about North Korea-linked networks using crypto to launder stolen funds and evade sanctions.",
+      "whatToWatch": [
+        "Formal charges and any extradition or prosecution process",
+        "Whether authorities link the case to known North Korean hacking groups"
+      ],
+      "questions": [
+        "Is this case connected to known groups such as Lazarus?",
+        "What happens next in the legal process?"
+      ],
+      "sources": [
+        {
+          "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+          "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-31T09:13:35.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-31T09:13:35.000Z",
+      "updatedAt": "2026-12-31T14:58:22.530Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/north-korea-jailed.png",
+      "badge": "Enforcement",
+      "trendScore": 51,
       "confidence": "medium"
     }
   ]
