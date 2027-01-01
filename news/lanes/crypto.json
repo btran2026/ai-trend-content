@@ -1,36 +1,31 @@
 {
   "lane": "crypto",
-  "generatedAt": "2026-12-31T14:58:22.530Z",
-  "contentVersion": 244,
+  "generatedAt": "2027-01-01T03:00:48.999Z",
+  "contentVersion": 245,
   "stories": [
     {
       "id": "crypto-535aae2f05",
       "slug": "ethereum-researcher-claims-ai-method-weakens-crypto-wallet-security",
       "lane": "crypto",
-      "title": "Ethereum researcher claims AI method beat standard attack on two elliptic curves",
-      "summary": "An Ethereum researcher says an AI-assisted method outperformed the standard attack on two elliptic curves. The researcher has not released technical details. The claim comes as Ethereum discusses a move to quantum-resistant signatures, while most wallets still accept the older, vulnerable type.",
-      "whyItMatters": "Elliptic-curve signatures secure almost every crypto wallet. A real break in this math would be a system-wide risk, not a single bug.",
+      "title": "Ethereum researcher claims AI-assisted attack on elliptic curves, urges privacy protocol withdrawals",
+      "summary": "A researcher says an AI-assisted method beat a standard attack on two elliptic curves, but has withheld technical details. The researcher urges users of an Ethereum privacy protocol to withdraw funds, warning that up to $500 million is at risk. The claim is unverified and no proof has been published.",
+      "whyItMatters": "If confirmed, this would expose a weakness in cryptography that underlies many crypto wallets, not just one protocol.",
       "whatToWatch": [
-        "Whether the researcher releases proof or code",
-        "Responses from independent cryptographers",
-        "Progress on Ethereum's quantum-resistant signature plan"
+        "Whether the researcher publishes proof or technical details.",
+        "Any response or pause from the privacy protocol's team.",
+        "Independent confirmation or refutation from other cryptographers."
       ],
       "questions": [
-        "Is the claimed AI advance reproducible?",
-        "Which two elliptic curves were targeted, and are they used in live wallets today?"
+        "Is the claim verified by anyone outside the original researcher?",
+        "Which privacy protocol and which two curves are involved?",
+        "Does the risk extend to other wallets using the same curves?"
       ],
       "sources": [
         {
-          "title": "Why faster internet cut the payoff from an Ethereum home node upgrade",
-          "url": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/",
-          "publisher": "CryptoSlate",
-          "publishedAt": "2026-12-31T14:45:42.000Z"
-        },
-        {
-          "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
-          "url": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
-          "publisher": "CryptoSlate",
-          "publishedAt": "2026-12-31T04:50:47.000Z"
+          "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+          "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publisher": "Cointelegraph",
+          "publishedAt": "2026-12-31T16:59:29.000Z"
         },
         {
           "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
@@ -45,73 +40,30 @@
           "publishedAt": "2026-12-30T15:40:48.000Z"
         }
       ],
-      "sourceCount": 3,
+      "sourceCount": 2,
       "publishedAt": "2026-12-30T15:40:48.000Z",
-      "updatedAt": "2026-12-31T14:58:22.530Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3VAPX3HA5BQFN72SC8YN9E/hi-what-is-brain-chip.png",
+      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
       "badge": "Security",
-      "trendScore": 87,
-      "confidence": "high"
-    },
-    {
-      "id": "crypto-3b2b7bc66b",
-      "slug": "bittensor-co-founder-pledges-to-repay-users-after-tao-hack",
-      "lane": "crypto",
-      "title": "Bittensor foundation says unapplied fix led to 229,000 TAO theft",
-      "summary": "The Bittensor foundation says developers did not apply a security fix before attackers stole about 229,000 TAO. Reports put the loss near $36-39 million. The project's co-founder has pledged to repay affected users.",
-      "whyItMatters": "The theft points to a gap between known fixes and applied fixes, a basic security failure with a large cost.",
-      "whatToWatch": [
-        "Details of the repayment plan and funding source",
-        "A full technical post-mortem from the foundation",
-        "Whether the fix is now applied network-wide"
-      ],
-      "questions": [
-        "Why was the known fix not applied before the attack?",
-        "How will the foundation fund full repayment?"
-      ],
-      "sources": [
-        {
-          "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
-          "publisher": "The Block",
-          "publishedAt": "2026-12-31T14:37:52.000Z"
-        },
-        {
-          "title": "Bittensor co-founder pledges to repay users after $39M hack",
-          "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-30T18:25:50.000Z"
-        },
-        {
-          "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-          "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-30T13:01:01.000Z"
-        }
-      ],
-      "sourceCount": 3,
-      "publishedAt": "2026-12-30T13:01:01.000Z",
-      "updatedAt": "2026-12-31T14:58:22.530Z",
-      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2025/07/bittensor-tao-decentralized-ai.jpg",
-      "badge": "Security",
-      "trendScore": 87,
-      "confidence": "high"
+      "trendScore": 71,
+      "confidence": "medium"
     },
     {
       "id": "crypto-2b55910352",
       "slug": "nsa-urges-urgent-move-off-elliptic-curve-algorithms-as-ai-raises-risk",
       "lane": "crypto",
-      "title": "NSA urges urgent move off elliptic-curve algorithms as AI raises risk",
-      "summary": "The NSA issued a follow-up notice naming cryptographic algorithms it says are at risk from AI advances. The notice calls for urgent migration to post-quantum alternatives. Other U.S. agencies joined the call.",
-      "whyItMatters": "Elliptic-curve math secures bitcoin and ethereum signatures today. A government warning like this adds pressure on the industry to move faster on quantum-safe upgrades.",
+      "title": "NSA calls for urgent post-quantum migration, flags elliptic-curve risk from AI advances",
+      "summary": "The NSA issued a follow-up notice naming cryptographic algorithms at risk from AI-assisted attacks, singling out elliptic-curve algorithms. The agency, joined by other US agencies, calls for urgent migration to post-quantum encryption, saying older encryption now faces a faster phase-out.",
+      "whyItMatters": "Elliptic-curve cryptography secures most crypto wallets and blockchains, so a faster phase-out could force rapid upgrades across the industry.",
       "whatToWatch": [
-        "A stated timeline for phase-out of named algorithms",
-        "How major crypto projects respond",
-        "Whether specific wallet or chain standards are named next"
+        "Formal phase-out deadlines from the NSA or other agencies.",
+        "Which blockchains and wallet providers announce migration plans.",
+        "Whether this notice connects to the separately claimed AI-assisted attack on elliptic curves."
       ],
       "questions": [
-        "Does this warning directly cover the signature schemes bitcoin and ethereum use now?",
-        "What is the actual phase-out deadline?"
+        "What is the new phase-out timeline?",
+        "Which algorithms face the earliest deprecation?",
+        "How will migration affect existing wallets and signed transactions?"
       ],
       "sources": [
         {
@@ -135,26 +87,209 @@
       ],
       "sourceCount": 3,
       "publishedAt": "2026-12-30T23:26:58.000Z",
-      "updatedAt": "2026-12-31T14:58:22.530Z",
+      "updatedAt": "2027-01-01T03:00:48.999Z",
       "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2175850847-scaled-e1798698464838.jpg",
-      "badge": "Regulatory",
-      "trendScore": 77,
+      "badge": "Security",
+      "trendScore": 67,
       "confidence": "high"
+    },
+    {
+      "id": "crypto-f3eec80745",
+      "slug": "ethereum-s-share-of-real-world-asset-volume-drops-from-80-to-14",
+      "lane": "crypto",
+      "title": "Ethereum's share of real-world-asset volume drops from 80% to 14%",
+      "summary": "The Block reports Ethereum's share of real-world-asset (RWA) tokenization volume fell sharply, from about 80% to 14%. The report points to other chains gaining ground, though the supplied summary does not name them or the time period covered.",
+      "whyItMatters": "Ethereum has been the default chain for institutional RWA tokenization, so a sharp loss of share signals competition is reshaping where real-world assets get tokenized.",
+      "whatToWatch": [
+        "Which chains are absorbing the lost RWA volume.",
+        "Whether the trend continues into 2027.",
+        "Any response from Ethereum ecosystem developers or institutions."
+      ],
+      "questions": [
+        "Over what time period did this share shift happen?",
+        "Which chains captured the volume?",
+        "Is the shift driven by cost, speed, or institutional preference?"
+      ],
+      "sources": [
+        {
+          "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+          "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-31T17:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-31T17:00:00.000Z",
+      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Article-cover-image-Free-metaphor-choice_Output_01_2026-12-29_14-36-36.png",
+      "badge": "Analysis",
+      "trendScore": 63,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-de35e739f0",
+      "slug": "bitcoin-active-addresses-fall-11-in-a-week-to-lowest-since-2019",
+      "lane": "crypto",
+      "title": "Bitcoin fights to hold $50K as stocks slide and active addresses hit 7-year low",
+      "summary": "Bitcoin struggled to hold $50,000 as US stocks fell in the year's last trading session. CryptoSlate reports Bitcoin gave back about two-thirds of a recent rally after developers revised Bitcoin's quantum-resistance plan. Separately, Cointelegraph reports active addresses fell 11% in a week, the lowest level since 2019.",
+      "whyItMatters": "The pullback ties together macro risk-off sentiment, a technical debate over Bitcoin's quantum-upgrade path, and falling on-chain activity, three signals worth tracking together rather than as isolated price noise.",
+      "whatToWatch": [
+        "Further detail on the revised quantum-resistance plan.",
+        "Whether active addresses keep falling or stabilize.",
+        "Bitcoin's reaction if US equities keep falling into the new year."
+      ],
+      "questions": [
+        "What exactly changed in the quantum plan, and why did it trigger a price pullback?",
+        "Is the active-address decline a holiday effect or a deeper trend?",
+        "How correlated is Bitcoin with US stocks right now?"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin’s quantum upgrade could leave your coins exactly where they are",
+          "url": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
+          "publisher": "CryptoSlate",
+          "publishedAt": "2026-12-31T19:45:52.000Z"
+        },
+        {
+          "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+          "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publisher": "Cointelegraph",
+          "publishedAt": "2026-12-31T17:32:01.000Z"
+        },
+        {
+          "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
+          "url": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
+          "publisher": "CryptoSlate",
+          "publishedAt": "2026-12-31T17:15:27.000Z"
+        },
+        {
+          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+          "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publisher": "Cointelegraph",
+          "publishedAt": "2026-12-31T10:25:50.000Z"
+        }
+      ],
+      "sourceCount": 2,
+      "publishedAt": "2026-12-31T10:25:50.000Z",
+      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp",
+      "badge": "Markets",
+      "trendScore": 58,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-c0267770ab",
+      "slug": "new-york-eases-stablecoin-listing-restrictions-dating-to-2023",
+      "lane": "crypto",
+      "title": "New York eases stablecoin listing restrictions dating to 2023",
+      "summary": "New York's regulator loosened stablecoin listing restrictions that had been in place since 2023, according to CryptoSlate. The change affects which stablecoins can be listed by New York-regulated entities. Details on the specific rule changes are limited in the initial report.",
+      "whyItMatters": "New York's regime has long set a de facto bar for stablecoin listings nationally, so easing restrictions could widen the field of stablecoins available to US users.",
+      "whatToWatch": [
+        "Which stablecoins gain listing eligibility under the new rules.",
+        "Whether this aligns with New York's broader stablecoin rule overhaul.",
+        "Reaction from exchanges and stablecoin issuers."
+      ],
+      "questions": [
+        "What specifically changed in the listing criteria?",
+        "Which stablecoins were previously excluded and now qualify?",
+        "Does this signal a broader loosening of New York's crypto stance?"
+      ],
+      "sources": [
+        {
+          "title": "New York eases stablecoin listing restrictions that have been in place since 2023",
+          "url": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
+          "publisher": "CryptoSlate",
+          "publishedAt": "2027-01-01T02:10:39.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T02:10:39.000Z",
+      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/new-york-selective-wicket.webp",
+      "badge": "Regulatory",
+      "trendScore": 56,
+      "confidence": "low"
+    },
+    {
+      "id": "crypto-a09e52d2fd",
+      "slug": "crypto-industry-leaders-share-their-wish-lists-for-2027",
+      "lane": "crypto",
+      "title": "Crypto industry leaders share their wish lists for 2027",
+      "summary": "Cointelegraph rounded up comments from crypto industry leaders on what they want to see in 2027. The piece reflects industry priorities and predictions, not confirmed plans or announcements.",
+      "whyItMatters": "These roundups show where industry leaders are focusing attention, such as regulation or adoption, even though the comments are opinions, not commitments.",
+      "whatToWatch": [
+        "Whether any named priorities turn into concrete announcements during 2027.",
+        "Follow-up coverage naming specific leaders and their proposals."
+      ],
+      "questions": [
+        "Which leaders were quoted, and what did they specifically ask for?",
+        "How many of these wishes materialize by the end of 2027?"
+      ],
+      "sources": [
+        {
+          "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+          "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publisher": "Cointelegraph",
+          "publishedAt": "2026-12-31T18:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-31T18:00:00.000Z",
+      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2SP0FZHMAZC8J9H1XWRB6T/ethereum-10-year-anniversary-of-whitepaper-2.png",
+      "badge": "Analysis",
+      "trendScore": 53,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-6ed58f8808",
+      "slug": "coinbase-can-report-bitcoin-cost-basis-on-tax-forms-without-sending-it",
+      "lane": "crypto",
+      "title": "Coinbase can report Bitcoin cost basis on tax forms without sending it to the IRS",
+      "summary": "Coinbase can include Bitcoin purchase cost information on customer tax forms without reporting that cost data to the IRS, according to CryptoSlate. The report does not detail the underlying rule or guidance behind this allowance.",
+      "whyItMatters": "Cost-basis reporting affects how crypto investors calculate capital gains and how much data exchanges must share with tax authorities.",
+      "whatToWatch": [
+        "Whether the IRS issues further guidance on crypto cost-basis reporting.",
+        "Whether other exchanges adopt the same approach.",
+        "How this affects investors' 2026 tax filings."
+      ],
+      "questions": [
+        "What rule or guidance allows this distinction?",
+        "Does this apply beyond Bitcoin to other assets on Coinbase?",
+        "Could the IRS change this policy later?"
+      ],
+      "sources": [
+        {
+          "title": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
+          "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+          "publisher": "CryptoSlate",
+          "publishedAt": "2026-12-31T20:50:03.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-31T20:50:03.000Z",
+      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-bitcoin-carbon-copy.webp",
+      "badge": "Tax",
+      "trendScore": 52,
+      "confidence": "low"
     },
     {
       "id": "crypto-d9b56945a7",
       "slug": "new-york-updates-stablecoin-rules-ahead-of-genius-act-rollout",
       "lane": "crypto",
       "title": "New York aligns stablecoin rules with GENIUS Act ahead of January rollout",
-      "summary": "New York's financial regulator updated its stablecoin rules to match the federal GENIUS Act. The change comes ahead of a rollout set for January. The regulator says the new state regime now meets the federal standard.",
-      "whyItMatters": "New York regulates many major stablecoin issuers. Alignment with federal rules cuts compliance confusion for those firms.",
+      "summary": "New York's financial regulator overhauled its stablecoin rules to match the federal GENIUS Act standard, ahead of the law's rollout in January. The regulator says the new regime meets GENIUS Act requirements, per CoinDesk, The Block, and Cointelegraph.",
+      "whyItMatters": "Aligning state and federal stablecoin rules reduces regulatory uncertainty for issuers and could speed up compliant stablecoin launches in the largest US market.",
       "whatToWatch": [
-        "The January rollout date and any transition rules",
-        "Which issuers must adjust practices first"
+        "The GENIUS Act's rollout in January 2027.",
+        "Whether other states follow New York's alignment approach.",
+        "Which stablecoin issuers confirm compliance under the new regime."
       ],
       "questions": [
-        "How will the state regime interact with federal oversight going forward?",
-        "Do any current NY-chartered issuers need to change reserves or disclosures?"
+        "What specific rules changed to meet the GENIUS Act standard?",
+        "Will this affect stablecoins already operating under New York's prior regime?",
+        "How does this relate to New York's separate easing of listing restrictions?"
       ],
       "sources": [
         {
@@ -178,256 +313,140 @@
       ],
       "sourceCount": 3,
       "publishedAt": "2026-12-30T16:47:55.000Z",
-      "updatedAt": "2026-12-31T14:58:22.530Z",
+      "updatedAt": "2027-01-01T03:00:48.999Z",
       "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB42T3PJ9BH36EEQKZFSBAQ5/hi-how-to-buy-usd-coin-usdc-in-united-states-2.png",
       "badge": "Regulatory",
-      "trendScore": 62,
+      "trendScore": 52,
       "confidence": "high"
     },
     {
-      "id": "crypto-dac931006d",
-      "slug": "bitcoin-etfs-draw-53m-in-inflows-on-penultimate-trading-day-of-2026",
+      "id": "crypto-85fde070c1",
+      "slug": "bitcoin-is-tracking-against-a-liquidity-signal-traders-watch-for-rally",
       "lane": "crypto",
-      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-      "summary": "U.S. spot bitcoin ETFs took in $53 million in net inflows on the second-to-last trading day of 2026. No further detail on fund-level flows was reported.",
-      "whyItMatters": "ETF flows are a clean read on institutional demand, separate from short-term price swings.",
+      "title": "Bitcoin is tracking against a liquidity signal traders watch for rally calls",
+      "summary": "CryptoSlate reports Bitcoin is moving almost perfectly opposite to a liquidity signal that traders use to predict rallies. The report does not specify which liquidity measure it uses or over what period the correlation holds.",
+      "whyItMatters": "Liquidity-based signals are a common but unproven tool for timing crypto markets, so readers should treat this as one data point, not a forecast.",
       "whatToWatch": [
-        "Final 2026 flow totals",
-        "Flow trends in the first trading days of 2027"
+        "Whether the correlation holds as new liquidity data arrives.",
+        "Any named indicator or data source behind the claim."
       ],
       "questions": [
-        "Which specific funds drove the inflow?"
+        "Which specific liquidity signal is being referenced?",
+        "Is moving against the signal bullish or bearish by the traders' own logic?",
+        "How reliable has this signal been historically?"
       ],
       "sources": [
         {
-          "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-          "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-31T08:38:29.000Z"
+          "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+          "url": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+          "publisher": "CryptoSlate",
+          "publishedAt": "2027-01-01T00:50:20.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-31T08:38:29.000Z",
-      "updatedAt": "2026-12-31T14:58:22.530Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4824V2PK2P4PSFCXS89MPH7/hi-time-is-our-best-friend-bitcoins-12-month-trajectory-to-etf.jpg",
-      "badge": "Markets",
-      "trendScore": 56,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-d63866b017",
-      "slug": "bitcoin-briefly-tops-51k-as-350m-in-shorts-get-liquidated",
-      "lane": "crypto",
-      "title": "Bitcoin briefly tops $51K as $350M in shorts get liquidated",
-      "summary": "Bitcoin briefly rose above $51,000. The move triggered about $350 million in liquidated short positions. The report gives no stated cause for the spike.",
-      "whyItMatters": "Large liquidation events show how much leveraged betting still drives short-term bitcoin price swings, apart from underlying demand.",
-      "whatToWatch": [
-        "Whether the price holds above $51K or gives back the move"
-      ],
-      "questions": [
-        "What triggered the spike?",
-        "Was the move driven by spot buying or short-covering alone?"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-          "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-31T02:14:05.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T02:14:05.000Z",
-      "updatedAt": "2026-12-31T14:58:22.530Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg",
-      "badge": "Markets",
-      "trendScore": 55,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-f4399dbef4",
-      "slug": "bitcoin-developer-defends-waystone-compromise-despite-nsa-warning",
-      "lane": "crypto",
-      "title": "Bitcoin developer defends 'Waystone' compromise despite NSA warning",
-      "summary": "A bitcoin developer is standing by a design choice called the Waystone compromise. This comes despite the NSA's recent warning about elliptic-curve algorithms at risk from AI. The source gives little detail on the compromise itself or who objects to it.",
-      "whyItMatters": "This dispute sits inside the same quantum-security debate now facing bitcoin and ethereum developers alike.",
-      "whatToWatch": [
-        "Response from other bitcoin developers",
-        "Any change to the proposal under NSA pressure"
-      ],
-      "questions": [
-        "What does the Waystone compromise actually change?",
-        "Who in the developer community disputes it, and why?"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-          "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-31T05:09:07.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T05:09:07.000Z",
-      "updatedAt": "2026-12-31T14:58:22.530Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB57QW1ECTR8D4DR70DA48GQ/stone-volatility-instability-balance-crypto-market-unstable-bitcoin-coin.jpg",
-      "badge": "Security",
-      "trendScore": 53,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-de35e739f0",
-      "slug": "bitcoin-active-addresses-fall-11-in-a-week-to-lowest-since-2019",
-      "lane": "crypto",
-      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-      "summary": "The number of active bitcoin addresses dropped 11% over one week. That is the lowest level since 2019. No cause is given in the report.",
-      "whyItMatters": "Falling active addresses can signal weaker network usage, a different signal from price and worth tracking on its own.",
-      "whatToWatch": [
-        "Whether the metric recovers in coming weeks",
-        "Any correlation with price action or on-chain activity"
-      ],
-      "questions": [
-        "What is driving the drop: holiday timing, layer-2 migration, or lower retail activity?"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-          "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-31T10:25:50.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T10:25:50.000Z",
-      "updatedAt": "2026-12-31T14:58:22.530Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB5QQMTYRZ7NQM7GDZZ9G7KQ/article-covers-246823-bitcoin-difficulty-drops-11-worst-2021-china-ban-960x640.webp",
+      "publishedAt": "2027-01-01T00:50:20.000Z",
+      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-m2-metronome-timing.webp",
       "badge": "Analysis",
-      "trendScore": 52,
-      "confidence": "medium"
+      "trendScore": 50,
+      "confidence": "low"
     },
     {
-      "id": "crypto-70b667d881",
-      "slug": "the-block-s-2027-outlook-bitcoin-recovery-quantum-security-a-600b-stab",
+      "id": "crypto-5e5e60ae2d",
+      "slug": "crypto-treasury-firms-pivot-from-tokens-to-ai-data-centers",
       "lane": "crypto",
-      "title": "The Block's 2027 outlook: bitcoin recovery, quantum security, a $600B stablecoin market",
-      "summary": "The Block published a 2027 outlook piece covering three themes: a possible bitcoin price recovery, quantum security risk to crypto cryptography, and stablecoin market growth toward $600 billion. This is an analysis piece, not a news event.",
-      "whyItMatters": "These three themes now dominate the lane's news cycle, so the outlook frames what readers should watch into next year.",
+      "title": "Crypto treasury firms pivot from tokens to AI data centers",
+      "summary": "Decrypt reports that crypto treasury firms are shifting away from holding crypto tokens and moving into AI infrastructure, including data centers. The report frames this as a broader move out of crypto and into AI-related assets.",
+      "whyItMatters": "If treasury firms are rotating out of crypto holdings into AI infrastructure, it could signal a shift in how institutions view crypto as a treasury asset.",
       "whatToWatch": [
-        "How the quantum-security debate develops through Q1 2027",
-        "Stablecoin market size data as the year progresses"
+        "Which treasury firms are named as making this shift.",
+        "Whether more public companies disclose similar pivots.",
+        "Any effect on crypto markets if treasury selling increases."
       ],
       "questions": [
-        "What specific drivers support a $600 billion stablecoin market estimate?"
+        "Which specific firms made this move, and how large were the positions?",
+        "Is this a broad trend or a few isolated firms?",
+        "What happens to the crypto tokens these firms previously held?"
       ],
       "sources": [
         {
-          "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
-          "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
-          "publisher": "The Block",
-          "publishedAt": "2026-12-30T22:31:02.000Z"
+          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+          "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+          "publisher": "Decrypt",
+          "publishedAt": "2026-12-31T18:01:03.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-30T22:31:02.000Z",
-      "updatedAt": "2026-12-31T14:58:22.530Z",
-      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2297382972-scaled.jpg",
+      "publishedAt": "2026-12-31T18:01:03.000Z",
+      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-11-gID_7.png@png",
+      "badge": "Markets",
+      "trendScore": 50,
+      "confidence": "low"
+    },
+    {
+      "id": "crypto-a0271c1a15",
+      "slug": "cryptoquant-bitcoin-could-reach-99-000-in-2027-depending-on-fed-and-qu",
+      "lane": "crypto",
+      "title": "CryptoQuant: Bitcoin could reach $99,000 in 2027, depending on Fed and quantum-risk developments",
+      "summary": "Analytics firm CryptoQuant says Bitcoin's price could reach $99,000 in 2027, contingent on Federal Reserve policy and developments around quantum-computing risk to Bitcoin, per The Block. This is a conditional forecast, not a guarantee.",
+      "whyItMatters": "Price targets from analytics firms draw wide attention, but this one rests on multiple uncertain variables, including Fed policy and an unresolved quantum-risk debate.",
+      "whatToWatch": [
+        "Federal Reserve rate decisions through 2027.",
+        "Progress on Bitcoin's quantum-resistance upgrade.",
+        "Whether CryptoQuant revises this forecast as conditions change."
+      ],
+      "questions": [
+        "What specific model or data underlies the $99,000 figure?",
+        "How does quantum-risk progress factor into the price model?",
+        "How have CryptoQuant's past forecasts performed?"
+      ],
+      "sources": [
+        {
+          "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+          "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+          "publisher": "The Block",
+          "publishedAt": "2026-12-31T19:01:38.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-31T19:01:38.000Z",
+      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1312574813-scaled.jpg",
       "badge": "Analysis",
-      "trendScore": 52,
+      "trendScore": 49,
       "confidence": "medium"
     },
     {
-      "id": "crypto-6917134645",
-      "slug": "vitalik-buterin-details-ethereum-s-planned-switch-to-quantum-safe-wall",
+      "id": "crypto-f23d31eaf9",
+      "slug": "adam-back-bitcoin-should-protect-small-holdings-as-if-they-could-grow-",
       "lane": "crypto",
-      "title": "Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets",
-      "summary": "Ethereum co-founder Vitalik Buterin described how the network plans to move to quantum-safe wallet signatures. He said most of the work happens behind the scenes, without requiring major user action. No firm timeline was given in the report.",
-      "whyItMatters": "This is Ethereum's direct response to the quantum-threat warnings now coming from researchers and the NSA.",
+      "title": "Adam Back: Bitcoin should protect small holdings as if they could grow into fortunes",
+      "summary": "Blockstream's Adam Back said Bitcoin should protect small holdings with the same rigor as large ones, since small amounts today could become valuable later, according to CryptoSlate. The report gives limited detail on what specific protection measures Back is proposing.",
+      "whyItMatters": "Back is a prominent Bitcoin figure, and his comments add weight to ongoing discussions about wallet security and upgrade priorities, including the quantum-resistance debate.",
       "whatToWatch": [
-        "A published technical roadmap or timeline",
-        "Whether the switch requires a hard fork",
-        "Community and wallet-provider response"
+        "Whether Back proposes specific technical measures.",
+        "How this comment connects to Bitcoin's quantum-upgrade debate."
       ],
       "questions": [
-        "When does the migration start, and how long does it take?",
-        "Does this require action from existing wallet holders at any point?"
+        "What specific protections is Back calling for?",
+        "Is this related to the quantum-resistance plan discussed elsewhere this week?",
+        "Who would implement such protections, wallet providers or the protocol itself?"
       ],
       "sources": [
         {
-          "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
-          "publisher": "The Block",
-          "publishedAt": "2026-12-30T22:00:42.000Z"
+          "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
+          "url": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
+          "publisher": "CryptoSlate",
+          "publishedAt": "2026-12-31T22:10:55.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-30T22:00:42.000Z",
-      "updatedAt": "2026-12-31T14:58:22.530Z",
-      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/jonathan-borba-7omTiFYwZyY-unsplash-scaled.jpg",
-      "badge": "Protocol",
-      "trendScore": 52,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-3e69232577",
-      "slug": "fake-android-vpn-app-stole-crypto-wallet-private-keys-kaspersky",
-      "lane": "crypto",
-      "title": "Fake Android VPN app stole crypto wallet private keys: Kaspersky",
-      "summary": "Kaspersky found a fake Android VPN app that gave attackers access to victims' crypto wallet private keys. The report does not state how many users were affected or which wallets were targeted.",
-      "whyItMatters": "This is a reminder that mobile malware remains a direct threat to retail wallet holders, separate from protocol-level hacks.",
-      "whatToWatch": [
-        "Whether Google removes the app from the Play Store",
-        "Further findings from Kaspersky on scale of impact"
-      ],
-      "questions": [
-        "How many users were affected?",
-        "Which wallet apps or chains were targeted?"
-      ],
-      "sources": [
-        {
-          "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
-          "publisher": "The Block",
-          "publishedAt": "2026-12-31T14:54:45.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T14:54:45.000Z",
-      "updatedAt": "2026-12-31T14:58:22.530Z",
-      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2024/07/20240710_Cypherpunks_News_1.jpg",
-      "badge": "Security",
-      "trendScore": 51,
-      "confidence": "medium"
-    },
-    {
-      "id": "crypto-8360627b4e",
-      "slug": "cambodia-detains-north-korean-man-over-fraud-tied-to-1-2b-in-bitcoin-t",
-      "lane": "crypto",
-      "title": "Cambodia detains North Korean man over fraud tied to $1.2B in bitcoin transfers",
-      "summary": "Cambodian authorities detained a North Korean national on fraud and money laundering charges. The charges are linked to a reported $1.2 billion in bitcoin transfers. This is based on a single report, and further details are not yet confirmed.",
-      "whyItMatters": "This feeds into ongoing concern about North Korea-linked networks using crypto to launder stolen funds and evade sanctions.",
-      "whatToWatch": [
-        "Formal charges and any extradition or prosecution process",
-        "Whether authorities link the case to known North Korean hacking groups"
-      ],
-      "questions": [
-        "Is this case connected to known groups such as Lazarus?",
-        "What happens next in the legal process?"
-      ],
-      "sources": [
-        {
-          "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
-          "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-          "publisher": "The Block",
-          "publishedAt": "2026-12-31T09:13:35.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T09:13:35.000Z",
-      "updatedAt": "2026-12-31T14:58:22.530Z",
-      "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/north-korea-jailed.png",
-      "badge": "Enforcement",
-      "trendScore": 51,
-      "confidence": "medium"
+      "publishedAt": "2026-12-31T22:10:55.000Z",
+      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-protective-buffer-case.webp",
+      "trendScore": 48,
+      "confidence": "low"
     }
   ]
 }

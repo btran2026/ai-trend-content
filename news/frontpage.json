@@ -1,36 +1,31 @@
 {
-  "generatedAt": "2026-12-31T14:58:22.530Z",
-  "contentVersion": 265,
+  "generatedAt": "2027-01-01T03:00:48.999Z",
+  "contentVersion": 266,
   "lanes": {
     "crypto": [
       {
         "id": "crypto-535aae2f05",
         "slug": "ethereum-researcher-claims-ai-method-weakens-crypto-wallet-security",
         "lane": "crypto",
-        "title": "Ethereum researcher claims AI method beat standard attack on two elliptic curves",
-        "summary": "An Ethereum researcher says an AI-assisted method outperformed the standard attack on two elliptic curves. The researcher has not released technical details. The claim comes as Ethereum discusses a move to quantum-resistant signatures, while most wallets still accept the older, vulnerable type.",
-        "whyItMatters": "Elliptic-curve signatures secure almost every crypto wallet. A real break in this math would be a system-wide risk, not a single bug.",
+        "title": "Ethereum researcher claims AI-assisted attack on elliptic curves, urges privacy protocol withdrawals",
+        "summary": "A researcher says an AI-assisted method beat a standard attack on two elliptic curves, but has withheld technical details. The researcher urges users of an Ethereum privacy protocol to withdraw funds, warning that up to $500 million is at risk. The claim is unverified and no proof has been published.",
+        "whyItMatters": "If confirmed, this would expose a weakness in cryptography that underlies many crypto wallets, not just one protocol.",
         "whatToWatch": [
-          "Whether the researcher releases proof or code",
-          "Responses from independent cryptographers",
-          "Progress on Ethereum's quantum-resistant signature plan"
+          "Whether the researcher publishes proof or technical details.",
+          "Any response or pause from the privacy protocol's team.",
+          "Independent confirmation or refutation from other cryptographers."
         ],
         "questions": [
-          "Is the claimed AI advance reproducible?",
-          "Which two elliptic curves were targeted, and are they used in live wallets today?"
+          "Is the claim verified by anyone outside the original researcher?",
+          "Which privacy protocol and which two curves are involved?",
+          "Does the risk extend to other wallets using the same curves?"
         ],
         "sources": [
           {
-            "title": "Why faster internet cut the payoff from an Ethereum home node upgrade",
-            "url": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/",
-            "publisher": "CryptoSlate",
-            "publishedAt": "2026-12-31T14:45:42.000Z"
-          },
-          {
-            "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
-            "url": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
-            "publisher": "CryptoSlate",
-            "publishedAt": "2026-12-31T04:50:47.000Z"
+            "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+            "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+            "publisher": "Cointelegraph",
+            "publishedAt": "2026-12-31T16:59:29.000Z"
           },
           {
             "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
@@ -45,73 +40,30 @@
             "publishedAt": "2026-12-30T15:40:48.000Z"
           }
         ],
-        "sourceCount": 3,
+        "sourceCount": 2,
         "publishedAt": "2026-12-30T15:40:48.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3VAPX3HA5BQFN72SC8YN9E/hi-what-is-brain-chip.png",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
         "badge": "Security",
-        "trendScore": 87,
-        "confidence": "high"
-      },
-      {
-        "id": "crypto-3b2b7bc66b",
-        "slug": "bittensor-co-founder-pledges-to-repay-users-after-tao-hack",
-        "lane": "crypto",
-        "title": "Bittensor foundation says unapplied fix led to 229,000 TAO theft",
-        "summary": "The Bittensor foundation says developers did not apply a security fix before attackers stole about 229,000 TAO. Reports put the loss near $36-39 million. The project's co-founder has pledged to repay affected users.",
-        "whyItMatters": "The theft points to a gap between known fixes and applied fixes, a basic security failure with a large cost.",
-        "whatToWatch": [
-          "Details of the repayment plan and funding source",
-          "A full technical post-mortem from the foundation",
-          "Whether the fix is now applied network-wide"
-        ],
-        "questions": [
-          "Why was the known fix not applied before the attack?",
-          "How will the foundation fund full repayment?"
-        ],
-        "sources": [
-          {
-            "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
-            "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
-            "publisher": "The Block",
-            "publishedAt": "2026-12-31T14:37:52.000Z"
-          },
-          {
-            "title": "Bittensor co-founder pledges to repay users after $39M hack",
-            "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-            "publisher": "Cointelegraph",
-            "publishedAt": "2026-12-30T18:25:50.000Z"
-          },
-          {
-            "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-            "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
-            "publisher": "CoinDesk",
-            "publishedAt": "2026-12-30T13:01:01.000Z"
-          }
-        ],
-        "sourceCount": 3,
-        "publishedAt": "2026-12-30T13:01:01.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2025/07/bittensor-tao-decentralized-ai.jpg",
-        "badge": "Security",
-        "trendScore": 87,
-        "confidence": "high"
+        "trendScore": 71,
+        "confidence": "medium"
       },
       {
         "id": "crypto-2b55910352",
         "slug": "nsa-urges-urgent-move-off-elliptic-curve-algorithms-as-ai-raises-risk",
         "lane": "crypto",
-        "title": "NSA urges urgent move off elliptic-curve algorithms as AI raises risk",
-        "summary": "The NSA issued a follow-up notice naming cryptographic algorithms it says are at risk from AI advances. The notice calls for urgent migration to post-quantum alternatives. Other U.S. agencies joined the call.",
-        "whyItMatters": "Elliptic-curve math secures bitcoin and ethereum signatures today. A government warning like this adds pressure on the industry to move faster on quantum-safe upgrades.",
+        "title": "NSA calls for urgent post-quantum migration, flags elliptic-curve risk from AI advances",
+        "summary": "The NSA issued a follow-up notice naming cryptographic algorithms at risk from AI-assisted attacks, singling out elliptic-curve algorithms. The agency, joined by other US agencies, calls for urgent migration to post-quantum encryption, saying older encryption now faces a faster phase-out.",
+        "whyItMatters": "Elliptic-curve cryptography secures most crypto wallets and blockchains, so a faster phase-out could force rapid upgrades across the industry.",
         "whatToWatch": [
-          "A stated timeline for phase-out of named algorithms",
-          "How major crypto projects respond",
-          "Whether specific wallet or chain standards are named next"
+          "Formal phase-out deadlines from the NSA or other agencies.",
+          "Which blockchains and wallet providers announce migration plans.",
+          "Whether this notice connects to the separately claimed AI-assisted attack on elliptic curves."
         ],
         "questions": [
-          "Does this warning directly cover the signature schemes bitcoin and ethereum use now?",
-          "What is the actual phase-out deadline?"
+          "What is the new phase-out timeline?",
+          "Which algorithms face the earliest deprecation?",
+          "How will migration affect existing wallets and signed transactions?"
         ],
         "sources": [
           {
@@ -135,26 +87,209 @@
         ],
         "sourceCount": 3,
         "publishedAt": "2026-12-30T23:26:58.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
         "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2175850847-scaled-e1798698464838.jpg",
-        "badge": "Regulatory",
-        "trendScore": 77,
+        "badge": "Security",
+        "trendScore": 67,
         "confidence": "high"
+      },
+      {
+        "id": "crypto-f3eec80745",
+        "slug": "ethereum-s-share-of-real-world-asset-volume-drops-from-80-to-14",
+        "lane": "crypto",
+        "title": "Ethereum's share of real-world-asset volume drops from 80% to 14%",
+        "summary": "The Block reports Ethereum's share of real-world-asset (RWA) tokenization volume fell sharply, from about 80% to 14%. The report points to other chains gaining ground, though the supplied summary does not name them or the time period covered.",
+        "whyItMatters": "Ethereum has been the default chain for institutional RWA tokenization, so a sharp loss of share signals competition is reshaping where real-world assets get tokenized.",
+        "whatToWatch": [
+          "Which chains are absorbing the lost RWA volume.",
+          "Whether the trend continues into 2027.",
+          "Any response from Ethereum ecosystem developers or institutions."
+        ],
+        "questions": [
+          "Over what time period did this share shift happen?",
+          "Which chains captured the volume?",
+          "Is the shift driven by cost, speed, or institutional preference?"
+        ],
+        "sources": [
+          {
+            "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+            "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+            "publisher": "The Block",
+            "publishedAt": "2026-12-31T17:00:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T17:00:00.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Article-cover-image-Free-metaphor-choice_Output_01_2026-12-29_14-36-36.png",
+        "badge": "Analysis",
+        "trendScore": 63,
+        "confidence": "medium"
+      },
+      {
+        "id": "crypto-de35e739f0",
+        "slug": "bitcoin-active-addresses-fall-11-in-a-week-to-lowest-since-2019",
+        "lane": "crypto",
+        "title": "Bitcoin fights to hold $50K as stocks slide and active addresses hit 7-year low",
+        "summary": "Bitcoin struggled to hold $50,000 as US stocks fell in the year's last trading session. CryptoSlate reports Bitcoin gave back about two-thirds of a recent rally after developers revised Bitcoin's quantum-resistance plan. Separately, Cointelegraph reports active addresses fell 11% in a week, the lowest level since 2019.",
+        "whyItMatters": "The pullback ties together macro risk-off sentiment, a technical debate over Bitcoin's quantum-upgrade path, and falling on-chain activity, three signals worth tracking together rather than as isolated price noise.",
+        "whatToWatch": [
+          "Further detail on the revised quantum-resistance plan.",
+          "Whether active addresses keep falling or stabilize.",
+          "Bitcoin's reaction if US equities keep falling into the new year."
+        ],
+        "questions": [
+          "What exactly changed in the quantum plan, and why did it trigger a price pullback?",
+          "Is the active-address decline a holiday effect or a deeper trend?",
+          "How correlated is Bitcoin with US stocks right now?"
+        ],
+        "sources": [
+          {
+            "title": "Bitcoin’s quantum upgrade could leave your coins exactly where they are",
+            "url": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
+            "publisher": "CryptoSlate",
+            "publishedAt": "2026-12-31T19:45:52.000Z"
+          },
+          {
+            "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+            "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+            "publisher": "Cointelegraph",
+            "publishedAt": "2026-12-31T17:32:01.000Z"
+          },
+          {
+            "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
+            "url": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
+            "publisher": "CryptoSlate",
+            "publishedAt": "2026-12-31T17:15:27.000Z"
+          },
+          {
+            "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+            "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+            "publisher": "Cointelegraph",
+            "publishedAt": "2026-12-31T10:25:50.000Z"
+          }
+        ],
+        "sourceCount": 2,
+        "publishedAt": "2026-12-31T10:25:50.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp",
+        "badge": "Markets",
+        "trendScore": 58,
+        "confidence": "medium"
+      },
+      {
+        "id": "crypto-c0267770ab",
+        "slug": "new-york-eases-stablecoin-listing-restrictions-dating-to-2023",
+        "lane": "crypto",
+        "title": "New York eases stablecoin listing restrictions dating to 2023",
+        "summary": "New York's regulator loosened stablecoin listing restrictions that had been in place since 2023, according to CryptoSlate. The change affects which stablecoins can be listed by New York-regulated entities. Details on the specific rule changes are limited in the initial report.",
+        "whyItMatters": "New York's regime has long set a de facto bar for stablecoin listings nationally, so easing restrictions could widen the field of stablecoins available to US users.",
+        "whatToWatch": [
+          "Which stablecoins gain listing eligibility under the new rules.",
+          "Whether this aligns with New York's broader stablecoin rule overhaul.",
+          "Reaction from exchanges and stablecoin issuers."
+        ],
+        "questions": [
+          "What specifically changed in the listing criteria?",
+          "Which stablecoins were previously excluded and now qualify?",
+          "Does this signal a broader loosening of New York's crypto stance?"
+        ],
+        "sources": [
+          {
+            "title": "New York eases stablecoin listing restrictions that have been in place since 2023",
+            "url": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
+            "publisher": "CryptoSlate",
+            "publishedAt": "2027-01-01T02:10:39.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2027-01-01T02:10:39.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/new-york-selective-wicket.webp",
+        "badge": "Regulatory",
+        "trendScore": 56,
+        "confidence": "low"
+      },
+      {
+        "id": "crypto-a09e52d2fd",
+        "slug": "crypto-industry-leaders-share-their-wish-lists-for-2027",
+        "lane": "crypto",
+        "title": "Crypto industry leaders share their wish lists for 2027",
+        "summary": "Cointelegraph rounded up comments from crypto industry leaders on what they want to see in 2027. The piece reflects industry priorities and predictions, not confirmed plans or announcements.",
+        "whyItMatters": "These roundups show where industry leaders are focusing attention, such as regulation or adoption, even though the comments are opinions, not commitments.",
+        "whatToWatch": [
+          "Whether any named priorities turn into concrete announcements during 2027.",
+          "Follow-up coverage naming specific leaders and their proposals."
+        ],
+        "questions": [
+          "Which leaders were quoted, and what did they specifically ask for?",
+          "How many of these wishes materialize by the end of 2027?"
+        ],
+        "sources": [
+          {
+            "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+            "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+            "publisher": "Cointelegraph",
+            "publishedAt": "2026-12-31T18:00:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T18:00:00.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2SP0FZHMAZC8J9H1XWRB6T/ethereum-10-year-anniversary-of-whitepaper-2.png",
+        "badge": "Analysis",
+        "trendScore": 53,
+        "confidence": "medium"
+      },
+      {
+        "id": "crypto-6ed58f8808",
+        "slug": "coinbase-can-report-bitcoin-cost-basis-on-tax-forms-without-sending-it",
+        "lane": "crypto",
+        "title": "Coinbase can report Bitcoin cost basis on tax forms without sending it to the IRS",
+        "summary": "Coinbase can include Bitcoin purchase cost information on customer tax forms without reporting that cost data to the IRS, according to CryptoSlate. The report does not detail the underlying rule or guidance behind this allowance.",
+        "whyItMatters": "Cost-basis reporting affects how crypto investors calculate capital gains and how much data exchanges must share with tax authorities.",
+        "whatToWatch": [
+          "Whether the IRS issues further guidance on crypto cost-basis reporting.",
+          "Whether other exchanges adopt the same approach.",
+          "How this affects investors' 2026 tax filings."
+        ],
+        "questions": [
+          "What rule or guidance allows this distinction?",
+          "Does this apply beyond Bitcoin to other assets on Coinbase?",
+          "Could the IRS change this policy later?"
+        ],
+        "sources": [
+          {
+            "title": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
+            "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+            "publisher": "CryptoSlate",
+            "publishedAt": "2026-12-31T20:50:03.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T20:50:03.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-bitcoin-carbon-copy.webp",
+        "badge": "Tax",
+        "trendScore": 52,
+        "confidence": "low"
       },
       {
         "id": "crypto-d9b56945a7",
         "slug": "new-york-updates-stablecoin-rules-ahead-of-genius-act-rollout",
         "lane": "crypto",
         "title": "New York aligns stablecoin rules with GENIUS Act ahead of January rollout",
-        "summary": "New York's financial regulator updated its stablecoin rules to match the federal GENIUS Act. The change comes ahead of a rollout set for January. The regulator says the new state regime now meets the federal standard.",
-        "whyItMatters": "New York regulates many major stablecoin issuers. Alignment with federal rules cuts compliance confusion for those firms.",
+        "summary": "New York's financial regulator overhauled its stablecoin rules to match the federal GENIUS Act standard, ahead of the law's rollout in January. The regulator says the new regime meets GENIUS Act requirements, per CoinDesk, The Block, and Cointelegraph.",
+        "whyItMatters": "Aligning state and federal stablecoin rules reduces regulatory uncertainty for issuers and could speed up compliant stablecoin launches in the largest US market.",
         "whatToWatch": [
-          "The January rollout date and any transition rules",
-          "Which issuers must adjust practices first"
+          "The GENIUS Act's rollout in January 2027.",
+          "Whether other states follow New York's alignment approach.",
+          "Which stablecoin issuers confirm compliance under the new regime."
         ],
         "questions": [
-          "How will the state regime interact with federal oversight going forward?",
-          "Do any current NY-chartered issuers need to change reserves or disclosures?"
+          "What specific rules changed to meet the GENIUS Act standard?",
+          "Will this affect stablecoins already operating under New York's prior regime?",
+          "How does this relate to New York's separate easing of listing restrictions?"
         ],
         "sources": [
           {
@@ -178,275 +313,283 @@
         ],
         "sourceCount": 3,
         "publishedAt": "2026-12-30T16:47:55.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
         "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB42T3PJ9BH36EEQKZFSBAQ5/hi-how-to-buy-usd-coin-usdc-in-united-states-2.png",
         "badge": "Regulatory",
-        "trendScore": 62,
+        "trendScore": 52,
         "confidence": "high"
       },
       {
-        "id": "crypto-dac931006d",
-        "slug": "bitcoin-etfs-draw-53m-in-inflows-on-penultimate-trading-day-of-2026",
+        "id": "crypto-85fde070c1",
+        "slug": "bitcoin-is-tracking-against-a-liquidity-signal-traders-watch-for-rally",
         "lane": "crypto",
-        "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-        "summary": "U.S. spot bitcoin ETFs took in $53 million in net inflows on the second-to-last trading day of 2026. No further detail on fund-level flows was reported.",
-        "whyItMatters": "ETF flows are a clean read on institutional demand, separate from short-term price swings.",
+        "title": "Bitcoin is tracking against a liquidity signal traders watch for rally calls",
+        "summary": "CryptoSlate reports Bitcoin is moving almost perfectly opposite to a liquidity signal that traders use to predict rallies. The report does not specify which liquidity measure it uses or over what period the correlation holds.",
+        "whyItMatters": "Liquidity-based signals are a common but unproven tool for timing crypto markets, so readers should treat this as one data point, not a forecast.",
         "whatToWatch": [
-          "Final 2026 flow totals",
-          "Flow trends in the first trading days of 2027"
+          "Whether the correlation holds as new liquidity data arrives.",
+          "Any named indicator or data source behind the claim."
         ],
         "questions": [
-          "Which specific funds drove the inflow?"
+          "Which specific liquidity signal is being referenced?",
+          "Is moving against the signal bullish or bearish by the traders' own logic?",
+          "How reliable has this signal been historically?"
         ],
         "sources": [
           {
-            "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-            "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-            "publisher": "Cointelegraph",
-            "publishedAt": "2026-12-31T08:38:29.000Z"
+            "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+            "url": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+            "publisher": "CryptoSlate",
+            "publishedAt": "2027-01-01T00:50:20.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-31T08:38:29.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4824V2PK2P4PSFCXS89MPH7/hi-time-is-our-best-friend-bitcoins-12-month-trajectory-to-etf.jpg",
-        "badge": "Markets",
-        "trendScore": 56,
-        "confidence": "medium"
-      },
-      {
-        "id": "crypto-d63866b017",
-        "slug": "bitcoin-briefly-tops-51k-as-350m-in-shorts-get-liquidated",
-        "lane": "crypto",
-        "title": "Bitcoin briefly tops $51K as $350M in shorts get liquidated",
-        "summary": "Bitcoin briefly rose above $51,000. The move triggered about $350 million in liquidated short positions. The report gives no stated cause for the spike.",
-        "whyItMatters": "Large liquidation events show how much leveraged betting still drives short-term bitcoin price swings, apart from underlying demand.",
-        "whatToWatch": [
-          "Whether the price holds above $51K or gives back the move"
-        ],
-        "questions": [
-          "What triggered the spike?",
-          "Was the move driven by spot buying or short-covering alone?"
-        ],
-        "sources": [
-          {
-            "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-            "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-            "publisher": "Cointelegraph",
-            "publishedAt": "2026-12-31T02:14:05.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T02:14:05.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg",
-        "badge": "Markets",
-        "trendScore": 55,
-        "confidence": "medium"
-      },
-      {
-        "id": "crypto-f4399dbef4",
-        "slug": "bitcoin-developer-defends-waystone-compromise-despite-nsa-warning",
-        "lane": "crypto",
-        "title": "Bitcoin developer defends 'Waystone' compromise despite NSA warning",
-        "summary": "A bitcoin developer is standing by a design choice called the Waystone compromise. This comes despite the NSA's recent warning about elliptic-curve algorithms at risk from AI. The source gives little detail on the compromise itself or who objects to it.",
-        "whyItMatters": "This dispute sits inside the same quantum-security debate now facing bitcoin and ethereum developers alike.",
-        "whatToWatch": [
-          "Response from other bitcoin developers",
-          "Any change to the proposal under NSA pressure"
-        ],
-        "questions": [
-          "What does the Waystone compromise actually change?",
-          "Who in the developer community disputes it, and why?"
-        ],
-        "sources": [
-          {
-            "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-            "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-            "publisher": "Cointelegraph",
-            "publishedAt": "2026-12-31T05:09:07.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T05:09:07.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB57QW1ECTR8D4DR70DA48GQ/stone-volatility-instability-balance-crypto-market-unstable-bitcoin-coin.jpg",
-        "badge": "Security",
-        "trendScore": 53,
-        "confidence": "medium"
-      },
-      {
-        "id": "crypto-de35e739f0",
-        "slug": "bitcoin-active-addresses-fall-11-in-a-week-to-lowest-since-2019",
-        "lane": "crypto",
-        "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-        "summary": "The number of active bitcoin addresses dropped 11% over one week. That is the lowest level since 2019. No cause is given in the report.",
-        "whyItMatters": "Falling active addresses can signal weaker network usage, a different signal from price and worth tracking on its own.",
-        "whatToWatch": [
-          "Whether the metric recovers in coming weeks",
-          "Any correlation with price action or on-chain activity"
-        ],
-        "questions": [
-          "What is driving the drop: holiday timing, layer-2 migration, or lower retail activity?"
-        ],
-        "sources": [
-          {
-            "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-            "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-            "publisher": "Cointelegraph",
-            "publishedAt": "2026-12-31T10:25:50.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T10:25:50.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB5QQMTYRZ7NQM7GDZZ9G7KQ/article-covers-246823-bitcoin-difficulty-drops-11-worst-2021-china-ban-960x640.webp",
+        "publishedAt": "2027-01-01T00:50:20.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-m2-metronome-timing.webp",
         "badge": "Analysis",
-        "trendScore": 52,
-        "confidence": "medium"
+        "trendScore": 50,
+        "confidence": "low"
       },
       {
-        "id": "crypto-70b667d881",
-        "slug": "the-block-s-2027-outlook-bitcoin-recovery-quantum-security-a-600b-stab",
+        "id": "crypto-5e5e60ae2d",
+        "slug": "crypto-treasury-firms-pivot-from-tokens-to-ai-data-centers",
         "lane": "crypto",
-        "title": "The Block's 2027 outlook: bitcoin recovery, quantum security, a $600B stablecoin market",
-        "summary": "The Block published a 2027 outlook piece covering three themes: a possible bitcoin price recovery, quantum security risk to crypto cryptography, and stablecoin market growth toward $600 billion. This is an analysis piece, not a news event.",
-        "whyItMatters": "These three themes now dominate the lane's news cycle, so the outlook frames what readers should watch into next year.",
+        "title": "Crypto treasury firms pivot from tokens to AI data centers",
+        "summary": "Decrypt reports that crypto treasury firms are shifting away from holding crypto tokens and moving into AI infrastructure, including data centers. The report frames this as a broader move out of crypto and into AI-related assets.",
+        "whyItMatters": "If treasury firms are rotating out of crypto holdings into AI infrastructure, it could signal a shift in how institutions view crypto as a treasury asset.",
         "whatToWatch": [
-          "How the quantum-security debate develops through Q1 2027",
-          "Stablecoin market size data as the year progresses"
+          "Which treasury firms are named as making this shift.",
+          "Whether more public companies disclose similar pivots.",
+          "Any effect on crypto markets if treasury selling increases."
         ],
         "questions": [
-          "What specific drivers support a $600 billion stablecoin market estimate?"
+          "Which specific firms made this move, and how large were the positions?",
+          "Is this a broad trend or a few isolated firms?",
+          "What happens to the crypto tokens these firms previously held?"
         ],
         "sources": [
           {
-            "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
-            "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
-            "publisher": "The Block",
-            "publishedAt": "2026-12-30T22:31:02.000Z"
+            "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+            "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+            "publisher": "Decrypt",
+            "publishedAt": "2026-12-31T18:01:03.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-30T22:31:02.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2297382972-scaled.jpg",
+        "publishedAt": "2026-12-31T18:01:03.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-11-gID_7.png@png",
+        "badge": "Markets",
+        "trendScore": 50,
+        "confidence": "low"
+      },
+      {
+        "id": "crypto-a0271c1a15",
+        "slug": "cryptoquant-bitcoin-could-reach-99-000-in-2027-depending-on-fed-and-qu",
+        "lane": "crypto",
+        "title": "CryptoQuant: Bitcoin could reach $99,000 in 2027, depending on Fed and quantum-risk developments",
+        "summary": "Analytics firm CryptoQuant says Bitcoin's price could reach $99,000 in 2027, contingent on Federal Reserve policy and developments around quantum-computing risk to Bitcoin, per The Block. This is a conditional forecast, not a guarantee.",
+        "whyItMatters": "Price targets from analytics firms draw wide attention, but this one rests on multiple uncertain variables, including Fed policy and an unresolved quantum-risk debate.",
+        "whatToWatch": [
+          "Federal Reserve rate decisions through 2027.",
+          "Progress on Bitcoin's quantum-resistance upgrade.",
+          "Whether CryptoQuant revises this forecast as conditions change."
+        ],
+        "questions": [
+          "What specific model or data underlies the $99,000 figure?",
+          "How does quantum-risk progress factor into the price model?",
+          "How have CryptoQuant's past forecasts performed?"
+        ],
+        "sources": [
+          {
+            "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+            "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+            "publisher": "The Block",
+            "publishedAt": "2026-12-31T19:01:38.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T19:01:38.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1312574813-scaled.jpg",
         "badge": "Analysis",
-        "trendScore": 52,
+        "trendScore": 49,
         "confidence": "medium"
       },
       {
-        "id": "crypto-6917134645",
-        "slug": "vitalik-buterin-details-ethereum-s-planned-switch-to-quantum-safe-wall",
+        "id": "crypto-f23d31eaf9",
+        "slug": "adam-back-bitcoin-should-protect-small-holdings-as-if-they-could-grow-",
         "lane": "crypto",
-        "title": "Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets",
-        "summary": "Ethereum co-founder Vitalik Buterin described how the network plans to move to quantum-safe wallet signatures. He said most of the work happens behind the scenes, without requiring major user action. No firm timeline was given in the report.",
-        "whyItMatters": "This is Ethereum's direct response to the quantum-threat warnings now coming from researchers and the NSA.",
+        "title": "Adam Back: Bitcoin should protect small holdings as if they could grow into fortunes",
+        "summary": "Blockstream's Adam Back said Bitcoin should protect small holdings with the same rigor as large ones, since small amounts today could become valuable later, according to CryptoSlate. The report gives limited detail on what specific protection measures Back is proposing.",
+        "whyItMatters": "Back is a prominent Bitcoin figure, and his comments add weight to ongoing discussions about wallet security and upgrade priorities, including the quantum-resistance debate.",
         "whatToWatch": [
-          "A published technical roadmap or timeline",
-          "Whether the switch requires a hard fork",
-          "Community and wallet-provider response"
+          "Whether Back proposes specific technical measures.",
+          "How this comment connects to Bitcoin's quantum-upgrade debate."
         ],
         "questions": [
-          "When does the migration start, and how long does it take?",
-          "Does this require action from existing wallet holders at any point?"
+          "What specific protections is Back calling for?",
+          "Is this related to the quantum-resistance plan discussed elsewhere this week?",
+          "Who would implement such protections, wallet providers or the protocol itself?"
         ],
         "sources": [
           {
-            "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
-            "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
-            "publisher": "The Block",
-            "publishedAt": "2026-12-30T22:00:42.000Z"
+            "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
+            "url": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
+            "publisher": "CryptoSlate",
+            "publishedAt": "2026-12-31T22:10:55.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-30T22:00:42.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/jonathan-borba-7omTiFYwZyY-unsplash-scaled.jpg",
-        "badge": "Protocol",
-        "trendScore": 52,
-        "confidence": "medium"
-      },
-      {
-        "id": "crypto-3e69232577",
-        "slug": "fake-android-vpn-app-stole-crypto-wallet-private-keys-kaspersky",
-        "lane": "crypto",
-        "title": "Fake Android VPN app stole crypto wallet private keys: Kaspersky",
-        "summary": "Kaspersky found a fake Android VPN app that gave attackers access to victims' crypto wallet private keys. The report does not state how many users were affected or which wallets were targeted.",
-        "whyItMatters": "This is a reminder that mobile malware remains a direct threat to retail wallet holders, separate from protocol-level hacks.",
-        "whatToWatch": [
-          "Whether Google removes the app from the Play Store",
-          "Further findings from Kaspersky on scale of impact"
-        ],
-        "questions": [
-          "How many users were affected?",
-          "Which wallet apps or chains were targeted?"
-        ],
-        "sources": [
-          {
-            "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
-            "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
-            "publisher": "The Block",
-            "publishedAt": "2026-12-31T14:54:45.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T14:54:45.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2024/07/20240710_Cypherpunks_News_1.jpg",
-        "badge": "Security",
-        "trendScore": 51,
-        "confidence": "medium"
-      },
-      {
-        "id": "crypto-8360627b4e",
-        "slug": "cambodia-detains-north-korean-man-over-fraud-tied-to-1-2b-in-bitcoin-t",
-        "lane": "crypto",
-        "title": "Cambodia detains North Korean man over fraud tied to $1.2B in bitcoin transfers",
-        "summary": "Cambodian authorities detained a North Korean national on fraud and money laundering charges. The charges are linked to a reported $1.2 billion in bitcoin transfers. This is based on a single report, and further details are not yet confirmed.",
-        "whyItMatters": "This feeds into ongoing concern about North Korea-linked networks using crypto to launder stolen funds and evade sanctions.",
-        "whatToWatch": [
-          "Formal charges and any extradition or prosecution process",
-          "Whether authorities link the case to known North Korean hacking groups"
-        ],
-        "questions": [
-          "Is this case connected to known groups such as Lazarus?",
-          "What happens next in the legal process?"
-        ],
-        "sources": [
-          {
-            "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
-            "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-            "publisher": "The Block",
-            "publishedAt": "2026-12-31T09:13:35.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T09:13:35.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/north-korea-jailed.png",
-        "badge": "Enforcement",
-        "trendScore": 51,
-        "confidence": "medium"
+        "publishedAt": "2026-12-31T22:10:55.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-protective-buffer-case.webp",
+        "trendScore": 48,
+        "confidence": "low"
       }
     ],
     "markets": [
       {
+        "id": "markets-e211b21a77",
+        "slug": "2026-in-money-the-best-and-worst-stocks-and-2027-questions-to-ask",
+        "lane": "markets",
+        "title": "2026 in money: the best and worst stocks, and 2027 questions to ask",
+        "summary": "MarketWatch and CNBC closed out 2026 with a look at reader-favorite money stories and the year's best and worst performing stocks. CNBC named its top three and bottom three stocks of the year and outlined what the laggards need to recover. The pieces raise financial questions for readers to carry into 2027.",
+        "whyItMatters": "Investors use year-end recaps to check their own portfolio against the market and to plan changes for the new year.",
+        "whatToWatch": [
+          "Full-year performance tables as 2026 closes",
+          "Early 2027 updates from the named laggard stocks"
+        ],
+        "questions": [
+          "Which specific stocks did CNBC name as the top and bottom performers?",
+          "What steps would turn the laggard stocks around?"
+        ],
+        "sources": [
+          {
+            "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+            "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+            "publisher": "MarketWatch Top Stories",
+            "publishedAt": "2026-12-31T23:07:00.000Z"
+          },
+          {
+            "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+            "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+            "publisher": "CNBC Markets",
+            "publishedAt": "2026-12-31T19:29:07.000Z"
+          }
+        ],
+        "sourceCount": 2,
+        "publishedAt": "2026-12-31T19:29:07.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://images.mktw.net/im-30559177",
+        "badge": "Analysis",
+        "trendScore": 66,
+        "confidence": "medium"
+      },
+      {
+        "id": "markets-762f2f9a1b",
+        "slug": "us-stocks-fall-for-a-fourth-straight-day-to-close-out-2026",
+        "lane": "markets",
+        "title": "US stocks fall for a fourth straight day to close out 2026",
+        "summary": "US stocks dropped on the last trading day of 2026, the fourth straight daily decline. The losses capped a weak end to the year for major indexes. Investing.com did not give the size of the drop or name the index that led it.",
+        "whyItMatters": "A four-day losing streak into year-end can set the tone for how investors position at the start of 2027.",
+        "whatToWatch": [
+          "The first trading sessions of 2027, for a rebound or more selling"
+        ],
+        "questions": [
+          "Which index or sector drove the fourth straight daily decline?",
+          "What caused the late-December selling?"
+        ],
+        "sources": [
+          {
+            "title": "US stocks stumble to end 2026, down for fourth straight day",
+            "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
+            "publisher": "Investing.com",
+            "publishedAt": "2027-01-01T08:48:24.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2027-01-01T08:48:24.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0IS_L.jpg",
+        "trendScore": 62,
+        "confidence": "low"
+      },
+      {
+        "id": "markets-d4971d3afe",
+        "slug": "bond-market-flashes-a-5-warning-for-stocks-and-the-economy-heading-int",
+        "lane": "markets",
+        "title": "Bond market flashes a 5% warning for stocks and the economy heading into 2027",
+        "summary": "MarketWatch reports the bond market is sending a warning tied to the 5% level, a threshold seen as a risk point for stocks and the wider economy. The signal comes as 2026 ends and investors weigh the path for rates in 2027.",
+        "whyItMatters": "Bond yields near 5% have pressured stock valuations before and raised borrowing costs across the economy.",
+        "whatToWatch": [
+          "Treasury yield moves in early 2027",
+          "Fed commentary on rates at the next meeting"
+        ],
+        "questions": [
+          "Which bond yield is at the center of this warning?",
+          "How have stocks reacted to past 5% yield crossings?"
+        ],
+        "sources": [
+          {
+            "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+            "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+            "publisher": "MarketWatch Top Stories",
+            "publishedAt": "2026-12-31T18:43:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T18:43:00.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://images.mktw.net/im-85447883",
+        "trendScore": 59,
+        "confidence": "medium"
+      },
+      {
+        "id": "markets-02f2f3cc44",
+        "slug": "nvidia-stock-posts-its-worst-year-since-2022-but-analysts-bet-on-a-202",
+        "lane": "markets",
+        "title": "Nvidia stock posts its worst year since 2022, but analysts bet on a 2027 comeback",
+        "summary": "Nvidia shares had their worst annual performance since 2022. Despite the weak year, MarketWatch reports that analysts are betting on a comeback for the stock in 2027.",
+        "whyItMatters": "Nvidia's stock swings affect the wider AI and chip trade that has driven much of the market's recent gains.",
+        "whatToWatch": [
+          "Analyst price target updates heading into 2027",
+          "Nvidia's next earnings report"
+        ],
+        "questions": [
+          "What drove Nvidia's decline after its earlier strong run?",
+          "What specific catalysts do analysts expect in 2027?"
+        ],
+        "sources": [
+          {
+            "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+            "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+            "publisher": "MarketWatch Top Stories",
+            "publishedAt": "2026-12-31T20:35:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T20:35:00.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://images.mktw.net/im-65317343",
+        "trendScore": 56,
+        "confidence": "medium"
+      },
+      {
         "id": "markets-0c1fe03dee",
         "slug": "court-ruling-deals-blow-to-one-of-crypto-s-biggest-trades",
         "lane": "markets",
-        "title": "Court ruling disrupts one of crypto's most popular trades",
-        "summary": "A court ruling has disrupted one of the crypto market's most popular trades, according to CNBC. The report does not name the trade, the court, or the parties involved. The decision adds fresh legal risk for traders who held that position.",
-        "whyItMatters": "Crypto traders watch court rulings closely, since a single decision can force a fast unwind of a widely held, often leveraged trade.",
+        "title": "Court ruling deals a blow to a popular crypto trade",
+        "summary": "CNBC reports a court ruling has undercut one of the crypto market's most popular trades. The available reporting does not name the court or describe the trade in detail.",
+        "whyItMatters": "Legal rulings can quickly unwind crypto strategies that traders have built large positions around.",
         "whatToWatch": [
-          "Market reaction in crypto prices and trading volumes",
-          "Whether the ruling is appealed",
-          "More detail on which trade and which court are involved"
+          "Market reaction in the affected crypto tokens or products",
+          "Possible appeals or regulatory follow-up"
         ],
         "questions": [
-          "Which specific trade does the ruling affect?",
-          "Which court issued the decision?",
-          "Does an appeal change the outcome?"
+          "Which court issued the ruling, and what trade does it target?",
+          "Which crypto assets or products are affected?"
         ],
         "sources": [
           {
@@ -458,338 +601,226 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-31T12:27:24.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
         "imageUrl": "https://image.cnbcfm.com/api/v1/image/108579095-1798636289263-gettyimages-2293925202-TSCHNEIDER_72430_Hyperliquid_P8900885.jpeg?v=1798636332&w=1920&h=1080",
-        "badge": "Breaking",
-        "trendScore": 64,
-        "confidence": "medium"
-      },
-      {
-        "id": "markets-64eeb955b1",
-        "slug": "cnbc-s-top-10-things-to-watch-in-the-stock-market-thursday",
-        "lane": "markets",
-        "title": "CNBC's top 10 things to watch in the stock market Thursday",
-        "summary": "CNBC's Investing Club published its daily list of the top 10 things to watch in the stock market on Thursday. The piece previews the session for traders ahead of the opening bell. No further detail on the list's contents is available here.",
-        "whyItMatters": "Daily watch lists like this one help investors set an agenda before the market opens.",
-        "whatToWatch": [
-          "Thursday's trading session and the items on CNBC's list"
-        ],
-        "questions": [
-          "What specific stocks or events make the list?"
-        ],
-        "sources": [
-          {
-            "title": "Our top 10 things to watch in the stock market Thursday",
-            "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-            "publisher": "CNBC Markets",
-            "publishedAt": "2026-12-31T14:07:36.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T14:07:36.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108577710-1798468092024-gettyimages-2310719563-AFP_E3DR3RT.jpeg?v=1798468294&w=1920&h=1080",
-        "badge": "Analysis",
-        "trendScore": 60,
-        "confidence": "medium"
-      },
-      {
-        "id": "markets-2e9bbc1192",
-        "slug": "canada-s-stock-market-holds-flat-on-new-year-s-eve-up-11-4-for-the-yea",
-        "lane": "markets",
-        "title": "Canada's stock market holds flat on New Year's Eve, up 11.4% for the year",
-        "summary": "Canadian stocks traded flat on New Year's Eve, Investing.com reports. The market is on course to close 2026 with an 11.4% annual gain. The quiet session caps a strong year for Canadian equities.",
-        "whyItMatters": "An 11.4% annual gain marks a strong year for Canadian stocks and sets the bar for 2027.",
-        "whatToWatch": [
-          "The final close of 2026 trading",
-          "Early 2027 trading direction"
-        ],
-        "questions": [
-          "Which sectors drove most of the 11.4% gain?"
-        ],
-        "sources": [
-          {
-            "title": "Canada stocks flat on New Year’s Eve, on course to log 11.4% annual gain",
-            "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
-            "publisher": "Investing.com",
-            "publishedAt": "2026-12-31T22:40:05.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T22:40:05.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://content-media.investing.com/news/LYNXMPECBE0OL_M.jpg",
-        "trendScore": 57,
-        "confidence": "low"
-      },
-      {
-        "id": "markets-30a53bd1ad",
-        "slug": "is-the-stock-market-open-on-new-year-s-eve-and-new-year-s-day",
-        "lane": "markets",
-        "title": "Is the stock market open on New Year's Eve and New Year's Day?",
-        "summary": "MarketWatch published a guide on stock market hours over the New Year's holiday. It covers whether markets are open on New Year's Eve and New Year's Day. The guide helps traders plan around the holiday schedule.",
-        "whyItMatters": "Traders need accurate holiday hours to plan trades and avoid missing a session.",
-        "whatToWatch": [
-          "Market open and close times on December 31 and January 1"
-        ],
-        "questions": [],
-        "sources": [
-          {
-            "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-            "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-            "publisher": "MarketWatch Top Stories",
-            "publishedAt": "2026-12-31T14:27:00.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T14:27:00.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://images.mktw.net/im-59909071",
-        "badge": "Explainer",
-        "trendScore": 56,
-        "confidence": "medium"
-      },
-      {
-        "id": "markets-135a92db90",
-        "slug": "treasury-yields-edge-lower-as-investors-digest-fed-minutes",
-        "lane": "markets",
-        "title": "Short-term Treasury yields edge lower as investors parse Fed minutes",
-        "summary": "Short-term Treasury yields moved lower, CNBC reports, as investors weighed the latest Federal Reserve meeting minutes. The move suggests traders are adjusting their view on the Fed's near-term rate path. The report does not detail moves in longer-dated yields.",
-        "whyItMatters": "Treasury yield moves after Fed minutes show how markets read the central bank's next rate decision.",
-        "whatToWatch": [
-          "Further Fed commentary on rate policy",
-          "Upcoming economic data that could shift rate expectations"
-        ],
-        "questions": [
-          "What specific signal in the minutes drove the yield move?"
-        ],
-        "sources": [
-          {
-            "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-            "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-            "publisher": "CNBC Markets",
-            "publishedAt": "2026-12-30T21:17:47.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-30T21:17:47.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
-        "badge": "Rates",
-        "trendScore": 56,
-        "confidence": "medium"
-      },
-      {
-        "id": "markets-5985c73ae7",
-        "slug": "copper-prices-jump-after-trump-sets-15-tariff-on-refined-copper",
-        "lane": "markets",
-        "title": "Copper prices jump after Trump sets 15% tariff on refined copper",
-        "summary": "Copper prices surged after President Trump imposed a 15% tariff on refined copper, CNBC reports. The tariff raises the cost of imported refined copper. The move could raise costs for industries that depend on the metal, such as construction and manufacturing.",
-        "whyItMatters": "Copper is a key input for construction and manufacturing, so a tariff-driven price jump raises costs across the economy.",
-        "whatToWatch": [
-          "Copper price moves in the days ahead",
-          "Any response from countries that supply refined copper"
-        ],
-        "questions": [
-          "Which countries supply the refined copper subject to the tariff?",
-          "How will manufacturers absorb the higher cost?"
-        ],
-        "sources": [
-          {
-            "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-            "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-            "publisher": "CNBC Markets",
-            "publishedAt": "2026-12-31T13:11:15.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T13:11:15.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/106192906-1571659618719gettyimages-976188470.jpeg?v=1798722607&w=1920&h=1080",
-        "badge": "Tariffs",
-        "trendScore": 55,
-        "confidence": "medium"
-      },
-      {
-        "id": "markets-660aa0ff6f",
-        "slug": "pharma-stocks-face-a-testing-year-ahead-cheaper-glp-1s-cancer-trials-a",
-        "lane": "markets",
-        "title": "Pharma stocks face a testing year ahead: cheaper GLP-1s, cancer trials, and patent cliffs",
-        "summary": "CNBC reports that pharmaceutical stocks, after a strong run, face a harder year ahead. Pressures include cheaper GLP-1 weight-loss drugs, upcoming cancer trial results, and patent cliffs on major drugs. The combination could test the sector's recent gains.",
-        "whyItMatters": "Patent cliffs and new competition can swing pharma earnings fast, and the sector carries heavy weight in many portfolios.",
-        "whatToWatch": [
-          "Cancer trial results due in the coming year",
-          "Pricing moves on GLP-1 drugs",
-          "Patent expirations on key drugs"
-        ],
-        "questions": [
-          "Which specific drugs face the nearest patent cliffs?",
-          "How much could cheaper GLP-1 competition cut into current leaders' sales?"
-        ],
-        "sources": [
-          {
-            "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-            "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-            "publisher": "CNBC Markets",
-            "publishedAt": "2026-12-31T06:00:01.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T06:00:01.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108193079-1756818165651-gettyimages-2173105112-ln1_9592_vlmu2qvy.jpeg?v=1758868644&w=1920&h=1080",
-        "badge": "Pharma",
+        "badge": "Regulatory",
         "trendScore": 54,
         "confidence": "medium"
       },
       {
-        "id": "markets-24f2093c98",
-        "slug": "international-bancshares-hits-52-week-low-at-57-32",
+        "id": "markets-f4c8e1b271",
+        "slug": "trump-raises-tariffs-on-canadian-autos-to-35",
         "lane": "markets",
-        "title": "International Bancshares hits 52-week low at $57.32",
-        "summary": "Shares of International Bancshares Corporation fell to a 52-week low of $57.32, Investing.com reports. The report does not give a specific reason for the decline. The stock joins a run of regional bank names touching fresh lows.",
-        "whyItMatters": "A 52-week low in a regional bank can signal investor concern about credit quality or rate pressure in that sector.",
+        "title": "Trump raises tariffs on Canadian autos to 35%",
+        "summary": "The Trump administration raised tariffs on Canadian auto imports to 35%, CNBC reports. The move escalates trade tension between the US and Canada.",
+        "whyItMatters": "Higher auto tariffs raise costs for automakers and suppliers with supply chains that cross the US-Canada border.",
         "whatToWatch": [
-          "Whether the stock stabilizes or falls further",
-          "Any company news or earnings that could explain the move"
+          "Canada's response to the tariff increase",
+          "Reaction in automaker stocks with Canadian operations"
         ],
         "questions": [
-          "What is driving the decline in International Bancshares shares?"
+          "What prompted the increase to 35%?",
+          "Will Canada retaliate with its own tariffs?"
         ],
         "sources": [
           {
-            "title": "International Bancshares Corporation stock hits 52-week low at $57.32",
-            "url": "https://www.investing.com/news/company-news/international-bancshares-corporation-stock-hits-52week-low-at-5732-93CH-5108828",
-            "publisher": "Investing.com",
-            "publishedAt": "2026-12-31T22:44:23.000Z"
+            "title": "Trump hikes Canada auto tariffs to 35%",
+            "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+            "publisher": "CNBC Markets",
+            "publishedAt": "2026-12-31T23:22:08.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-31T22:44:23.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://content-media.investing.com/news/LYNXMPEM310T5_1200_L.jpg",
-        "badge": "52-Week Low",
+        "publishedAt": "2026-12-31T23:22:08.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108579789-1798756159409-gettyimages-2208844252-CANADA-NIAGARA_FALLS-US-AUTO_IMPORTS-COUNTERMEASURES.jpeg?v=1798756290&w=1920&h=1080",
+        "badge": "Breaking",
+        "trendScore": 53,
+        "confidence": "medium"
+      },
+      {
+        "id": "markets-08041edcd6",
+        "slug": "mortgage-rates-above-7-weigh-on-buyers-with-little-relief-expected-in-",
+        "lane": "markets",
+        "title": "Mortgage rates above 7% weigh on buyers, with little relief expected in 2027",
+        "summary": "Mortgage rates stayed above 7% through 2026, making it a tough year for home buyers, MarketWatch and CNBC report. CNBC's 2027 housing forecast covers mortgage rates, home prices, and the possible effect of AI on the market.",
+        "whyItMatters": "Mortgage rates near 7% keep home buying out of reach for many buyers and shape demand across the housing market.",
+        "whatToWatch": [
+          "Mortgage rate moves in early 2027",
+          "2027 home price forecasts from CNBC's outlook"
+        ],
+        "questions": [
+          "What would it take for mortgage rates to fall meaningfully in 2027?",
+          "How might AI affect the housing market, as the forecast suggests?"
+        ],
+        "sources": [
+          {
+            "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+            "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+            "publisher": "MarketWatch Top Stories",
+            "publishedAt": "2026-12-31T19:21:00.000Z"
+          },
+          {
+            "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+            "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+            "publisher": "CNBC Markets",
+            "publishedAt": "2026-12-31T18:06:35.000Z"
+          }
+        ],
+        "sourceCount": 2,
+        "publishedAt": "2026-12-31T18:06:35.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://images.mktw.net/im-00756195",
+        "trendScore": 53,
+        "confidence": "medium"
+      },
+      {
+        "id": "markets-4ca95e7aca",
+        "slug": "energy-investing-outlook-for-2027-four-themes-to-watch",
+        "lane": "markets",
+        "title": "Energy investing outlook for 2027: four themes to watch",
+        "summary": "CNBC lays out four themes for energy investors to watch in 2027. The available reporting gives the headline framing but does not detail the themes.",
+        "whyItMatters": "Energy sector positioning affects portfolios tied to oil, gas, and the wider commodity cycle.",
+        "whatToWatch": [
+          "Energy sector performance in early 2027",
+          "Further reporting that details the four themes"
+        ],
+        "questions": [
+          "What are the four specific themes CNBC identifies?",
+          "Which energy subsectors does the outlook favor for 2027?"
+        ],
+        "sources": [
+          {
+            "title": "Energy investing outlook for 2027: Four themes to watch",
+            "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+            "publisher": "CNBC Markets",
+            "publishedAt": "2026-12-31T17:02:05.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T17:02:05.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108319678-17811083552026-06-10t161709z_1599591530_rc2tplanb7qd_rtrmadp_0_usa-solar-qcells.jpeg?v=1781108463&w=1920&h=1080",
+        "badge": "Analysis",
+        "trendScore": 53,
+        "confidence": "medium"
+      },
+      {
+        "id": "markets-9b66543ed1",
+        "slug": "dss-director-chan-heng-fai-ambrose-reports-stock-trades",
+        "lane": "markets",
+        "title": "DSS director Chan Heng Fai Ambrose reports stock trades",
+        "summary": "Investing.com reports that DSS director Chan Heng Fai Ambrose filed a disclosure of stock trades. The available reporting does not give the size or direction of the trades.",
+        "whyItMatters": "Insider trade filings can signal how a company's own leadership views its stock's near-term prospects.",
+        "whatToWatch": [
+          "The filed details of the trade size and direction"
+        ],
+        "questions": [
+          "Did Chan Heng Fai Ambrose buy or sell, and how many shares?",
+          "What prompted the disclosed trade?"
+        ],
+        "sources": [
+          {
+            "title": "DSS director Chan Heng Fai Ambrose reports stock trades",
+            "url": "https://www.investing.com/news/insider-trading-news/dss-director-chan-heng-fai-ambrose-reports-stock-trades-93CH-5109623",
+            "publisher": "Investing.com",
+            "publishedAt": "2027-01-01T10:45:59.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2027-01-01T10:45:59.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg",
         "trendScore": 52,
         "confidence": "low"
       },
       {
-        "id": "markets-a74436603b",
-        "slug": "why-is-applovin-stock-sliding-today",
+        "id": "markets-4cc69274a4",
+        "slug": "us-raises-canadian-auto-tariffs-deepening-the-trade-war",
         "lane": "markets",
-        "title": "Why is AppLovin stock sliding today?",
-        "summary": "Shares of AppLovin fell during the trading session, Investing.com reports. The supplied report does not state a specific cause for the decline. The move adds to scrutiny of the ad-tech stock's recent swings.",
-        "whyItMatters": "AppLovin has been a volatile, closely watched name, so a slide draws attention from traders tracking ad-tech stocks.",
+        "title": "US raises Canadian auto tariffs, deepening the trade war",
+        "summary": "Investing.com reports that the US raised tariffs on Canadian autos, intensifying the trade dispute between the two countries. The increase adds to existing trade tension heading into 2027.",
+        "whyItMatters": "An escalating US-Canada trade war raises automaker costs and threatens supply chains that cross the border.",
         "whatToWatch": [
-          "Any company statement explaining the drop",
-          "Trading volume and whether the decline continues"
+          "Canada's retaliatory measures, if any",
+          "Further tariff actions from the US"
         ],
         "questions": [
-          "What specific news or data triggered the slide?"
+          "How large is the new rate compared to the prior tariff?",
+          "Which automakers are most exposed?"
         ],
         "sources": [
           {
-            "title": "Why is Applovin stock sliding today?",
-            "url": "https://www.investing.com/news/stock-market-news/why-is-applovin-stock-sliding-today-93CH-5108827",
+            "title": "US raises tariff on Canadian autos, intensifying trade war",
+            "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
             "publisher": "Investing.com",
-            "publishedAt": "2026-12-31T22:42:46.000Z"
+            "publishedAt": "2027-01-01T10:30:23.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-31T22:42:46.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://content-media.investing.com/news/LYNXNPEC180BO_M.jpg",
-        "badge": "Movers",
+        "publishedAt": "2027-01-01T10:30:23.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0YK_L.jpg",
+        "badge": "Breaking",
         "trendScore": 52,
         "confidence": "low"
       },
       {
-        "id": "markets-fde0ea18d6",
-        "slug": "assurant-hits-52-week-low-at-15-72",
+        "id": "markets-3b70913ea3",
+        "slug": "cathie-wood-s-ark-sells-amazon-buys-bullish-and-coinbase",
         "lane": "markets",
-        "title": "Assurant hits 52-week low at $15.72",
-        "summary": "Shares of Assurant fell to a 52-week low of $15.72, Investing.com reports. The report does not give a specific reason for the drop. The decline adds Assurant to the list of stocks closing out the year at fresh lows.",
-        "whyItMatters": "A 52-week low can flag investor concern about an insurer's earnings or outlook heading into the new year.",
+        "title": "Cathie Wood's ARK sells Amazon, buys Bullish and Coinbase",
+        "summary": "Cathie Wood's ARK Invest sold shares of Amazon and bought shares of Bullish and Coinbase, Investing.com reports. The trades mark a shift in ARK's fund holdings.",
+        "whyItMatters": "ARK's trades are closely watched as a signal of Cathie Wood's view on tech, crypto, and exchange stocks.",
         "whatToWatch": [
-          "Whether Assurant shares stabilize or decline further",
-          "Any upcoming earnings or guidance update"
+          "Further ARK fund disclosures for more position changes",
+          "Coinbase and Bullish stock reaction to the reported buying"
         ],
         "questions": [
-          "What is behind Assurant's decline to a new low?"
+          "Which ARK funds made these trades, and in what size?",
+          "What is the rationale behind the Amazon sale?"
         ],
         "sources": [
           {
-            "title": "Assurant stock hits 52-week low at $15.72",
-            "url": "https://www.investing.com/news/company-news/assurant-stock-hits-52week-low-at-1572-93CH-5108826",
+            "title": "Cathie Wood’s ARK sells Amazon stock, buys Bullish and Coinbase",
+            "url": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
             "publisher": "Investing.com",
-            "publishedAt": "2026-12-31T22:42:34.000Z"
+            "publishedAt": "2027-01-01T09:17:43.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-31T22:42:34.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://content-media.investing.com/news/LYNXMPEM521KY_1200_L.jpg",
-        "badge": "52-Week Low",
+        "publishedAt": "2027-01-01T09:17:43.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://content-media.investing.com/news/LYNXMPEM3E1BM_1200_L.jpg",
         "trendScore": 52,
         "confidence": "low"
       },
       {
-        "id": "markets-7e1820284c",
-        "slug": "live-oak-bancshares-hits-52-week-low-at-27-18",
+        "id": "markets-c11ad3f570",
+        "slug": "glenbrook-capital-buys-41-454-in-senestech-stock",
         "lane": "markets",
-        "title": "Live Oak Bancshares hits 52-week low at $27.18",
-        "summary": "Shares of Live Oak Bancshares fell to a 52-week low of $27.18, Investing.com reports. The report does not specify a cause for the move. The bank's stock joins other regional lenders touching fresh lows.",
-        "whyItMatters": "Fresh lows in regional bank stocks can point to broader worries about credit quality or interest rate pressure.",
+        "title": "Glenbrook Capital buys $41,454 in SenesTech stock",
+        "summary": "Investing.com reports that Glenbrook Capital purchased $41,454 worth of SenesTech stock. The filing is a small disclosure with limited further detail.",
+        "whyItMatters": "Even small disclosed purchases can draw attention from investors who track SenesTech, a thinly covered stock.",
         "whatToWatch": [
-          "Whether the stock finds support or extends its decline",
-          "Any company news that could explain the drop"
+          "Further disclosed trades from Glenbrook Capital in SenesTech"
         ],
         "questions": [
-          "What is driving Live Oak Bancshares shares lower?"
+          "What is Glenbrook Capital's stake in SenesTech after this purchase?",
+          "What is the rationale behind the purchase?"
         ],
         "sources": [
           {
-            "title": "Live Oak Bancshares stock hits 52-week low at 27.18 USD",
-            "url": "https://www.investing.com/news/company-news/live-oak-bancshares-stock-hits-52week-low-at-2718-usd-93CH-5108825",
+            "title": "Glenbrook Capital buys $41,454 in SenesTech stock",
+            "url": "https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
             "publisher": "Investing.com",
-            "publishedAt": "2026-12-31T22:41:26.000Z"
+            "publishedAt": "2027-01-01T09:15:59.000Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-31T22:41:26.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://content-media.investing.com/news/LYNXMPEM502AK_1200_L.jpg",
-        "badge": "52-Week Low",
-        "trendScore": 52,
-        "confidence": "low"
-      },
-      {
-        "id": "markets-50c0b68c08",
-        "slug": "why-is-anthropic-stock-sliding-today",
-        "lane": "markets",
-        "title": "Why is Anthropic stock sliding today?",
-        "summary": "Investing.com reports that Anthropic stock declined during trading. The report does not give a specific reason for the move. Further detail on the shares and the cause of the decline is not available here.",
-        "whyItMatters": "A reported decline in Anthropic shares draws interest given the company's high profile in the AI sector.",
-        "whatToWatch": [
-          "Confirmation of the listing and ticker involved",
-          "Any statement explaining the move"
-        ],
-        "questions": [
-          "Under what ticker or listing does Anthropic stock trade?",
-          "What caused today's decline?"
-        ],
-        "sources": [
-          {
-            "title": "Why is Anthropic stock sliding today?",
-            "url": "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-sliding-today-93CH-5108824",
-            "publisher": "Investing.com",
-            "publishedAt": "2026-12-31T22:40:58.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T22:40:58.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://content-media.investing.com/news/LYNXNPEC0D0AP_M.jpg",
-        "badge": "Movers",
+        "publishedAt": "2027-01-01T09:15:59.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
         "trendScore": 52,
         "confidence": "low"
       }
@@ -915,22 +946,142 @@
             "Record per-task runtime and token cost so expensive stages can be redesigned"
           ]
         },
-        "updatedAt": "2026-12-31T14:58:22.530Z"
+        "updatedAt": "2027-01-01T03:00:48.999Z"
+      },
+      {
+        "id": "ai-289ee55cfa",
+        "slug": "ask-hn-what-explains-anthropic-s-recent-unpopular-decisions",
+        "lane": "ai",
+        "title": "Ask HN: What Explains Anthropic's Recent Unpopular Decisions?",
+        "summary": "A Hacker News thread asks why Anthropic made several decisions that upset users recently. Commenters debate the cause, but no single confirmed reason emerges. The post reflects a broader pattern of user frustration with the company.",
+        "whyItMatters": "Public friction with a leading AI lab can affect trust and adoption, especially alongside other user complaints in this lane.",
+        "whatToWatch": [
+          "Whether Anthropic issues a public response",
+          "Whether the pattern of complaints continues"
+        ],
+        "questions": [
+          "What specific decisions drive the frustration?",
+          "Is this a vocal minority or a wider trend?"
+        ],
+        "sources": [
+          {
+            "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+            "url": "https://news.ycombinator.com/item?id=51140488",
+            "publisher": "Hacker News",
+            "publishedAt": "2026-12-31T23:58:38Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T23:58:38Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "badge": "Discussion",
+        "trendScore": 52,
+        "confidence": "low"
+      },
+      {
+        "id": "ai-46ef7cd5c1",
+        "slug": "grok-5-beats-neon-ranks-3-overall-and-1-in-knowledge-work",
+        "lane": "ai",
+        "title": "Grok 5 Beats Neon, Ranks #3 Overall and #1 in Knowledge Work",
+        "summary": "Latent Space's AI News roundup reports that Grok 5 now beats a model called Neon on its benchmark. Grok 5 ranks third overall and first in knowledge work and AI research tasks. The roundup frames this as a return to the frontier for the model's maker.",
+        "whyItMatters": "A benchmark shift like this changes which lab looks ahead in the race for frontier models.",
+        "whatToWatch": [
+          "Further benchmark updates from other evaluators",
+          "Responses from rival labs"
+        ],
+        "questions": [
+          "What benchmark produces this ranking?",
+          "How reliable is a ranking from a single roundup?"
+        ],
+        "sources": [
+          {
+            "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+            "url": "https://latent.space/p/ainews-grok-5/",
+            "publisher": "Latent Space",
+            "publishedAt": "2027-01-01T02:03:22.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2027-01-01T02:03:22.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://latent.space/og/card/post/ainews-grok-5/ea57a88135908474f4bcff972c14fd5c4bd18097638fd258511e5879a9f141bb.png",
+        "badge": "Benchmark",
+        "trendScore": 51,
+        "confidence": "low"
+      },
+      {
+        "id": "ai-90f724a692",
+        "slug": "river-1-base-new-2-66-trillion-parameter-open-weight-model-surfaces",
+        "lane": "ai",
+        "title": "River-1-Base: New 2.66 Trillion-Parameter Open-Weight Model Surfaces",
+        "summary": "A new open-weight model called River-1-Base surfaced, with a reported 2.66 trillion parameters. Hacker News users discussed the release, but details beyond the parameter count are not yet confirmed.",
+        "whyItMatters": "Large open-weight releases test how far open strategies can match closed frontier labs.",
+        "whatToWatch": [
+          "An official announcement or paper",
+          "Independent benchmark results",
+          "The model's license terms"
+        ],
+        "questions": [
+          "Who trained this model?",
+          "How does it perform against other open models?"
+        ],
+        "sources": [
+          {
+            "title": "River-1-Base: 2.66T-parameter open-weight model",
+            "url": "https://river.ai/river-1-base",
+            "publisher": "Hacker News",
+            "publishedAt": "2026-12-31T18:35:42Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T18:35:42Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+        "badge": "Release",
+        "trendScore": 45,
+        "confidence": "low"
+      },
+      {
+        "id": "ai-b088478632",
+        "slug": "latent-space-s-2026-year-in-review-with-gergely-orosz",
+        "lane": "ai",
+        "title": "Latent Space's 2026 Year in Review, with Gergely Orosz",
+        "summary": "Latent Space published a year-in-review episode, \"Creating Luck,\" featuring Gergely Orosz. The episode recaps the biggest AI stories of 2026.",
+        "whyItMatters": "It gives readers a condensed look back at the year's major AI developments.",
+        "whatToWatch": [],
+        "questions": [
+          "Which 2026 story will matter most in 2027?"
+        ],
+        "sources": [
+          {
+            "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+            "url": "https://latent.space/p/2026-recap/",
+            "publisher": "Latent Space",
+            "publishedAt": "2026-12-31T21:37:40.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T21:37:40.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://i.ytimg.com/vi/yqnEXp6Zsi0/maxresdefault.jpg",
+        "badge": "Recap",
+        "trendScore": 43,
+        "confidence": "low"
       },
       {
         "id": "ai-d1da8a168b",
         "slug": "gnu-project-told-do-not-submit-llm-generated-code-to-packages",
         "lane": "ai",
-        "title": "GNU Project Told: Do Not Submit LLM-Generated Code to Packages",
-        "summary": "A Hacker News post argues that GNU package maintainers should not accept code generated by large language models. The post frames this as a formal request about code provenance, not just a personal opinion. The source does not say which specific projects or maintainers back the position.",
-        "whyItMatters": "The request shows rising friction between AI-assisted coding and open-source governance over code origin, licensing, and trust.",
+        "title": "GNU Project Urges Maintainers Not to Install LLM-Generated Code",
+        "summary": "The GNU project published guidance that asks maintainers not to install LLM-generated code into GNU packages. Hacker News shared the post. It reflects ongoing concern in the free software community about AI-written contributions.",
+        "whyItMatters": "A foundational open-source body's stance against AI-generated code could shape policy at other free-software projects.",
         "whatToWatch": [
-          "Whether GNU issues a formal, project-wide policy statement",
-          "Whether other open-source projects adopt similar rules"
+          "Whether other open-source projects adopt a similar stance",
+          "Any formal change to GNU's contribution rules"
         ],
         "questions": [
-          "Is this an official GNU policy or one contributor's opinion?",
-          "What legal or quality concerns drive the request?"
+          "What specific risk drove this guidance: licensing, quality, or provenance?",
+          "Is this a binding rule or a recommendation?"
         ],
         "sources": [
           {
@@ -942,25 +1093,56 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-31T12:16:33Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
         "badge": "Policy",
-        "trendScore": 52,
+        "trendScore": 42,
+        "confidence": "low"
+      },
+      {
+        "id": "ai-34f8638aa5",
+        "slug": "microsoft-s-ai-chief-shares-15-predictions-for-2027",
+        "lane": "ai",
+        "title": "Microsoft's AI Chief Shares 15 Predictions for 2027",
+        "summary": "Mustafa Suleyman, Microsoft's AI chief, published 15 predictions for 2027. Hacker News covered the post. Available coverage does not detail the individual predictions.",
+        "whyItMatters": "Predictions from a top Microsoft AI executive help set industry expectations for the coming year.",
+        "whatToWatch": [
+          "The full list of predictions",
+          "How they compare with other lab leaders' forecasts",
+          "Which predictions prove true through 2027"
+        ],
+        "questions": [
+          "What are the 15 specific predictions?",
+          "How do they differ from last year's forecasts?"
+        ],
+        "sources": [
+          {
+            "title": "Microsoft's AI Chief: 15 predictions for 2027",
+            "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+            "publisher": "Hacker News",
+            "publishedAt": "2026-12-31T16:34:00Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T16:34:00Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "badge": "Commentary",
+        "trendScore": 40,
         "confidence": "low"
       },
       {
         "id": "ai-9850b68c76",
         "slug": "fediverse-user-says-they-took-960-from-lemmy-ai-spambots",
         "lane": "ai",
-        "title": "Fediverse User Says They Took $960 From Lemmy AI Spambots",
-        "summary": "A Hacker News post describes exploiting AI-driven spambots on the Lemmy instance lemmy.1095.me, taking $960 from them. The post implies the bots ran an automated scam or monetization scheme that the author turned back on them. The source gives no further verified detail on the method.",
-        "whyItMatters": "It signals that AI-generated spam and bot-driven scams are common enough on fediverse platforms that users now actively target and exploit them.",
+        "title": "Hacker News User Describes Taking $960 From Lemmy Spambots",
+        "summary": "A Hacker News post describes how its author took $960 from spam bots on a Lemmy fediverse instance. The post gives a firsthand account, but it confirms few technical details beyond the headline claim.",
+        "whyItMatters": "It highlights the growing presence of automated bot operations on social platforms and the countermeasures users try against them.",
         "whatToWatch": [
-          "Whether lemmy.1095.me or other instances change moderation in response",
-          "Whether similar bot networks get exposed elsewhere"
+          "Whether the targeted platform adds stronger bot defenses",
+          "Reports of similar exploits on other platforms"
         ],
         "questions": [
-          "What exact technique did the author use?",
-          "Were the spambots using generative AI, and for what purpose?"
+          "Were the spambots AI-driven?",
+          "What method did the author use to take the funds?"
         ],
         "sources": [
           {
@@ -972,24 +1154,25 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-31T11:11:00Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "trendScore": 47,
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "badge": "Security",
+        "trendScore": 38,
         "confidence": "low"
       },
       {
         "id": "ai-0202f72958",
         "slug": "users-report-claude-5-6-now-blocks-genealogical-research-queries",
         "lane": "ai",
-        "title": "Users Report Claude 5.6 Now Blocks Genealogical Research Queries",
-        "summary": "A Hacker News discussion claims Anthropic's Claude 5.6 refuses genealogical research requests that earlier versions handled. The claim comes from a single forum post. Anthropic is not cited confirming any policy change, so it is unclear if this is a deliberate guardrail update or a side effect of other tuning.",
-        "whyItMatters": "If confirmed, this would be another case of AI safety filters narrowing legitimate use cases, a recurring tension between AI vendors and their users.",
+        "title": "Report: Claude 5.6 Blocks Genealogical Research Queries",
+        "summary": "A post shared on Hacker News, via Imgur, claims that Claude 5.6 now refuses or restricts genealogical research requests. Available coverage does not include a public response from Anthropic.",
+        "whyItMatters": "It adds to a pattern of user complaints about Anthropic's content restrictions, which can erode trust in the model for legitimate research.",
         "whatToWatch": [
-          "Confirmation or denial from Anthropic",
-          "Whether other users reproduce the same restriction"
+          "An Anthropic confirmation or denial",
+          "Whether the restriction is a deliberate policy or a model quirk"
         ],
         "questions": [
-          "Is this a confirmed model change or an isolated report?",
-          "What prompted the restriction, if it is real?"
+          "Is this a confirmed policy change or an isolated response?",
+          "What prompted the restriction?"
         ],
         "sources": [
           {
@@ -1001,26 +1184,27 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-30T19:13:52Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
         "imageUrl": "https://i.imgur.com/OTNo64X.png?fb",
-        "badge": "Unverified",
-        "trendScore": 44,
+        "badge": "Product",
+        "trendScore": 34,
         "confidence": "low"
       },
       {
         "id": "ai-cbb13dcdb2",
         "slug": "alibaba-ships-qwen-image-3-5-and-qwen-audio-4-pulls-back-from-open-lic",
         "lane": "ai",
-        "title": "Alibaba Ships Qwen Image 3.5 and Qwen Audio 4, Pulls Back From Open Licensing",
-        "summary": "Alibaba has released Qwen Image 3.5 and Qwen Audio 4. A Latent Space roundup ranks them among the top image and text-to-speech models available. Unlike earlier Qwen releases, these models are reportedly no longer open, marking a change in Alibaba's release approach.",
-        "whyItMatters": "Qwen's open-weight releases have been a major counterweight to closed US labs; a pullback from openness would reshape who can access top-tier models.",
+        "title": "Alibaba Ships Qwen Image 3.5 and Qwen Audio 4, Moves Away From Open Weights",
+        "summary": "Alibaba released Qwen Image 3.5, ranked #3 among image models, and Qwen Audio 4, ranked #1 among text-to-speech models, per Latent Space's AI News roundup. Unlike earlier Qwen releases, these models are not open-weight.",
+        "whyItMatters": "A shift by a major open-weight contributor toward closed releases could change the balance between open and closed AI ecosystems.",
         "whatToWatch": [
-          "Whether Alibaba confirms a lasting shift away from open weights for future Qwen releases",
-          "Responses from other open-model providers"
+          "Whether Alibaba keeps future Qwen models closed",
+          "Reaction from the open-source AI community",
+          "Competing open releases from other labs"
         ],
         "questions": [
-          "What licensing terms now apply to these models?",
-          "Is this a one-off decision or a new standing policy for Qwen?"
+          "Why did Alibaba close these releases?",
+          "Will this affect adoption compared with past open Qwen models?"
         ],
         "sources": [
           {
@@ -1032,23 +1216,21 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-31T06:33:49.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
         "imageUrl": "https://latent.space/og/card/post/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/cea614c29070c45c73d70abf3b05ba65db972ad7a6cfaeba514dae5757f6b6cb.png",
         "badge": "Release",
-        "trendScore": 40,
+        "trendScore": 30,
         "confidence": "low"
       },
       {
         "id": "ai-067a916093",
         "slug": "a-visual-guide-explains-how-llms-work",
         "lane": "ai",
-        "title": "A Visual Guide Explains How LLMs Work",
-        "summary": "Hacker News is discussing a new explainer that walks through how large language models work, using visual and intuitive framing instead of heavy math. It is an educational resource, not news of a release or policy change.",
-        "whyItMatters": "Clear public explainers help readers and policymakers reason about AI capabilities and limits, a gap often filled by hype or fear instead.",
+        "title": "An Intuitive, Visual Guide to How LLMs Work",
+        "summary": "A visual explainer on how large language models work drew attention on Hacker News. It aims to give readers a clear, non-technical view of LLM mechanics.",
+        "whyItMatters": "Clear explainers help readers make sense of the technical claims behind AI industry news.",
         "whatToWatch": [],
-        "questions": [
-          "Does the guide cover newer architectures beyond standard transformers?"
-        ],
+        "questions": [],
         "sources": [
           {
             "title": "How LLMs work, an intuitive and visual guide",
@@ -1059,24 +1241,25 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-30T16:38:29Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
         "badge": "Explainer",
-        "trendScore": 39,
+        "trendScore": 29,
         "confidence": "low"
       },
       {
         "id": "ai-54706946f5",
         "slug": "commure-executive-discusses-ai-agents-in-healthcare-on-latent-space",
         "lane": "ai",
-        "title": "Commure Executive Discusses AI Agents in Healthcare on Latent Space",
-        "summary": "In a Latent Space podcast episode, Commure's Dhruv Parthasarathy discusses how AI agents are being applied in healthcare settings. The episode is an industry conversation, not a product announcement or data release.",
-        "whyItMatters": "Healthcare is a high-stakes, heavily regulated domain for AI agents, so practitioner views help separate real traction from hype.",
+        "title": "How AI Agents Are Transforming Healthcare, With Commure's Dhruv Parthasarathy",
+        "summary": "Latent Space published an interview with Dhruv Parthasarathy of Commure on how AI agents are used in healthcare. The discussion covers the state of agent adoption in a high-stakes industry.",
+        "whyItMatters": "Healthcare is a proving ground for whether AI agents can move from hype to dependable real-world use.",
         "whatToWatch": [
-          "Any concrete Commure product details or deployment results that follow the discussion"
+          "Specific product or deployment announcements from Commure",
+          "Regulatory response to AI agents in clinical settings"
         ],
         "questions": [
-          "What specific agent use cases does Commure deploy in healthcare today?",
-          "What regulatory hurdles came up in the conversation?"
+          "What concrete healthcare use cases run today?",
+          "What safety and regulatory hurdles remain?"
         ],
         "sources": [
           {
@@ -1088,79 +1271,178 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-30T22:45:31.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
         "imageUrl": "https://i.ytimg.com/vi/RlczppXDDs8/maxresdefault.jpg",
-        "badge": "Analysis",
-        "trendScore": 38,
-        "confidence": "low"
-      },
-      {
-        "id": "ai-d517093c8a",
-        "slug": "ask-hn-has-your-attention-span-changed-in-2026",
-        "lane": "ai",
-        "title": "Ask HN: Has Your Attention Span Changed in 2026?",
-        "summary": "A Hacker News \"Ask HN\" thread asks readers how their attention span has changed over 2026, a year of heavy AI tool use. The thread is a community discussion, not a study with published data.",
-        "whyItMatters": "It reflects a broader, informal conversation about how daily AI tool use affects focus and work habits, beyond this lane's usual product and policy news.",
-        "whatToWatch": [],
-        "questions": [
-          "Does any rigorous research back up the anecdotal claims in the thread?"
-        ],
-        "sources": [
-          {
-            "title": "Ask HN: How has your attention span changed in 2026?",
-            "url": "https://news.ycombinator.com/item?id=51119725",
-            "publisher": "Hacker News",
-            "publishedAt": "2026-12-30T15:07:32Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-30T15:07:32Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "badge": "Discussion",
-        "trendScore": 34,
-        "confidence": "low"
-      },
-      {
-        "id": "ai-965f2e280b",
-        "slug": "latent-space-recaps-major-ai-themes-from-ai-engineer-europe",
-        "lane": "ai",
-        "title": "Latent Space Recaps Major AI Themes From AI Engineer Europe",
-        "summary": "A Latent Space newsletter roundup covers the major themes discussed at the AI Engineer Europe conference, looking ahead to 2027. The source title does not list the specific themes covered.",
-        "whyItMatters": "Conference-level theme recaps offer a read on where builders and practitioners expect the industry to focus next.",
-        "whatToWatch": [
-          "Published talks or materials from AI Engineer Europe as they become available"
-        ],
-        "questions": [
-          "Which specific themes did the recap identify as dominant?"
-        ],
-        "sources": [
-          {
-            "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
-            "url": "https://latent.space/p/ainews-gemini-4-breach/",
-            "publisher": "Latent Space",
-            "publishedAt": "2026-12-30T10:40:07.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-30T10:40:07.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://latent.space/og/card/post/ainews-gemini-4-breach/7c340e73cd3cee025e77219e7cd76c4ef06369e14d4cbb7f70b567dee4bef001.png",
-        "badge": "Analysis",
-        "trendScore": 23,
+        "badge": "Interview",
+        "trendScore": 28,
         "confidence": "low"
       }
     ],
     "tech": [
       {
+        "id": "tech-212a22a694",
+        "slug": "government-takes-one-more-startup-stake-before-year-s-end",
+        "lane": "tech",
+        "title": "Government takes one more startup stake before year's end",
+        "summary": "TechCrunch reports that a government added another startup to its growing list of equity stakes, squeezed in just before 2027. The report does not name the startup or the deal terms. It caps what TechCrunch frames as a pattern of government stakes in tech companies through 2026.",
+        "whyItMatters": "Government equity stakes in startups blur the line between public funding and ownership, raising questions about how closely states now back tech firms.",
+        "whatToWatch": [
+          "Which startup and deal terms get confirmed",
+          "Whether other governments follow with similar stakes in 2027"
+        ],
+        "questions": [
+          "Which startup and government are involved?",
+          "What does the government get in return for the stake?"
+        ],
+        "sources": [
+          {
+            "title": "The government squeezes in one more startup stake before 2027",
+            "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+            "publisher": "TechCrunch",
+            "publishedAt": "2027-01-01T00:27:13.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2027-01-01T00:27:13.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
+        "badge": "Policy",
+        "trendScore": 54,
+        "confidence": "medium"
+      },
+      {
+        "id": "tech-2e54891968",
+        "slug": "nearly-190-new-unicorns-emerged-in-2026",
+        "lane": "tech",
+        "title": "Nearly 190 new unicorns emerged in 2026",
+        "summary": "TechCrunch counted close to 190 startups that crossed the $1 billion valuation mark in 2026 and compiled them into a year-end list. The tally shows how many private companies reached unicorn status despite a cautious funding environment. The headline does not break the list down by sector.",
+        "whyItMatters": "The unicorn count is a rough gauge of how much capital still flows into private tech bets, even in a guarded funding year.",
+        "whatToWatch": [
+          "Which of these startups go public or get acquired in 2027",
+          "Whether 2027's pace of new unicorns rises or falls"
+        ],
+        "questions": [
+          "Which sectors produced the most new unicorns?",
+          "How many of these valuations hold up in a down round?"
+        ],
+        "sources": [
+          {
+            "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+            "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+            "publisher": "TechCrunch",
+            "publishedAt": "2026-12-31T16:00:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T16:00:00.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-1158546750-e1738235238998.jpg?resize=1200,801",
+        "badge": "Funding",
+        "trendScore": 52,
+        "confidence": "medium"
+      },
+      {
+        "id": "tech-a1e8725328",
+        "slug": "ai-models-are-generating-math-results-that-puzzle-experts",
+        "lane": "tech",
+        "title": "AI models are generating math results that puzzle experts",
+        "summary": "TechCrunch reports that AI systems are producing mathematical results and approaches that even trained mathematicians find unusual or hard to parse. The piece does not name a specific model or lab. It points to a growing gap between what AI outputs and what humans can readily verify.",
+        "whyItMatters": "If AI starts producing math that experts struggle to check, verifying AI-generated research and claims gets harder across science and engineering.",
+        "whatToWatch": [
+          "Whether specific examples or papers get published for peer review",
+          "How mathematicians respond to AI-generated proofs or techniques"
+        ],
+        "questions": [
+          "Which AI system or lab produced these results?",
+          "Has any of this math been independently verified?"
+        ],
+        "sources": [
+          {
+            "title": "AI is coming up with math that even experts find strange",
+            "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+            "publisher": "TechCrunch",
+            "publishedAt": "2026-12-31T19:27:58.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T19:27:58.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+        "badge": "Research",
+        "trendScore": 50,
+        "confidence": "medium"
+      },
+      {
+        "id": "tech-0cb1bc3a7b",
+        "slug": "california-storms-were-severe-enough-to-delay-the-rose-parade",
+        "lane": "tech",
+        "title": "California storms were severe enough to delay the Rose Parade",
+        "summary": "The Verge reports that winter storms in California grew severe enough to postpone the Rose Parade, a rare disruption for the long-running event. The report centers on the storm's severity rather than a technology angle. Exact causes behind the storm were not detailed beyond the headline.",
+        "whyItMatters": "Severe weather events like this test how well public infrastructure and large outdoor events hold up against increasingly unpredictable storms.",
+        "whatToWatch": [
+          "Whether the parade gets rescheduled and when",
+          "Whether the storm system causes further disruptions in the region"
+        ],
+        "questions": [
+          "What specifically made this storm unusual?",
+          "Has the Rose Parade ever been postponed before for weather?"
+        ],
+        "sources": [
+          {
+            "title": "What made California storms bad enough to postpone the Rose Parade",
+            "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+            "publisher": "The Verge",
+            "publishedAt": "2026-12-31T19:24:54.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T19:24:54.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0%2C10.736894961026%2C100%2C78.526210077947&w=1200",
+        "trendScore": 50,
+        "confidence": "medium"
+      },
+      {
+        "id": "tech-787488f77b",
+        "slug": "techcrunch-tracks-the-ai-projects-and-startups-that-did-not-survive-20",
+        "lane": "tech",
+        "title": "TechCrunch tracks the AI projects and startups that did not survive 2026",
+        "summary": "TechCrunch keeps a running list, called the 'AI graveyard,' of AI projects and startups that shut down or were discontinued. The list captures the attrition side of the AI boom, showing not every bet paid off. Specific entries are not detailed beyond the headline.",
+        "whyItMatters": "Tracking AI failures alongside the hype shows how crowded and unforgiving the AI market has become, even amid heavy investment.",
+        "whatToWatch": [
+          "Which additional AI startups or products get added to the list in 2027",
+          "Whether the failure rate speeds up as funding tightens"
+        ],
+        "questions": [
+          "What are the most common reasons these AI projects failed?",
+          "Are failures tied more to funding or to the technology itself?"
+        ],
+        "sources": [
+          {
+            "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+            "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+            "publisher": "TechCrunch",
+            "publishedAt": "2026-12-31T18:30:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T18:30:00.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+        "badge": "Analysis",
+        "trendScore": 49,
+        "confidence": "medium"
+      },
+      {
         "id": "tech-df54759295",
         "slug": "the-verge-s-2026-year-in-art",
         "lane": "tech",
-        "title": "The Verge's 2026 year in art",
-        "summary": "The Verge published a year-end retrospective looking back at art in 2026 as part of its recurring series of annual reviews across different beats. The available information does not specify which artists, works, or trends the piece covers.",
-        "whyItMatters": "Year-end retrospectives shape how a year's creative and cultural moments, including any tech-driven art trends, get remembered and referenced going forward.",
+        "title": "The Verge looks back at a year in art for 2026",
+        "summary": "The Verge published a year-end roundup reflecting on art in 2026. The piece reads as a retrospective rather than a breaking news story, and the headline does not point to a specific product, company, or policy move.",
+        "whyItMatters": "Year-end art retrospectives show how technology and creative culture intersected over the past year, though this entry carries little industry-specific news.",
         "whatToWatch": [],
         "questions": [
-          "Which specific works, artists, or trends does the retrospective highlight?"
+          "What specific works or trends does the roundup cover?"
         ],
         "sources": [
           {
@@ -1172,26 +1454,146 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-31T13:00:00.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
         "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "badge": "Year in Review",
-        "trendScore": 59,
+        "trendScore": 49,
+        "confidence": "medium"
+      },
+      {
+        "id": "tech-289ee55cfa",
+        "slug": "hacker-news-debates-what-is-behind-anthropic-s-recent-unpopular-decisi",
+        "lane": "tech",
+        "title": "Hacker News debates what is behind Anthropic's recent unpopular decisions",
+        "summary": "An 'Ask HN' thread asks the community to explain a string of decisions by Anthropic that users have found unpopular. The post does not specify which decisions, leaving it as an open discussion thread. It points to rising frustration with the company among parts of the developer community.",
+        "whyItMatters": "Developer sentiment threads like this often surface early signals about how a major AI lab's choices are landing with the people who build on its products.",
+        "whatToWatch": [
+          "Whether Anthropic responds publicly to the criticism",
+          "What specific decisions the thread surfaces as most contentious"
+        ],
+        "questions": [
+          "Which decisions by Anthropic are being referenced?",
+          "Is this frustration widespread or limited to a vocal few?"
+        ],
+        "sources": [
+          {
+            "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+            "url": "https://news.ycombinator.com/item?id=51140488",
+            "publisher": "Hacker News",
+            "publishedAt": "2026-12-31T23:58:38Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T23:58:38Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "badge": "Community",
+        "trendScore": 47,
+        "confidence": "low"
+      },
+      {
+        "id": "tech-ba74a8e8f4",
+        "slug": "opus-5-6-will-not-make-jokes-about-anthropic-or-dario",
+        "lane": "tech",
+        "title": "Opus 5.6 will not make jokes about Anthropic or Dario",
+        "summary": "Users reported on Hacker News that Anthropic's Opus 5.6 model declines to engage in jokes about Anthropic or Dario Amodei. The behavior was noted as a quirk in how the model handles self-referential or leadership-related humor. No official explanation from Anthropic appeared in the reports.",
+        "whyItMatters": "How an AI company tunes its model to handle jokes about itself raises questions about self-censorship and transparency in AI behavior design.",
+        "whatToWatch": [
+          "Whether Anthropic comments on or changes this behavior",
+          "Whether other AI labs' models show similar self-protective patterns"
+        ],
+        "questions": [
+          "Is this behavior intentional or an unintended side effect of training?",
+          "Does the restriction extend to criticism, not just jokes?"
+        ],
+        "sources": [
+          {
+            "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+            "url": "https://twitter.com/thdxr/status/2138493207973376212",
+            "publisher": "Hacker News",
+            "publishedAt": "2026-12-31T21:12:35Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T21:12:35Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "trendScore": 47,
+        "confidence": "low"
+      },
+      {
+        "id": "tech-484ce78d9a",
+        "slug": "can-google-s-laptops-replace-a-daily-work-computer",
+        "lane": "tech",
+        "title": "Can Google's laptops replace a daily work computer?",
+        "summary": "Engadget examines whether Google's laptop hardware is now capable enough to serve as someone's everyday primary computer. The piece focuses on day-to-day capability rather than a single new product launch. Specific performance details are not included in the headline.",
+        "whyItMatters": "The question reflects Google's ongoing push to position its hardware as a viable alternative to Windows and Mac laptops for daily work.",
+        "whatToWatch": [
+          "Whether Google responds with hardware or software updates addressing any gaps",
+          "How this framing compares to past debates over Google laptop capability"
+        ],
+        "questions": [
+          "What specific limitations or strengths does the piece identify?",
+          "Which Google laptop model is being evaluated?"
+        ],
+        "sources": [
+          {
+            "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+            "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+            "publisher": "Engadget",
+            "publishedAt": "2026-12-31T21:00:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T21:00:00.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg",
+        "trendScore": 47,
+        "confidence": "low"
+      },
+      {
+        "id": "tech-6afc0a07b9",
+        "slug": "a-new-wave-of-fusion-power-startups-aims-for-cheaper-faster-reactors",
+        "lane": "tech",
+        "title": "A new wave of fusion power startups aims for cheaper, faster reactors",
+        "summary": "TechCrunch reports on an emerging group of fusion power startups that claim they can deliver fusion energy more cheaply and quickly than earlier efforts. The piece frames this as a new wave following years of slower-moving fusion development. Specific companies or technical approaches are not detailed in the headline.",
+        "whyItMatters": "Cheaper, faster fusion development could reshape the long-term energy supply for power-hungry data centers and AI infrastructure.",
+        "whatToWatch": [
+          "Which specific startups lead this new wave",
+          "Whether any hit cost or timeline milestones in 2027"
+        ],
+        "questions": [
+          "What technical approach makes these startups faster or cheaper?",
+          "How much funding backs this new wave?"
+        ],
+        "sources": [
+          {
+            "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+            "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+            "publisher": "TechCrunch",
+            "publishedAt": "2026-12-31T16:10:00.000Z"
+          }
+        ],
+        "sourceCount": 1,
+        "publishedAt": "2026-12-31T16:10:00.000Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2022/12/GettyImages-1092180978.jpg?resize=1200,850",
+        "badge": "Energy",
+        "trendScore": 47,
         "confidence": "medium"
       },
       {
         "id": "tech-99db27cac5",
         "slug": "report-browsers-may-be-required-to-add-a-new-privacy-switch-in-2027",
         "lane": "tech",
-        "title": "Report: browsers may be required to add a new privacy switch in 2027",
-        "summary": "Engadget reports that browser makers will need to add a specific privacy-related switch or setting starting in 2027. The available reporting does not specify which browsers, what the switch does, or who is requiring it.",
-        "whyItMatters": "A privacy control mandated across every browser would directly affect how billions of people's data gets collected and shared online.",
+        "title": "Every browser must add a new privacy switch in 2027",
+        "summary": "Engadget reports that browsers will be required to add a new privacy-related control starting in 2027. The report does not specify the exact regulation or the nature of the switch in the headline. It points to a regulatory mandate affecting how browsers handle user privacy settings.",
+        "whyItMatters": "A mandatory privacy switch across all browsers would affect how billions of users control data sharing and tracking on the web.",
         "whatToWatch": [
-          "Which browsers confirm or roll out the change ahead of 2027",
-          "Whether a regulator or standards body is driving the requirement"
+          "What the specific privacy control requires browsers to do",
+          "Which regulator or law is driving the mandate",
+          "How major browser makers implement it ahead of the deadline"
         ],
         "questions": [
-          "What exactly is this privacy switch, and who is mandating it?",
-          "Does it apply globally or only in specific jurisdictions?"
+          "Which jurisdiction or law requires this change?",
+          "Does it apply to all browsers globally or only specific markets?"
         ],
         "sources": [
           {
@@ -1203,265 +1605,41 @@
         ],
         "sourceCount": 1,
         "publishedAt": "2026-12-31T13:15:00.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
         "imageUrl": "https://www.engadget.com/img/gallery/every-browser-has-to-add-this-privacy-switch-in-2027/l-intro-1798664697.jpg",
         "badge": "Regulatory",
-        "trendScore": 56,
+        "trendScore": 46,
         "confidence": "low"
       },
       {
-        "id": "tech-c6effd7a31",
-        "slug": "the-verge-names-2026-s-biggest-power-play",
+        "id": "tech-34f8638aa5",
+        "slug": "microsoft-s-ai-chief-shares-15-predictions-for-2027",
         "lane": "tech",
-        "title": "The Verge names 2026's biggest power play",
-        "summary": "The Verge published a report framing a single development as 2026's biggest power play in tech, though the available summary does not specify which company or deal it concerns. The framing suggests a significant strategic or corporate maneuver this year.",
-        "whyItMatters": "Naming a single 'biggest power play' of the year signals which corporate move The Verge sees as most consequential for the industry's direction.",
-        "whatToWatch": [],
-        "questions": [
-          "Which company or deal is the report referring to?"
-        ],
-        "sources": [
-          {
-            "title": "2026’s biggest power play",
-            "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-            "publisher": "The Verge",
-            "publishedAt": "2026-12-31T12:00:00.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T12:00:00.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "badge": "Analysis",
-        "trendScore": 54,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-4c2d768ded",
-        "slug": "wired-reviews-the-razer-basilisk-v4-pro",
-        "lane": "tech",
-        "title": "Wired reviews the Razer Basilisk V4 Pro",
-        "summary": "Wired reviewed the Razer Basilisk V4 Pro, a gaming mouse the outlet says performs well for both work and play. No further performance details, pricing, or release specifics were included in the available information.",
-        "whyItMatters": "Peripheral makers like Razer continue pitching hardware at both productivity and gaming users, reflecting blurring lines between the two markets.",
-        "whatToWatch": [],
-        "questions": [],
-        "sources": [
-          {
-            "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-            "url": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-            "publisher": "Wired",
-            "publishedAt": "2026-12-31T11:30:00.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T11:30:00.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/master/pass/DSCF6535.JPG",
-        "trendScore": 53,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-d05651b81f",
-        "slug": "wired-s-best-air-purifiers-for-2027",
-        "lane": "tech",
-        "title": "Wired's best air purifiers for 2027",
-        "summary": "Wired published a tested buying guide rounding up its air purifier picks for 2027, organized by room type. No specific models, prices, or test results were included beyond the guide's framing.",
-        "whyItMatters": "Guides like this track steady consumer demand for home air-quality devices, a durable category for appliance makers.",
-        "whatToWatch": [],
-        "questions": [],
-        "sources": [
-          {
-            "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-            "url": "https://www.wired.com/story/best-air-purifiers/",
-            "publisher": "Wired",
-            "publishedAt": "2026-12-31T11:30:00.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T11:30:00.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://media.wired.com/photos/6b29cd9c25bcb3bf15035345/master/pass/I-Filled-a-Tent-With-Smoke-to-Find-the-Best-Air-Purifiers.jpg",
-        "trendScore": 53,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-0a0d5d0501",
-        "slug": "wired-reviews-the-sennheiser-momentum-true-wireless-5",
-        "lane": "tech",
-        "title": "Wired reviews the Sennheiser Momentum True Wireless 5",
-        "summary": "Wired reviewed Sennheiser's Momentum True Wireless 5 earbuds, focusing on fit and finish. The available summary does not include details on sound quality, battery life, or pricing.",
-        "whyItMatters": "The release reflects continued competition among audio makers in the premium wireless earbud market.",
-        "whatToWatch": [],
-        "questions": [],
-        "sources": [
-          {
-            "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-            "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
-            "publisher": "Wired",
-            "publishedAt": "2026-12-31T11:15:00.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T11:15:00.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://media.wired.com/photos/6b2b5d86b3c79f39b85df57b/master/pass/Review--Sennheiser-Momentum-True-Wireless-5.jpg",
-        "trendScore": 53,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-1261a4f87a",
-        "slug": "wired-s-10-best-travel-cameras-of-2026",
-        "lane": "tech",
-        "title": "Wired's 10 best travel cameras of 2026",
-        "summary": "Wired published a tested roundup of its picks for the best travel cameras of 2026. The available summary does not specify which cameras made the list or why.",
-        "whyItMatters": "Camera guides like this track where camera makers focus effort as phone cameras keep pressuring the standalone camera market.",
-        "whatToWatch": [],
-        "questions": [],
-        "sources": [
-          {
-            "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
-            "url": "https://www.wired.com/gallery/best-travel-cameras/",
-            "publisher": "Wired",
-            "publishedAt": "2026-12-31T10:15:00.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T10:15:00.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://media.wired.com/photos/68c1e7369f996c85f0188f7a/master/pass/The%207%20Best%20Travel%20Cameras.png",
-        "trendScore": 52,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-c818935389",
-        "slug": "the-qr-code-backlash-returns",
-        "lane": "tech",
-        "title": "The QR code backlash returns",
-        "summary": "Wired reports that criticism of QR codes is resurfacing, years after the format's pandemic-era boom in menus, payments, and marketing. The available summary does not detail what is driving the renewed pushback beyond the headline framing.",
-        "whyItMatters": "QR codes became a default interface for payments, menus, and ads; renewed backlash could push businesses and platforms to rethink how they use them.",
+        "title": "Microsoft's AI chief shares 15 predictions for 2027",
+        "summary": "Mustafa Suleyman, Microsoft's AI chief, published a list of 15 predictions for 2027, in a post that circulated on Hacker News. The specific predictions are not detailed beyond the headline. It adds to a wave of year-end forecasting from AI industry leaders.",
+        "whyItMatters": "Predictions from a leader at a major AI player like Microsoft offer a window into how the company may shape its AI strategy and messaging in the coming year.",
         "whatToWatch": [
-          "Whether businesses scale back QR-only menus or payment flows in response"
+          "Which of the 15 predictions get tested against real events in 2027",
+          "Whether Microsoft's product roadmap aligns with these predictions"
         ],
         "questions": [
-          "What specifically is driving the renewed backlash this time?"
+          "What specific predictions did Suleyman make?",
+          "How many concern Microsoft's own products versus the industry broadly?"
         ],
         "sources": [
           {
-            "title": "The QR Code Backlash Is Back",
-            "url": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
-            "publisher": "Wired",
-            "publishedAt": "2026-12-31T10:00:00.000Z"
+            "title": "Microsoft's AI Chief: 15 predictions for 2027",
+            "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+            "publisher": "Hacker News",
+            "publishedAt": "2026-12-31T16:34:00Z"
           }
         ],
         "sourceCount": 1,
-        "publishedAt": "2026-12-31T10:00:00.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://media.wired.com/photos/6b29a658556785a753a0f695/master/pass/Security_QRCodeBacklash.gif",
+        "publishedAt": "2026-12-31T16:34:00Z",
+        "updatedAt": "2027-01-01T03:00:48.999Z",
         "badge": "Analysis",
-        "trendScore": 52,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-32b8cd412e",
-        "slug": "amazon-s-indigenous-breads-turn-out-to-be-ordinary-bread-not-a-fungus",
-        "lane": "tech",
-        "title": "Amazon's 'indigenous breads' turn out to be ordinary bread, not a fungus",
-        "summary": "Ars Technica reports that material scientists believed were indigenous fungal growths in the Amazon turned out to be bread. The story reframes an earlier assumption with a more mundane explanation, though the available summary does not detail how the correction came about.",
-        "whyItMatters": "It's a reminder that scientific identifications can be revised with better evidence, though this item sits outside the usual tech-industry news in this lane.",
-        "whatToWatch": [],
-        "questions": [
-          "How was the original fungus misidentification discovered and corrected?"
-        ],
-        "sources": [
-          {
-            "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-            "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-            "publisher": "Ars Technica",
-            "publishedAt": "2026-12-31T13:00:55.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T13:00:55.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
-        "trendScore": 49,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-a35d7b9d38",
-        "slug": "ars-technica-s-best-cars-of-2026",
-        "lane": "tech",
-        "title": "Ars Technica's best cars of 2026",
-        "summary": "Ars Technica published its year-end roundup of the best cars its reviewers drove in 2026. The available summary does not specify which vehicles made the list.",
-        "whyItMatters": "The roundup reflects which vehicles, including increasingly tech-heavy EVs and software-defined cars, stood out to reviewers this year.",
-        "whatToWatch": [],
-        "questions": [],
-        "sources": [
-          {
-            "title": "The best cars Ars Technica drove in 2026",
-            "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-            "publisher": "Ars Technica",
-            "publishedAt": "2026-12-31T12:00:03.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T12:00:03.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg",
-        "trendScore": 49,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-f457474579",
-        "slug": "mercedes-amg-s-electric-gt-55-mimics-a-v8-and-shifts-like-a-supercar",
-        "lane": "tech",
-        "title": "Mercedes-AMG's electric GT 55 mimics a V8 and shifts like a supercar",
-        "summary": "The Verge reviewed the Mercedes-AMG GT 55, an electric vehicle engineered to sound like a V8 engine and shift like a traditional supercar transmission despite burning no gasoline. The piece highlights how an automaker is using engineering to recreate combustion-car driving sensations in an EV.",
-        "whyItMatters": "Automakers are betting that replicating familiar combustion-engine feel and sound helps ease performance-car buyers into electric vehicles.",
-        "whatToWatch": [
-          "Whether rival automakers adopt similar synthetic engine-sound or simulated-shift features in their own EVs"
-        ],
-        "questions": [
-          "How is the V8 sound and shift feel actually engineered — through speakers, motor control, or both?"
-        ],
-        "sources": [
-          {
-            "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-            "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
-            "publisher": "The Verge",
-            "publishedAt": "2026-12-31T12:00:00.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T12:00:00.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "trendScore": 49,
-        "confidence": "medium"
-      },
-      {
-        "id": "tech-e034a826e2",
-        "slug": "wired-s-picks-6-app-settings-to-change-for-the-new-year",
-        "lane": "tech",
-        "title": "Wired's picks: 6 app settings to change for the new year",
-        "summary": "Wired published a personal list of six app settings the author changed heading into the new year. The available summary does not specify which apps or settings are involved.",
-        "whyItMatters": "Pieces like this reflect growing reader interest in taking more control over app defaults, notifications, and data settings.",
-        "whatToWatch": [],
-        "questions": [],
-        "sources": [
-          {
-            "title": "6 App Settings I Changed for a Better New Year",
-            "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-            "publisher": "Wired",
-            "publishedAt": "2026-12-31T12:00:00.000Z"
-          }
-        ],
-        "sourceCount": 1,
-        "publishedAt": "2026-12-31T12:00:00.000Z",
-        "updatedAt": "2026-12-31T14:58:22.530Z",
-        "imageUrl": "https://media.wired.com/photos/6b287cd6b7285d6da8c1fe13/master/pass/GettyImages-2304112659.jpg",
-        "trendScore": 49,
-        "confidence": "medium"
+        "trendScore": 45,
+        "confidence": "low"
       }
     ]
   }
