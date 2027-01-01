@@ -1,69 +1,22 @@
 {
   "lane": "crypto",
-  "generatedAt": "2027-01-01T03:00:48.999Z",
-  "contentVersion": 245,
+  "generatedAt": "2027-01-01T09:01:41.089Z",
+  "contentVersion": 246,
   "stories": [
-    {
-      "id": "crypto-535aae2f05",
-      "slug": "ethereum-researcher-claims-ai-method-weakens-crypto-wallet-security",
-      "lane": "crypto",
-      "title": "Ethereum researcher claims AI-assisted attack on elliptic curves, urges privacy protocol withdrawals",
-      "summary": "A researcher says an AI-assisted method beat a standard attack on two elliptic curves, but has withheld technical details. The researcher urges users of an Ethereum privacy protocol to withdraw funds, warning that up to $500 million is at risk. The claim is unverified and no proof has been published.",
-      "whyItMatters": "If confirmed, this would expose a weakness in cryptography that underlies many crypto wallets, not just one protocol.",
-      "whatToWatch": [
-        "Whether the researcher publishes proof or technical details.",
-        "Any response or pause from the privacy protocol's team.",
-        "Independent confirmation or refutation from other cryptographers."
-      ],
-      "questions": [
-        "Is the claim verified by anyone outside the original researcher?",
-        "Which privacy protocol and which two curves are involved?",
-        "Does the risk extend to other wallets using the same curves?"
-      ],
-      "sources": [
-        {
-          "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-          "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-31T16:59:29.000Z"
-        },
-        {
-          "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-          "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-30T19:09:45.000Z"
-        },
-        {
-          "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
-          "publisher": "The Block",
-          "publishedAt": "2026-12-30T15:40:48.000Z"
-        }
-      ],
-      "sourceCount": 2,
-      "publishedAt": "2026-12-30T15:40:48.000Z",
-      "updatedAt": "2027-01-01T03:00:48.999Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
-      "badge": "Security",
-      "trendScore": 71,
-      "confidence": "medium"
-    },
     {
       "id": "crypto-2b55910352",
       "slug": "nsa-urges-urgent-move-off-elliptic-curve-algorithms-as-ai-raises-risk",
       "lane": "crypto",
-      "title": "NSA calls for urgent post-quantum migration, flags elliptic-curve risk from AI advances",
-      "summary": "The NSA issued a follow-up notice naming cryptographic algorithms at risk from AI-assisted attacks, singling out elliptic-curve algorithms. The agency, joined by other US agencies, calls for urgent migration to post-quantum encryption, saying older encryption now faces a faster phase-out.",
-      "whyItMatters": "Elliptic-curve cryptography secures most crypto wallets and blockchains, so a faster phase-out could force rapid upgrades across the industry.",
+      "title": "NSA Flags Elliptic-Curve Encryption for Urgent Post-Quantum Upgrade",
+      "summary": "The NSA issued a follow-up notice naming elliptic-curve cryptographic algorithms as at risk. The agency says AI advances could speed up attacks on older encryption. US agencies are now calling for an urgent move to post-quantum algorithms.",
+      "whyItMatters": "Bitcoin and Ethereum both rely on elliptic-curve signatures, so a forced migration timeline could affect how these networks secure user funds.",
       "whatToWatch": [
-        "Formal phase-out deadlines from the NSA or other agencies.",
-        "Which blockchains and wallet providers announce migration plans.",
-        "Whether this notice connects to the separately claimed AI-assisted attack on elliptic curves."
+        "Which post-quantum standards the NSA recommends for adoption",
+        "Whether major blockchains publish their own migration timelines"
       ],
       "questions": [
-        "What is the new phase-out timeline?",
-        "Which algorithms face the earliest deprecation?",
-        "How will migration affect existing wallets and signed transactions?"
+        "How soon could AI-assisted attacks threaten current signatures?",
+        "Will blockchain protocols coordinate on a shared migration standard?"
       ],
       "sources": [
         {
@@ -87,28 +40,69 @@
       ],
       "sourceCount": 3,
       "publishedAt": "2026-12-30T23:26:58.000Z",
-      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "updatedAt": "2027-01-01T09:01:41.089Z",
       "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2175850847-scaled-e1798698464838.jpg",
-      "badge": "Security",
-      "trendScore": 67,
+      "badge": "Regulatory",
+      "trendScore": 62,
       "confidence": "high"
+    },
+    {
+      "id": "crypto-de35e739f0",
+      "slug": "bitcoin-active-addresses-fall-11-in-a-week-to-lowest-since-2019",
+      "lane": "crypto",
+      "title": "Bitcoin Struggles Near $50K as Stocks Slide and On-Chain Activity Drops",
+      "summary": "Bitcoin fought to hold $50,000 on the last US trading day of 2026, as stocks also fell. Active addresses on the Bitcoin network dropped 11% in a week, the lowest level since 2019. A liquidity signal some traders use to predict rallies is moving closely with current price action.",
+      "whyItMatters": "Falling active addresses alongside stock market weakness points to thinner participation, a condition that can sharpen price swings in either direction.",
+      "whatToWatch": [
+        "Whether active addresses recover in early January",
+        "How Bitcoin trades alongside equities into the new year"
+      ],
+      "questions": [
+        "Is the address drop a holiday effect or a deeper decline in participation?",
+        "Does the liquidity signal still hold if stock markets stabilize?"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+          "url": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+          "publisher": "CryptoSlate",
+          "publishedAt": "2027-01-01T00:50:20.000Z"
+        },
+        {
+          "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+          "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publisher": "Cointelegraph",
+          "publishedAt": "2026-12-31T17:32:01.000Z"
+        },
+        {
+          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+          "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publisher": "Cointelegraph",
+          "publishedAt": "2026-12-31T10:25:50.000Z"
+        }
+      ],
+      "sourceCount": 2,
+      "publishedAt": "2026-12-31T10:25:50.000Z",
+      "updatedAt": "2027-01-01T09:01:41.089Z",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp",
+      "badge": "Markets",
+      "trendScore": 58,
+      "confidence": "medium"
     },
     {
       "id": "crypto-f3eec80745",
       "slug": "ethereum-s-share-of-real-world-asset-volume-drops-from-80-to-14",
       "lane": "crypto",
-      "title": "Ethereum's share of real-world-asset volume drops from 80% to 14%",
-      "summary": "The Block reports Ethereum's share of real-world-asset (RWA) tokenization volume fell sharply, from about 80% to 14%. The report points to other chains gaining ground, though the supplied summary does not name them or the time period covered.",
-      "whyItMatters": "Ethereum has been the default chain for institutional RWA tokenization, so a sharp loss of share signals competition is reshaping where real-world assets get tokenized.",
+      "title": "Ethereum's Share of Real-World-Asset Volume Drops From 80% to 14%",
+      "summary": "Ethereum's share of real-world-asset (RWA) trading volume fell sharply, from 80% to 14%, The Block reports. The report points to other chains picking up the volume Ethereum lost. This source does not name which chains gained the most or over what exact period the shift occurred.",
+      "whyItMatters": "RWA tokenization is a growth area for institutional crypto adoption, so a shift away from Ethereum could reshape which network captures that business.",
       "whatToWatch": [
-        "Which chains are absorbing the lost RWA volume.",
-        "Whether the trend continues into 2027.",
-        "Any response from Ethereum ecosystem developers or institutions."
+        "Which chains report rising RWA volume in the coming weeks",
+        "Whether Ethereum responds with fee or scaling changes"
       ],
       "questions": [
-        "Over what time period did this share shift happen?",
-        "Which chains captured the volume?",
-        "Is the shift driven by cost, speed, or institutional preference?"
+        "What drove issuers to move RWA activity off Ethereum?",
+        "Is this a lasting shift or a short-term fluctuation?"
       ],
       "sources": [
         {
@@ -120,79 +114,57 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-31T17:00:00.000Z",
-      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "updatedAt": "2027-01-01T09:01:41.089Z",
       "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Article-cover-image-Free-metaphor-choice_Output_01_2026-12-29_14-36-36.png",
       "badge": "Analysis",
-      "trendScore": 63,
+      "trendScore": 58,
       "confidence": "medium"
     },
     {
-      "id": "crypto-de35e739f0",
-      "slug": "bitcoin-active-addresses-fall-11-in-a-week-to-lowest-since-2019",
+      "id": "crypto-b7982409c9",
+      "slug": "xrp-etf-costs-may-outlast-even-a-price-doubling-report-says",
       "lane": "crypto",
-      "title": "Bitcoin fights to hold $50K as stocks slide and active addresses hit 7-year low",
-      "summary": "Bitcoin struggled to hold $50,000 as US stocks fell in the year's last trading session. CryptoSlate reports Bitcoin gave back about two-thirds of a recent rally after developers revised Bitcoin's quantum-resistance plan. Separately, Cointelegraph reports active addresses fell 11% in a week, the lowest level since 2019.",
-      "whyItMatters": "The pullback ties together macro risk-off sentiment, a technical debate over Bitcoin's quantum-upgrade path, and falling on-chain activity, three signals worth tracking together rather than as isolated price noise.",
+      "title": "XRP ETF Costs May Outlast Even a Price Doubling, Report Says",
+      "summary": "A CryptoSlate report says XRP ETF investors face a cost structure that a doubling in XRP's price would not offset. The source does not spell out the exact fee level, so the size of the drag is unclear. The piece frames this as a concern for holders weighing ETF exposure against direct ownership.",
+      "whyItMatters": "ETF fee structures directly affect net returns, so a persistent cost drag could change how investors choose to gain XRP exposure.",
       "whatToWatch": [
-        "Further detail on the revised quantum-resistance plan.",
-        "Whether active addresses keep falling or stabilize.",
-        "Bitcoin's reaction if US equities keep falling into the new year."
+        "Whether ETF issuers adjust their fee structures",
+        "How flows into XRP ETFs respond to this coverage"
       ],
       "questions": [
-        "What exactly changed in the quantum plan, and why did it trigger a price pullback?",
-        "Is the active-address decline a holiday effect or a deeper trend?",
-        "How correlated is Bitcoin with US stocks right now?"
+        "What is the precise fee or cost being cited?",
+        "How does this cost compare with other crypto ETFs?"
       ],
       "sources": [
         {
-          "title": "Bitcoin’s quantum upgrade could leave your coins exactly where they are",
-          "url": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
+          "title": "XRP ETF investors face a cost that even a doubling in price cannot erase",
+          "url": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/",
           "publisher": "CryptoSlate",
-          "publishedAt": "2026-12-31T19:45:52.000Z"
-        },
-        {
-          "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-          "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-31T17:32:01.000Z"
-        },
-        {
-          "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
-          "url": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
-          "publisher": "CryptoSlate",
-          "publishedAt": "2026-12-31T17:15:27.000Z"
-        },
-        {
-          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-          "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-31T10:25:50.000Z"
+          "publishedAt": "2027-01-01T08:30:20.000Z"
         }
       ],
-      "sourceCount": 2,
-      "publishedAt": "2026-12-31T10:25:50.000Z",
-      "updatedAt": "2027-01-01T03:00:48.999Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp",
-      "badge": "Markets",
-      "trendScore": 58,
-      "confidence": "medium"
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T08:30:20.000Z",
+      "updatedAt": "2027-01-01T09:01:41.089Z",
+      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-fee-shaving.webp",
+      "badge": "Analysis",
+      "trendScore": 52,
+      "confidence": "low"
     },
     {
       "id": "crypto-c0267770ab",
       "slug": "new-york-eases-stablecoin-listing-restrictions-dating-to-2023",
       "lane": "crypto",
-      "title": "New York eases stablecoin listing restrictions dating to 2023",
-      "summary": "New York's regulator loosened stablecoin listing restrictions that had been in place since 2023, according to CryptoSlate. The change affects which stablecoins can be listed by New York-regulated entities. Details on the specific rule changes are limited in the initial report.",
-      "whyItMatters": "New York's regime has long set a de facto bar for stablecoin listings nationally, so easing restrictions could widen the field of stablecoins available to US users.",
+      "title": "New York Eases Stablecoin Listing Rules in Place Since 2023",
+      "summary": "New York regulators eased restrictions on stablecoin listings that had been in effect since 2023, CryptoSlate reports. The change loosens rules that previously limited which stablecoins could list in the state. Further detail on the new criteria was not included in this source.",
+      "whyItMatters": "New York's rules have long shaped which stablecoins trade on US platforms, so easing them could widen access for issuers and exchanges.",
       "whatToWatch": [
-        "Which stablecoins gain listing eligibility under the new rules.",
-        "Whether this aligns with New York's broader stablecoin rule overhaul.",
-        "Reaction from exchanges and stablecoin issuers."
+        "Which stablecoins gain new listing approval under the eased rules",
+        "Whether other states follow New York's move"
       ],
       "questions": [
-        "What specifically changed in the listing criteria?",
-        "Which stablecoins were previously excluded and now qualify?",
-        "Does this signal a broader loosening of New York's crypto stance?"
+        "What specific criteria changed in the new rules?",
+        "Does this affect BitLicense holders differently than other platforms?"
       ],
       "sources": [
         {
@@ -204,26 +176,24 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-01T02:10:39.000Z",
-      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "updatedAt": "2027-01-01T09:01:41.089Z",
       "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/new-york-selective-wicket.webp",
       "badge": "Regulatory",
-      "trendScore": 56,
+      "trendScore": 51,
       "confidence": "low"
     },
     {
       "id": "crypto-a09e52d2fd",
       "slug": "crypto-industry-leaders-share-their-wish-lists-for-2027",
       "lane": "crypto",
-      "title": "Crypto industry leaders share their wish lists for 2027",
-      "summary": "Cointelegraph rounded up comments from crypto industry leaders on what they want to see in 2027. The piece reflects industry priorities and predictions, not confirmed plans or announcements.",
-      "whyItMatters": "These roundups show where industry leaders are focusing attention, such as regulation or adoption, even though the comments are opinions, not commitments.",
+      "title": "Crypto Leaders Share Their Wish Lists for 2027",
+      "summary": "Cointelegraph asked industry leaders what they want to see in crypto during 2027. The piece compiles views from across the industry as the new year begins. Specific named priorities were not detailed beyond the representative title.",
+      "whyItMatters": "Industry wish lists can hint at where regulatory and product pushes will concentrate in the coming year.",
       "whatToWatch": [
-        "Whether any named priorities turn into concrete announcements during 2027.",
-        "Follow-up coverage naming specific leaders and their proposals."
+        "Which of these priorities turn into actual policy or product moves in early 2027"
       ],
       "questions": [
-        "Which leaders were quoted, and what did they specifically ask for?",
-        "How many of these wishes materialize by the end of 2027?"
+        "Do these priorities align with what regulators are actually planning?"
       ],
       "sources": [
         {
@@ -235,28 +205,57 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-31T18:00:00.000Z",
-      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "updatedAt": "2027-01-01T09:01:41.089Z",
       "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2SP0FZHMAZC8J9H1XWRB6T/ethereum-10-year-anniversary-of-whitepaper-2.png",
       "badge": "Analysis",
-      "trendScore": 53,
+      "trendScore": 48,
+      "confidence": "medium"
+    },
+    {
+      "id": "crypto-535aae2f05",
+      "slug": "ethereum-researcher-claims-ai-method-weakens-crypto-wallet-security",
+      "lane": "crypto",
+      "title": "Ethereum Researcher Warns $500M at Risk, Urges Privacy Protocol Withdrawals",
+      "summary": "An Ethereum researcher urged users to withdraw funds from a privacy protocol, warning that roughly $500 million is at risk. Cointelegraph reported the warning without naming the specific protocol in the title. The exact nature of the risk was not detailed beyond the warning itself.",
+      "whyItMatters": "A credible warning about a large sum at risk in a privacy protocol could signal an unpatched vulnerability worth tracking closely.",
+      "whatToWatch": [
+        "Whether the protocol team confirms or denies the warning",
+        "Any reported fund movement or exploit in the following days"
+      ],
+      "questions": [
+        "Which protocol and vulnerability does the researcher mean?",
+        "Is this risk already being exploited, or is it precautionary?"
+      ],
+      "sources": [
+        {
+          "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+          "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publisher": "Cointelegraph",
+          "publishedAt": "2026-12-31T16:59:29.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-31T16:59:29.000Z",
+      "updatedAt": "2027-01-01T09:01:41.089Z",
+      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
+      "badge": "Security",
+      "trendScore": 48,
       "confidence": "medium"
     },
     {
       "id": "crypto-6ed58f8808",
       "slug": "coinbase-can-report-bitcoin-cost-basis-on-tax-forms-without-sending-it",
       "lane": "crypto",
-      "title": "Coinbase can report Bitcoin cost basis on tax forms without sending it to the IRS",
-      "summary": "Coinbase can include Bitcoin purchase cost information on customer tax forms without reporting that cost data to the IRS, according to CryptoSlate. The report does not detail the underlying rule or guidance behind this allowance.",
-      "whyItMatters": "Cost-basis reporting affects how crypto investors calculate capital gains and how much data exchanges must share with tax authorities.",
+      "title": "Coinbase Can Report Bitcoin Cost Basis on Tax Forms Without IRS Disclosure",
+      "summary": "CryptoSlate reports that Coinbase can include Bitcoin purchase cost information on customer tax forms without separately reporting that data to the IRS. This touches on how crypto exchanges handle cost-basis reporting under current rules. The article does not specify the exact form or rule involved.",
+      "whyItMatters": "Cost-basis reporting rules affect how accurately crypto holders calculate taxable gains, a recurring pain point for US traders.",
       "whatToWatch": [
-        "Whether the IRS issues further guidance on crypto cost-basis reporting.",
-        "Whether other exchanges adopt the same approach.",
-        "How this affects investors' 2026 tax filings."
+        "Whether the IRS clarifies reporting requirements for exchanges",
+        "How other exchanges handle cost-basis disclosure by comparison"
       ],
       "questions": [
-        "What rule or guidance allows this distinction?",
-        "Does this apply beyond Bitcoin to other assets on Coinbase?",
-        "Could the IRS change this policy later?"
+        "Which specific tax form and rule does this involve?",
+        "Does this create a compliance gap the IRS will later close?"
       ],
       "sources": [
         {
@@ -268,138 +267,51 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-31T20:50:03.000Z",
-      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "updatedAt": "2027-01-01T09:01:41.089Z",
       "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-bitcoin-carbon-copy.webp",
-      "badge": "Tax",
-      "trendScore": 52,
-      "confidence": "low"
-    },
-    {
-      "id": "crypto-d9b56945a7",
-      "slug": "new-york-updates-stablecoin-rules-ahead-of-genius-act-rollout",
-      "lane": "crypto",
-      "title": "New York aligns stablecoin rules with GENIUS Act ahead of January rollout",
-      "summary": "New York's financial regulator overhauled its stablecoin rules to match the federal GENIUS Act standard, ahead of the law's rollout in January. The regulator says the new regime meets GENIUS Act requirements, per CoinDesk, The Block, and Cointelegraph.",
-      "whyItMatters": "Aligning state and federal stablecoin rules reduces regulatory uncertainty for issuers and could speed up compliant stablecoin launches in the largest US market.",
-      "whatToWatch": [
-        "The GENIUS Act's rollout in January 2027.",
-        "Whether other states follow New York's alignment approach.",
-        "Which stablecoin issuers confirm compliance under the new regime."
-      ],
-      "questions": [
-        "What specific rules changed to meet the GENIUS Act standard?",
-        "Will this affect stablecoins already operating under New York's prior regime?",
-        "How does this relate to New York's separate easing of listing restrictions?"
-      ],
-      "sources": [
-        {
-          "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-          "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publisher": "Cointelegraph",
-          "publishedAt": "2026-12-30T19:38:27.000Z"
-        },
-        {
-          "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
-          "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
-          "publisher": "The Block",
-          "publishedAt": "2026-12-30T17:22:18.000Z"
-        },
-        {
-          "title": "New York says new stablecoin regime meets GENIUS Act standards",
-          "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-30T16:47:55.000Z"
-        }
-      ],
-      "sourceCount": 3,
-      "publishedAt": "2026-12-30T16:47:55.000Z",
-      "updatedAt": "2027-01-01T03:00:48.999Z",
-      "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB42T3PJ9BH36EEQKZFSBAQ5/hi-how-to-buy-usd-coin-usdc-in-united-states-2.png",
       "badge": "Regulatory",
-      "trendScore": 52,
-      "confidence": "high"
-    },
-    {
-      "id": "crypto-85fde070c1",
-      "slug": "bitcoin-is-tracking-against-a-liquidity-signal-traders-watch-for-rally",
-      "lane": "crypto",
-      "title": "Bitcoin is tracking against a liquidity signal traders watch for rally calls",
-      "summary": "CryptoSlate reports Bitcoin is moving almost perfectly opposite to a liquidity signal that traders use to predict rallies. The report does not specify which liquidity measure it uses or over what period the correlation holds.",
-      "whyItMatters": "Liquidity-based signals are a common but unproven tool for timing crypto markets, so readers should treat this as one data point, not a forecast.",
-      "whatToWatch": [
-        "Whether the correlation holds as new liquidity data arrives.",
-        "Any named indicator or data source behind the claim."
-      ],
-      "questions": [
-        "Which specific liquidity signal is being referenced?",
-        "Is moving against the signal bullish or bearish by the traders' own logic?",
-        "How reliable has this signal been historically?"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
-          "url": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
-          "publisher": "CryptoSlate",
-          "publishedAt": "2027-01-01T00:50:20.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T00:50:20.000Z",
-      "updatedAt": "2027-01-01T03:00:48.999Z",
-      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-m2-metronome-timing.webp",
-      "badge": "Analysis",
-      "trendScore": 50,
+      "trendScore": 47,
       "confidence": "low"
     },
     {
-      "id": "crypto-5e5e60ae2d",
-      "slug": "crypto-treasury-firms-pivot-from-tokens-to-ai-data-centers",
+      "id": "crypto-6d0ff1f307",
+      "slug": "hacker-news-post-reflects-on-renewed-optimism-about-programming",
       "lane": "crypto",
-      "title": "Crypto treasury firms pivot from tokens to AI data centers",
-      "summary": "Decrypt reports that crypto treasury firms are shifting away from holding crypto tokens and moving into AI infrastructure, including data centers. The report frames this as a broader move out of crypto and into AI-related assets.",
-      "whyItMatters": "If treasury firms are rotating out of crypto holdings into AI infrastructure, it could signal a shift in how institutions view crypto as a treasury asset.",
-      "whatToWatch": [
-        "Which treasury firms are named as making this shift.",
-        "Whether more public companies disclose similar pivots.",
-        "Any effect on crypto markets if treasury selling increases."
-      ],
+      "title": "Hacker News Post Reflects on Renewed Optimism About Programming",
+      "summary": "A post on Hacker News titled \"Today I have some hope about programming\" drew attention on the forum. The single source gives only the title, with no further detail on its content or argument. This item falls outside typical crypto market or regulatory coverage.",
+      "whyItMatters": "This story does not concern digital-asset markets or regulation, so it has limited relevance to readers tracking crypto.",
+      "whatToWatch": [],
       "questions": [
-        "Which specific firms made this move, and how large were the positions?",
-        "Is this a broad trend or a few isolated firms?",
-        "What happens to the crypto tokens these firms previously held?"
+        "What prompted the renewed optimism described in the post?"
       ],
       "sources": [
         {
-          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-          "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
-          "publisher": "Decrypt",
-          "publishedAt": "2026-12-31T18:01:03.000Z"
+          "title": "Tell HN: Today I have some hope about programming",
+          "url": "https://news.ycombinator.com/item?id=51142125",
+          "publisher": "Hacker News",
+          "publishedAt": "2027-01-01T02:45:08Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-31T18:01:03.000Z",
-      "updatedAt": "2027-01-01T03:00:48.999Z",
-      "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-11-gID_7.png@png",
-      "badge": "Markets",
-      "trendScore": 50,
+      "publishedAt": "2027-01-01T02:45:08Z",
+      "updatedAt": "2027-01-01T09:01:41.089Z",
+      "trendScore": 45,
       "confidence": "low"
     },
     {
       "id": "crypto-a0271c1a15",
       "slug": "cryptoquant-bitcoin-could-reach-99-000-in-2027-depending-on-fed-and-qu",
       "lane": "crypto",
-      "title": "CryptoQuant: Bitcoin could reach $99,000 in 2027, depending on Fed and quantum-risk developments",
-      "summary": "Analytics firm CryptoQuant says Bitcoin's price could reach $99,000 in 2027, contingent on Federal Reserve policy and developments around quantum-computing risk to Bitcoin, per The Block. This is a conditional forecast, not a guarantee.",
-      "whyItMatters": "Price targets from analytics firms draw wide attention, but this one rests on multiple uncertain variables, including Fed policy and an unresolved quantum-risk debate.",
+      "title": "CryptoQuant: Bitcoin Could Reach $99,000 in 2027, With Conditions",
+      "summary": "Analytics firm CryptoQuant floated a scenario where Bitcoin reaches $99,000 in 2027, contingent on Federal Reserve policy and quantum-computing developments. This is one firm's conditional projection, not a confirmed outcome. Readers should treat the figure as speculative rather than a forecast to rely on.",
+      "whyItMatters": "Fed policy shifts and quantum-computing risk are both genuine variables for Bitcoin, even though the specific price target is speculative.",
       "whatToWatch": [
-        "Federal Reserve rate decisions through 2027.",
-        "Progress on Bitcoin's quantum-resistance upgrade.",
-        "Whether CryptoQuant revises this forecast as conditions change."
+        "Upcoming Fed policy decisions through 2027",
+        "Any material quantum-computing developments affecting cryptographic security"
       ],
       "questions": [
-        "What specific model or data underlies the $99,000 figure?",
-        "How does quantum-risk progress factor into the price model?",
-        "How have CryptoQuant's past forecasts performed?"
+        "How much weight does CryptoQuant place on quantum risk versus Fed policy?",
+        "What would have to go wrong for this projection to miss badly?"
       ],
       "sources": [
         {
@@ -411,27 +323,55 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-31T19:01:38.000Z",
-      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "updatedAt": "2027-01-01T09:01:41.089Z",
       "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1312574813-scaled.jpg",
       "badge": "Analysis",
-      "trendScore": 49,
+      "trendScore": 44,
       "confidence": "medium"
+    },
+    {
+      "id": "crypto-5e5e60ae2d",
+      "slug": "crypto-treasury-firms-pivot-from-tokens-to-ai-data-centers",
+      "lane": "crypto",
+      "title": "Crypto Treasury Firms Pivot From Tokens to AI Data Centers",
+      "summary": "Decrypt reports that some crypto treasury firms are shifting away from holding tokens and moving into AI data-center investments. The move reflects a broader reallocation of capital from crypto holdings toward AI infrastructure. The article does not name every firm involved or the scale of funds shifted.",
+      "whyItMatters": "If treasury firms broadly rotate out of crypto holdings into AI infrastructure, it could signal reduced institutional conviction in holding tokens directly.",
+      "whatToWatch": [
+        "Whether more treasury firms announce similar pivots",
+        "How token holdings of publicly tracked treasury firms change in coming filings"
+      ],
+      "questions": [
+        "Which firms are leading this shift, and how much capital is involved?",
+        "Is this a permanent strategy change or a tactical reallocation?"
+      ],
+      "sources": [
+        {
+          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+          "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+          "publisher": "Decrypt",
+          "publishedAt": "2026-12-31T18:01:03.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2026-12-31T18:01:03.000Z",
+      "updatedAt": "2027-01-01T09:01:41.089Z",
+      "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-11-gID_7.png@png",
+      "badge": "Analysis",
+      "trendScore": 44,
+      "confidence": "low"
     },
     {
       "id": "crypto-f23d31eaf9",
       "slug": "adam-back-bitcoin-should-protect-small-holdings-as-if-they-could-grow-",
       "lane": "crypto",
-      "title": "Adam Back: Bitcoin should protect small holdings as if they could grow into fortunes",
-      "summary": "Blockstream's Adam Back said Bitcoin should protect small holdings with the same rigor as large ones, since small amounts today could become valuable later, according to CryptoSlate. The report gives limited detail on what specific protection measures Back is proposing.",
-      "whyItMatters": "Back is a prominent Bitcoin figure, and his comments add weight to ongoing discussions about wallet security and upgrade priorities, including the quantum-resistance debate.",
+      "title": "Adam Back Says Bitcoin Should Protect Small Holdings Like Potential Fortunes",
+      "summary": "Blockstream's Adam Back argued that Bitcoin should treat small holdings with the same security priority as large ones, since small amounts could grow into fortunes over time. CryptoSlate reported the comments. The piece centers on Back's view of Bitcoin's long-term security philosophy.",
+      "whyItMatters": "Back is a long-time Bitcoin figure, so his comments on security priorities can shape how the community thinks about wallet and custody design.",
       "whatToWatch": [
-        "Whether Back proposes specific technical measures.",
-        "How this comment connects to Bitcoin's quantum-upgrade debate."
+        "Whether this view translates into specific protocol or wallet proposals"
       ],
       "questions": [
-        "What specific protections is Back calling for?",
-        "Is this related to the quantum-resistance plan discussed elsewhere this week?",
-        "Who would implement such protections, wallet providers or the protocol itself?"
+        "What concrete changes, if any, is Back proposing?"
       ],
       "sources": [
         {
@@ -443,9 +383,10 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-31T22:10:55.000Z",
-      "updatedAt": "2027-01-01T03:00:48.999Z",
+      "updatedAt": "2027-01-01T09:01:41.089Z",
       "imageUrl": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-protective-buffer-case.webp",
-      "trendScore": 48,
+      "badge": "Analysis",
+      "trendScore": 43,
       "confidence": "low"
     }
   ]
