@@ -1,23 +1,179 @@
 {
   "lane": "tech",
-  "generatedAt": "2027-01-01T15:05:09.441Z",
-  "contentVersion": 94,
+  "generatedAt": "2027-01-02T03:26:56.299Z",
+  "contentVersion": 95,
   "stories": [
+    {
+      "id": "tech-bcf10d8256",
+      "slug": "plaud-warns-a-hacker-may-have-accessed-user-recordings-and-conversatio",
+      "lane": "tech",
+      "title": "Plaud warns a hacker may have accessed user recordings and conversations",
+      "summary": "Plaud told users that a hacker may have accessed their recordings, transcriptions, and AI-generated summaries. Plaud makes AI note-taking and recording devices. The company disclosed the incident this week, but the full scope is not yet clear.",
+      "whyItMatters": "The breach raises fresh questions about how AI hardware makers store and protect sensitive voice data.",
+      "whatToWatch": [
+        "Plaud's full account of the breach's scope",
+        "Whether regulators open an inquiry"
+      ],
+      "questions": [
+        "How many users are affected?",
+        "What data did the hacker actually take?"
+      ],
+      "sources": [
+        {
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "publisher": "The Verge",
+          "publishedAt": "2027-01-01T21:08:31.000Z"
+        },
+        {
+          "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "publisher": "Engadget",
+          "publishedAt": "2027-01-01T16:50:29.000Z"
+        }
+      ],
+      "sourceCount": 2,
+      "publishedAt": "2027-01-01T16:50:29.000Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "badge": "Security",
+      "trendScore": 59,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-8dcd010142",
+      "slug": "anthropic-says-claude-user-data-was-sent-to-a-fraud-detection-vendor-b",
+      "lane": "tech",
+      "title": "Anthropic says Claude user data was sent to a fraud detection vendor by mistake",
+      "summary": "Anthropic said it unintentionally sent some Claude user data to a third-party fraud detection vendor. The company called the transfer unintentional and has given few details on its scope. The disclosure adds to scrutiny of how AI firms handle user data.",
+      "whyItMatters": "Even unintentional data sharing by a top AI lab tests user trust in how chat data gets handled.",
+      "whatToWatch": [
+        "Anthropic's follow-up details on what data and how many users were involved"
+      ],
+      "questions": [
+        "How long was the data being shared before Anthropic caught it?",
+        "Did the vendor retain or delete the data?"
+      ],
+      "sources": [
+        {
+          "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "publisher": "Engadget",
+          "publishedAt": "2027-01-01T22:36:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T22:36:00.000Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "imageUrl": "https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg",
+      "badge": "Privacy",
+      "trendScore": 48,
+      "confidence": "low"
+    },
+    {
+      "id": "tech-953292800c",
+      "slug": "anthropic-says-it-unintentionally-sent-chat-and-location-data-to-a-thi",
+      "lane": "tech",
+      "title": "Anthropic says it unintentionally sent chat and location data to a third party",
+      "summary": "Anthropic disclosed that it sent some users' chat and location data to a third party by mistake. The company described the transfer as unintentional. Few other details are available so far.",
+      "whyItMatters": "Location data is especially sensitive, so any accidental exposure sharpens questions about AI companies' data pipelines.",
+      "whatToWatch": [
+        "More detail from Anthropic on which third party received the data",
+        "Any regulatory response"
+      ],
+      "questions": [
+        "Is this the same incident as the fraud-detection-vendor disclosure, or a separate one?",
+        "How many users were affected?"
+      ],
+      "sources": [
+        {
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "publisher": "The Verge",
+          "publishedAt": "2027-01-01T16:56:47.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "badge": "Privacy",
+      "trendScore": 47,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-5090f6b18d",
+      "slug": "spacs-make-a-comeback-with-robot-makers-lining-up-to-use-them",
+      "lane": "tech",
+      "title": "SPACs make a comeback, with robot makers lining up to use them",
+      "summary": "Special purpose acquisition companies are seeing renewed interest, and robot makers are among the firms lining up to use them. A SPAC lets a private company go public faster than a traditional IPO. The trend suggests investors see a new opening to fund robotics firms.",
+      "whyItMatters": "A SPAC wave in robotics would pump fresh capital into physical AI and hardware firms, sharpening competition among them.",
+      "whatToWatch": [
+        "Which robot makers announce SPAC mergers next",
+        "How these stocks perform after going public"
+      ],
+      "questions": [
+        "Will this SPAC cycle end differently than the 2021 boom-and-bust?"
+      ],
+      "sources": [
+        {
+          "title": "SPACs are back, and robot makers are lining up to use them",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+          "publisher": "TechCrunch",
+          "publishedAt": "2027-01-01T17:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T17:00:00.000Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+      "badge": "Markets",
+      "trendScore": 47,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-93929e21d5",
+      "slug": "snap-agrees-to-350-million-settlement-with-new-protections-against-onl",
+      "lane": "tech",
+      "title": "Snap agrees to $350 million settlement with new protections against online predators",
+      "summary": "Snap has agreed to a $350 million settlement that includes stronger protections against online predators. The case centered on child safety concerns tied to the platform. The settlement adds new safeguards alongside the payout.",
+      "whyItMatters": "It is one of the largest settlements tied to child safety on a major social platform, and it sets a bar for what safeguards regulators expect.",
+      "whatToWatch": [
+        "What specific safety features Snap rolls out under the settlement",
+        "Whether other platforms face similar pressure"
+      ],
+      "questions": [
+        "Who brought the underlying claims?",
+        "What is the timeline for the new protections?"
+      ],
+      "sources": [
+        {
+          "title": "Snap's $350 million settlement includes increased protections from online predators",
+          "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+          "publisher": "Engadget",
+          "publishedAt": "2027-01-02T01:39:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T01:39:00.000Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "imageUrl": "https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg",
+      "badge": "Legal",
+      "trendScore": 46,
+      "confidence": "low"
+    },
     {
       "id": "tech-8ae0750b5f",
       "slug": "lugosi-s-dracula-and-karloff-s-frankenstein-enter-the-public-domain",
       "lane": "tech",
-      "title": "Lugosi's Dracula and Karloff's Frankenstein enter the public domain",
-      "summary": "Universal's 1931 horror classics, Dracula starring Bela Lugosi and Frankenstein starring Boris Karloff, have entered the public domain, The Verge reports. The move follows the standard expiration of US copyright terms for films from that era. Anyone can now legally reuse, adapt, or build on these specific screen versions of the characters without a studio license.",
-      "whyItMatters": "Public-domain status opens the door for new creators, including AI tools and indie studios, to reuse iconic imagery that was previously locked behind licensing deals.",
+      "title": "Dracula and Frankenstein's classic film versions enter the public domain",
+      "summary": "Bela Lugosi's Dracula and Boris Karloff's Frankenstein have entered the public domain. The films were long-standing copyright fixtures of classic horror cinema. Losing copyright protection opens them to free reuse and remixing.",
+      "whyItMatters": "Public domain expirations shape what media and AI companies can legally reuse, remix, or train on without a license.",
       "whatToWatch": [
-        "New adaptations, parodies, or products built on the public-domain versions",
-        "Whether Universal leans on trademark law to still limit some commercial uses"
+        "New adaptations or AI-generated works using these characters",
+        "What other notable titles enter the public domain this year"
       ],
-      "questions": [
-        "Will Universal's trademarks on the character designs blunt the practical effect of losing copyright?",
-        "Which other classic-era films or characters enter the public domain next?"
-      ],
+      "questions": [],
       "sources": [
         {
           "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
@@ -28,10 +184,38 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-01T14:00:00.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "badge": "Copyright",
-      "trendScore": 55,
+      "trendScore": 45,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-fad64511b3",
+      "slug": "scientists-model-exotic-quantum-vortexes-using-soap-bubbles",
+      "lane": "tech",
+      "title": "Scientists model exotic quantum vortexes using soap bubbles",
+      "summary": "Researchers found that soap bubbles can model unusual quantum vortex behavior. The approach offers a simple physical stand-in for phenomena that are hard to observe directly. Specific findings beyond this were not detailed in the available report.",
+      "whyItMatters": "Cheap physical analogs like this can speed up research into quantum systems relevant to future computing and materials.",
+      "whatToWatch": [
+        "Follow-up research building on this modeling approach"
+      ],
+      "questions": [
+        "How closely does the soap-bubble model match real quantum vortex behavior?"
+      ],
+      "sources": [
+        {
+          "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "publisher": "Ars Technica",
+          "publishedAt": "2027-01-01T19:01:50.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T19:01:50.000Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+      "badge": "Research",
+      "trendScore": 44,
       "confidence": "medium"
     },
     {
@@ -39,15 +223,13 @@
       "slug": "what-to-expect-at-ces-2027",
       "lane": "tech",
       "title": "What to expect at CES 2027",
-      "summary": "CES 2027, the tech industry's biggest annual trade show, is about to open, and The Verge has published a preview of what to expect. The show traditionally previews the year's dominant product themes across consumer electronics, from AI devices to cars and home tech.",
-      "whyItMatters": "CES previews often set the agenda for which technologies and product categories get industry and media attention for the rest of the year.",
+      "summary": "CES 2027, the large annual tech trade show, is approaching, with previews outlining what companies plan to show off. Expect a wide range of product announcements across consumer electronics. Specific exhibitor details were not included in the available report.",
+      "whyItMatters": "CES sets the tone for the year's consumer tech trends, from AI gadgets to smart home and auto tech.",
       "whatToWatch": [
-        "Keynotes and major product unveilings as CES 2027 opens",
-        "Which theme - AI, robotics, or EVs - dominates this year's show"
+        "Major keynote announcements once CES opens",
+        "Which themes dominate: AI, robotics, or something else"
       ],
-      "questions": [
-        "Will any single company or product define this year's show the way past CES editions have?"
-      ],
+      "questions": [],
       "sources": [
         {
           "title": "What to expect at CES 2027",
@@ -58,25 +240,110 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-01T13:00:00.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
       "badge": "Preview",
-      "trendScore": 54,
+      "trendScore": 44,
       "confidence": "medium"
+    },
+    {
+      "id": "tech-4db02d5414",
+      "slug": "google-raises-pixel-11-prices-by-up-to-350",
+      "lane": "tech",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "summary": "Google has raised prices on its Pixel 11 phone lineup, with some models costing up to $350 more. The increase affects Google's flagship phone pricing. The reason for the hike was not detailed in the available report.",
+      "whyItMatters": "A major price hike on a flagship Android phone could reshape price competition with Apple and Samsung.",
+      "whatToWatch": [
+        "How Pixel 11 sales respond to the higher prices",
+        "Whether rivals adjust their own pricing"
+      ],
+      "questions": [
+        "What is driving the increase: costs, components, or strategy?"
+      ],
+      "sources": [
+        {
+          "title": "Google raises Pixel 11 prices by up to $350",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "publisher": "The Verge",
+          "publishedAt": "2027-01-01T18:03:32.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T18:03:32.000Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "badge": "Pricing",
+      "trendScore": 43,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-141e9de572",
+      "slug": "how-to-regain-control-of-your-social-media-feed",
+      "lane": "tech",
+      "title": "How to regain control of your social media feed",
+      "summary": "A new guide lays out ways users can take back control of their social media feeds if they choose to stay on these platforms. It comes amid ongoing concern about algorithm-driven feeds. The piece focuses on practical steps rather than a single news event.",
+      "whyItMatters": "It reflects growing reader interest in managing, rather than abandoning, algorithm-heavy platforms.",
+      "whatToWatch": [],
+      "questions": [],
+      "sources": [
+        {
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "publisher": "TechCrunch",
+          "publishedAt": "2027-01-01T18:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+      "badge": "Guide",
+      "trendScore": 43,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-a3ddbb6347",
+      "slug": "report-spacex-takes-ownership-of-all-inputs-to-grok",
+      "lane": "tech",
+      "title": "Report: SpaceX takes ownership of all inputs to Grok",
+      "summary": "A report circulating online says SpaceX has taken ownership of all inputs to Grok, the AI chatbot tied to xAI. The claim traces to a social media post picked up by Hacker News, and details remain unconfirmed. No official statement from SpaceX, xAI, or X has been cited yet.",
+      "whyItMatters": "If accurate, this would mark a notable shift in corporate control over Grok's data and ownership structure, with implications for xAI's independence.",
+      "whatToWatch": [
+        "Official confirmation or denial from SpaceX, xAI, or X",
+        "Further clarification on what 'ownership of inputs' means in practice"
+      ],
+      "questions": [
+        "Is this claim accurate, and what does it mean legally and operationally?",
+        "How does this affect Grok users and their data rights?"
+      ],
+      "sources": [
+        {
+          "title": "SpaceX takes ownership of all inputs to Grok",
+          "url": "https://twitter.com/Senerman/status/2138786177440219534",
+          "publisher": "Hacker News",
+          "publishedAt": "2027-01-01T17:37:41Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T17:37:41Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "badge": "Unverified",
+      "trendScore": 43,
+      "confidence": "low"
     },
     {
       "id": "tech-b9e991443f",
       "slug": "physical-ai-s-breakout-year-comes-with-warning-signs-of-a-slowdown",
       "lane": "tech",
-      "title": "Physical AI's breakout year comes with warning signs of a slowdown",
-      "summary": "Ars Technica reports that 2026 was a breakout year for 'physical AI' - artificial intelligence built into robots and other real-world hardware - but warning signs now suggest the pace could slow. The piece frames the past year's momentum alongside emerging caution about what comes next.",
-      "whyItMatters": "Physical AI is one of the biggest bets big tech and robotics companies are making, so any sign of a slowdown affects investment and product plans across the industry.",
+      "title": "Physical AI had a big year, but warning signs of a slowdown are emerging",
+      "summary": "Physical AI, the push to bring AI into robots and real-world machines, had a strong year. New warning signs now suggest growth could slow. The available report does not specify what those signs are.",
+      "whyItMatters": "Physical AI has drawn huge investment, so any slowdown signal matters for robotics makers and their backers.",
       "whatToWatch": [
-        "Whether funding and product launches in physical AI keep pace through 2027",
-        "How companies respond if momentum cools"
+        "Whether funding and deployment pace hold up into the new year",
+        "Specific companies reporting slower growth or delays"
       ],
       "questions": [
-        "What exactly is driving the warning signs - cost, hardware limits, or cooling investor appetite?"
+        "What exactly are the warning signs pointing to?"
       ],
       "sources": [
         {
@@ -88,244 +355,10 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-01T12:00:59.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
       "badge": "Analysis",
-      "trendScore": 53,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-680490b11c",
-      "slug": "hyte-s-y50-pc-case-built-around-ambient-lighting",
-      "lane": "tech",
-      "title": "Hyte's Y50 PC case built around ambient lighting",
-      "summary": "Wired reviewed the Hyte Y50, a PC case the outlet highlights for its extensive ambient lighting design. It's part of Wired's ongoing coverage of PC-building hardware.",
-      "whyItMatters": "Cases like the Y50 show how PC hardware makers increasingly compete on aesthetics and customization, not just performance.",
-      "whatToWatch": [],
-      "questions": [],
-      "sources": [
-        {
-          "title": "Hyte Y50 Review: A PC Case With Endless Aura",
-          "url": "https://www.wired.com/review/hyte-y50/",
-          "publisher": "Wired",
-          "publishedAt": "2027-01-01T12:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T12:00:00.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "imageUrl": "https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg",
-      "badge": "Hardware",
-      "trendScore": 53,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-dea9809e4b",
-      "slug": "wired-picks-the-17-best-evs-coming-in-2027",
-      "lane": "tech",
-      "title": "Wired picks the 17 best EVs coming in 2027",
-      "summary": "Wired has published its list of the 17 best electric vehicles expected in 2027, rounding up the year's notable upcoming EV releases.",
-      "whyItMatters": "The EV lineup for 2027 reflects how aggressively automakers, including tech-adjacent entrants, are pushing into electric and software-defined vehicles.",
-      "whatToWatch": [
-        "Which of the listed EVs actually reach production and delivery in 2027"
-      ],
-      "questions": [],
-      "sources": [
-        {
-          "title": "The 17 Best EVs Coming in 2027",
-          "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
-          "publisher": "Wired",
-          "publishedAt": "2027-01-01T10:30:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T10:30:00.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "imageUrl": "https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/master/pass/120926-Best%20EV%2027.jpg",
-      "trendScore": 52,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-2a237d2655",
-      "slug": "disney-releases-full-ahsoka-season-2-trailer",
-      "lane": "tech",
-      "title": "Disney releases full Ahsoka season 2 trailer",
-      "summary": "Disney rang in the new year by releasing the full trailer for Ahsoka season 2, according to Ars Technica.",
-      "whyItMatters": "It's a marker of how Disney is pacing its streaming content slate for 2027.",
-      "whatToWatch": [
-        "An official Ahsoka season 2 premiere date"
-      ],
-      "questions": [],
-      "sources": [
-        {
-          "title": "Disney rings in the new year with full trailer for Ahsoka S2",
-          "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
-          "publisher": "Ars Technica",
-          "publishedAt": "2027-01-01T14:11:07.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T14:11:07.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
-      "trendScore": 50,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-c6fd94d540",
-      "slug": "the-new-tech-laws-taking-effect-in-2027",
-      "lane": "tech",
-      "title": "The new tech laws taking effect in 2027",
-      "summary": "The Verge has published an overview of new tech-related laws taking effect in 2027, marking the start of a fresh wave of regulation aimed at the industry.",
-      "whyItMatters": "New laws taking effect can immediately change how tech companies operate, from compliance costs to product features available to users.",
-      "whatToWatch": [
-        "How companies adjust products or policies to comply as these laws take effect",
-        "Early enforcement actions under the new rules"
-      ],
-      "questions": [
-        "Which of these laws will have the biggest practical effect on major tech companies?"
-      ],
-      "sources": [
-        {
-          "title": "Meet the new tech laws of 2027",
-          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-          "publisher": "The Verge",
-          "publishedAt": "2027-01-01T13:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T13:00:00.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "badge": "Regulatory",
-      "trendScore": 49,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-a50bf715e4",
-      "slug": "a-newly-described-prehistoric-squid-was-unusually-chunky",
-      "lane": "tech",
-      "title": "A newly described prehistoric squid was unusually chunky",
-      "summary": "Ars Technica reports on a newly described prehistoric squid species notable for being unusually bulky compared to its relatives.",
-      "whyItMatters": "It's a paleontology find rather than a tech industry development, included here mainly for completeness.",
-      "whatToWatch": [],
-      "questions": [],
-      "sources": [
-        {
-          "title": "Strange prehistoric squid was the chunkiest of its kind",
-          "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
-          "publisher": "Ars Technica",
-          "publishedAt": "2027-01-01T13:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T13:00:00.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
-      "trendScore": 49,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-82430daa52",
-      "slug": "wired-s-picks-for-the-best-humidifiers-of-2026",
-      "lane": "tech",
-      "title": "Wired's picks for the best humidifiers of 2026",
-      "summary": "Wired has published a roundup of its recommended humidifiers for home and travel use.",
-      "whyItMatters": "It's a consumer buying guide rather than an industry-moving story.",
-      "whatToWatch": [],
-      "questions": [],
-      "sources": [
-        {
-          "title": "Best Humidifier for Home, Travel & More (2026)",
-          "url": "https://www.wired.com/story/best-humidifiers/",
-          "publisher": "Wired",
-          "publishedAt": "2027-01-01T11:34:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T11:34:00.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "imageUrl": "https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg",
-      "trendScore": 48,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-51d75e3a33",
-      "slug": "wired-s-picks-for-the-best-portable-blenders-of-2027",
-      "lane": "tech",
-      "title": "Wired's picks for the best portable blenders of 2027",
-      "summary": "Wired rounded up its picks for the best portable blenders of 2027, including models from Ninja and Nutribullet.",
-      "whyItMatters": "It's a consumer product guide rather than a broader industry development.",
-      "whatToWatch": [],
-      "questions": [],
-      "sources": [
-        {
-          "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
-          "url": "https://www.wired.com/story/best-portable-blenders-2027/",
-          "publisher": "Wired",
-          "publishedAt": "2027-01-01T11:09:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T11:09:00.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "imageUrl": "https://media.wired.com/photos/6b29f345b19646b1c0eb802a/master/pass/The-Best-Portable-Blenders-Can-Finally-Crush-Ice.jpg",
-      "trendScore": 48,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-139664b0bd",
-      "slug": "how-to-start-and-keep-a-healthy-habit-in-2027",
-      "lane": "tech",
-      "title": "How to start, and keep, a healthy habit in 2027",
-      "summary": "Wired published guidance on how to start and maintain a healthy habit heading into 2027.",
-      "whyItMatters": "It's a lifestyle piece rather than a tech industry story.",
-      "whatToWatch": [],
-      "questions": [],
-      "sources": [
-        {
-          "title": "How to Start (and Keep) a Healthy Habit (2027)",
-          "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
-          "publisher": "Wired",
-          "publishedAt": "2027-01-01T10:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T10:00:00.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "imageUrl": "https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg",
-      "trendScore": 47,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-212a22a694",
-      "slug": "government-takes-one-more-startup-stake-before-year-s-end",
-      "lane": "tech",
-      "title": "The US government adds one more startup stake before 2027",
-      "summary": "TechCrunch reports the US government secured one additional stake in a startup just before 2027 began, continuing a pattern of direct government investment in private companies.",
-      "whyItMatters": "Direct government stakes in startups blur the line between public policy and private tech investment, raising questions about influence and favoritism.",
-      "whatToWatch": [
-        "Which startup received the stake and on what terms, as more details emerge",
-        "Whether this pattern of government equity stakes continues into 2027"
-      ],
-      "questions": [
-        "What is the government's rationale for taking equity rather than offering grants or loans?",
-        "Could this set a precedent for more direct government investment in tech startups?"
-      ],
-      "sources": [
-        {
-          "title": "The government squeezes in one more startup stake before 2027",
-          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-          "publisher": "TechCrunch",
-          "publishedAt": "2027-01-01T00:27:13.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T00:27:13.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
-      "badge": "Policy",
-      "trendScore": 44,
+      "trendScore": 43,
       "confidence": "medium"
     }
   ]

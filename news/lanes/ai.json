@@ -1,7 +1,7 @@
 {
   "lane": "ai",
-  "generatedAt": "2027-01-01T15:05:09.441Z",
-  "contentVersion": 104,
+  "generatedAt": "2027-01-02T03:26:56.299Z",
+  "contentVersion": 105,
   "stories": [
     {
       "id": "ai-tutorial-software-factory-seven-agents",
@@ -123,22 +123,79 @@
           "Record per-task runtime and token cost so expensive stages can be redesigned"
         ]
       },
-      "updatedAt": "2027-01-01T15:05:09.441Z"
+      "updatedAt": "2027-01-02T03:26:56.299Z"
+    },
+    {
+      "id": "ai-e95e649500",
+      "slug": "2026-in-llms-the-year-of-tools-in-a-loop",
+      "lane": "ai",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "A year-end post reviews 2026 as the year AI models moved from single replies to repeated tool use. A model calls a tool, reads the result, then calls another tool to finish a task. Hacker News users discussed the post and its view of the year's shift.",
+      "whyItMatters": "This tool-loop pattern now drives most agentic AI products, so a clear recap helps readers track how the approach matured over the year.",
+      "whatToWatch": [
+        "Whether major labs formalize tool-loop standards in 2027",
+        "New agent products built on this pattern"
+      ],
+      "questions": [
+        "Which specific products best show this shift?",
+        "Does the pattern hold as models scale further?"
+      ],
+      "sources": [
+        {
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+          "publisher": "Hacker News",
+          "publishedAt": "2027-01-02T01:14:47Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T01:14:47Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "imageUrl": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+      "badge": "Analysis",
+      "trendScore": 52,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-0cd76b46ab",
+      "slug": "ask-hn-what-tools-do-you-use-to-avoid-ai-lock-in",
+      "lane": "ai",
+      "title": "Ask HN: What tools do you use to avoid AI lock-in?",
+      "summary": "A Hacker News thread asked readers which tools help them avoid dependence on a single AI vendor. The question reflects growing concern among developers about switching costs between AI providers.",
+      "whyItMatters": "Vendor lock-in affects how much pricing power AI providers hold over the developers and businesses that depend on them.",
+      "whatToWatch": [
+        "Whether any tool or approach gains broad consensus in the thread"
+      ],
+      "questions": [
+        "Do any abstraction layers truly remove lock-in risk, or just hide it?"
+      ],
+      "sources": [
+        {
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "publisher": "Hacker News",
+          "publishedAt": "2027-01-01T14:12:19Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T14:12:19Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "trendScore": 40,
+      "confidence": "low"
     },
     {
       "id": "ai-289ee55cfa",
       "slug": "ask-hn-what-explains-anthropic-s-recent-unpopular-decisions",
       "lane": "ai",
-      "title": "Hacker News users debate Anthropic's recent unpopular decisions",
-      "summary": "A Hacker News thread asks why Anthropic has made several unpopular decisions lately. The post does not name the decisions. Commenters offer their own theories.",
-      "whyItMatters": "Community sentiment shapes Anthropic's standing with developers and enterprise customers.",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "summary": "A Hacker News thread asked why Anthropic has made a series of decisions that upset parts of its user community. The thread title does not list which decisions it means, so no specifics are available from this source.",
+      "whyItMatters": "Anthropic is a top AI lab, so sustained community frustration could affect its developer goodwill and adoption.",
       "whatToWatch": [
-        "Whether commenters name specific decisions.",
-        "Any public response from Anthropic."
+        "Whether Anthropic responds publicly to the criticism"
       ],
       "questions": [
-        "Which decisions prompted the thread?",
-        "Does Anthropic address the criticism directly?"
+        "Which specific decisions triggered this discussion?",
+        "Is the frustration widespread or limited to a vocal group?"
       ],
       "sources": [
         {
@@ -150,23 +207,21 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-31T23:58:38Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
       "badge": "Discussion",
-      "trendScore": 43,
+      "trendScore": 32,
       "confidence": "low"
     },
     {
       "id": "ai-83aeed23ff",
       "slug": "show-hn-photobomb3d-turns-a-printed-photo-into-a-fold-up-3d-cube",
       "lane": "ai",
-      "title": "Show HN: PhotoBomb3D turns a printed photo into a fold-up 3D cube",
-      "summary": "A developer posted PhotoBomb3D on Hacker News. The tool prints an image and folds it into a 3D cube. The listing gives no other details.",
-      "whyItMatters": "It shows the kind of small maker project that circulates alongside AI industry news, though its link to AI is unclear from the title alone.",
-      "whatToWatch": [
-        "Community reaction on Hacker News."
-      ],
+      "title": "Show HN: PhotoBomb3D lets you print an image and fold it into a 3D cube",
+      "summary": "A developer shared PhotoBomb3D on Hacker News's Show HN. The tool turns a printed image into a foldable 3D cube. The source gives no detail on any AI component in the project.",
+      "whyItMatters": "It shows the kind of small maker project the Hacker News community builds and shares, though its tie to the AI industry is unclear from what's available.",
+      "whatToWatch": [],
       "questions": [
-        "Does the tool use AI for image processing?"
+        "Does the tool use any AI processing, or is it a pure print-and-fold design?"
       ],
       "sources": [
         {
@@ -178,25 +233,25 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-01T06:00:27Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "badge": "Maker project",
-      "trendScore": 41,
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "badge": "Show HN",
+      "trendScore": 31,
       "confidence": "low"
     },
     {
       "id": "ai-46ef7cd5c1",
       "slug": "grok-5-beats-neon-ranks-3-overall-and-1-in-knowledge-work",
       "lane": "ai",
-      "title": "xAI's Grok 5 ranks #3 overall and #1 in knowledge work, per Latent Space",
-      "summary": "Latent Space's AI News roundup says xAI's Grok 5 beats a model called \"Neon\" and returns xAI to the frontier of AI model rankings. Grok 5 ranks third overall and first in knowledge work and AI research.",
-      "whyItMatters": "A new frontier-level model from xAI shifts the competitive ranking among top AI labs.",
+      "title": "Grok 5 reportedly ranks #3 overall, #1 in knowledge work and AI research",
+      "summary": "An AI News recap from Latent Space reports that Grok 5 now places #3 overall on a tracked leaderboard, and #1 for knowledge work and AI research tasks. The report says the result beats a model called Neon and puts its maker back at the frontier.",
+      "whyItMatters": "Leaderboard rank shifts like this reshape which lab readers watch as the frontrunner in the fast-moving model race.",
       "whatToWatch": [
-        "Independent benchmarks that confirm or dispute the ranking.",
-        "Responses from rival labs."
+        "Independent benchmark confirmation of the ranking",
+        "Competing labs' response releases"
       ],
       "questions": [
         "What benchmark or methodology produced this ranking?",
-        "What model does \"Neon\" refer to?"
+        "How does Grok 5 compare on tasks outside knowledge work?"
       ],
       "sources": [
         {
@@ -208,26 +263,25 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-01T02:03:22.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
       "imageUrl": "https://latent.space/og/card/post/ainews-grok-5/ea57a88135908474f4bcff972c14fd5c4bd18097638fd258511e5879a9f141bb.png",
-      "badge": "Release",
-      "trendScore": 41,
+      "trendScore": 31,
       "confidence": "low"
     },
     {
       "id": "ai-90f724a692",
       "slug": "river-1-base-new-2-66-trillion-parameter-open-weight-model-surfaces",
       "lane": "ai",
-      "title": "River-1-Base: a 2.66-trillion-parameter open-weight model debuts",
-      "summary": "River-1-Base, a new open-weight AI model with 2.66 trillion parameters, appeared in a Hacker News post. It ranks among the largest open-weight models released so far. The post gives no further detail.",
-      "whyItMatters": "Large open-weight models give developers more options and compete with closed frontier labs.",
+      "title": "River-1-Base: a 2.66 trillion-parameter open-weight model released",
+      "summary": "River-1-Base, an open-weight AI model with 2.66 trillion parameters, was shared and discussed on Hacker News. The source does not name the team behind it or give benchmark results.",
+      "whyItMatters": "Large open-weight releases widen the gap-closing race between open models and closed, proprietary ones.",
       "whatToWatch": [
-        "Independent evaluations of the model's capabilities.",
-        "Confirmation of who released it and under what license."
+        "Independent benchmarks against other open and closed models",
+        "Licensing terms for commercial use"
       ],
       "questions": [
-        "Which organization built River-1-Base?",
-        "What license governs its use?"
+        "Who built River-1-Base, and what data trained it?",
+        "How does it perform against existing open-weight leaders?"
       ],
       "sources": [
         {
@@ -239,24 +293,21 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-31T18:35:42Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
       "imageUrl": "https://river.ai/assets/river-1-base-og.jpg?v=4",
-      "badge": "Release",
-      "trendScore": 36,
+      "trendScore": 26,
       "confidence": "low"
     },
     {
       "id": "ai-b088478632",
       "slug": "latent-space-s-2026-year-in-review-with-gergely-orosz",
       "lane": "ai",
-      "title": "Latent Space podcast releases 2026 year-in-review with Gergely Orosz",
-      "summary": "The Latent Space podcast published a year-in-review episode titled \"Creating Luck,\" featuring Gergely Orosz. The episode title says it covers 2026's biggest AI stories.",
-      "whyItMatters": "Year-in-review episodes from industry commentators help readers place the year's AI news in context.",
-      "whatToWatch": [
-        "Specific stories and trends named in the episode."
-      ],
+      "title": "Latent Space's 2026 year-in-review episode, with Gergely Orosz",
+      "summary": "Latent Space published a year-end podcast episode titled \"Creating Luck,\" featuring Gergely Orosz, that reviews the biggest AI moments of 2026. It is framed as a \"greatest hits\" recap of the year.",
+      "whyItMatters": "A year-in-review from a closely followed AI podcast helps readers see which stories mattered most across 2026.",
+      "whatToWatch": [],
       "questions": [
-        "What does the episode name as 2026's biggest AI story?"
+        "Which moments does the episode name as the year's biggest?"
       ],
       "sources": [
         {
@@ -268,54 +319,51 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-31T21:37:40.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
       "imageUrl": "https://i.ytimg.com/vi/yqnEXp6Zsi0/maxresdefault.jpg",
-      "badge": "Analysis",
-      "trendScore": 32,
+      "badge": "Recap",
+      "trendScore": 22,
       "confidence": "low"
     },
     {
-      "id": "ai-d1da8a168b",
-      "slug": "gnu-project-told-do-not-submit-llm-generated-code-to-packages",
+      "id": "ai-107e339fd8",
+      "slug": "show-hn-big-wide-a-social-network-built-on-rss",
       "lane": "ai",
-      "title": "GNU project asks maintainers not to install LLM-generated code in GNU packages",
-      "summary": "A post titled \"Please Do Not Install Code Generated by LLMs into GNU Packages\" spread on Hacker News. It asks GNU package maintainers to avoid merging code written by large language models.",
-      "whyItMatters": "It signals continued resistance in parts of the open-source community to AI-generated code, a stance other projects may follow.",
-      "whatToWatch": [
-        "Whether other open-source projects adopt similar policies.",
-        "Maintainer and community reaction."
-      ],
+      "title": "Show HN: Big Wide, a social network built on RSS",
+      "summary": "A developer shared Big Wide on Hacker News's Show HN. It is a social network built on top of RSS feeds. The source gives no detail on any AI feature in the product.",
+      "whyItMatters": "It is a community project worth noting for this lane only if it intersects with AI features, which isn't confirmed here.",
+      "whatToWatch": [],
       "questions": [
-        "What reasons does the post give for the request?",
-        "Is this a formal GNU policy or a tentative request?"
+        "Does Big Wide use AI for feed curation or ranking?"
       ],
       "sources": [
         {
-          "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+          "title": "Show HN: Big Wide – A social network built on RSS",
+          "url": "https://bigwide.net/",
           "publisher": "Hacker News",
-          "publishedAt": "2026-12-31T12:16:33Z"
+          "publishedAt": "2026-12-31T16:57:51Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2026-12-31T12:16:33Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "badge": "Policy",
-      "trendScore": 32,
+      "publishedAt": "2026-12-31T16:57:51Z",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "imageUrl": "https://bigwide.net/images/big-wide.png",
+      "badge": "Show HN",
+      "trendScore": 21,
       "confidence": "low"
     },
     {
       "id": "ai-34f8638aa5",
       "slug": "microsoft-s-ai-chief-shares-15-predictions-for-2027",
       "lane": "ai",
-      "title": "Microsoft AI chief Mustafa Suleyman shares 15 predictions for 2027",
-      "summary": "Mustafa Suleyman, Microsoft's AI chief, published 15 predictions for 2027. The post circulated on Hacker News from a Twitter/X source. The specific predictions are not detailed in the title.",
-      "whyItMatters": "Suleyman leads AI strategy at one of the largest AI players, so his forecasts can hint at where Microsoft focuses its efforts.",
+      "title": "Microsoft's AI chief shares 15 predictions for 2027",
+      "summary": "Mustafa Suleyman, Microsoft's AI chief, posted 15 predictions for AI in 2027. The predictions circulated on social media and were picked up and discussed on Hacker News.",
+      "whyItMatters": "Predictions from a top lab executive signal where a major AI player expects the industry to head next.",
       "whatToWatch": [
-        "Which predictions get tested against real events during 2027."
+        "Which predictions get tested against real events through 2027"
       ],
       "questions": [
-        "What are the 15 predictions?"
+        "Which of the 15 predictions is most specific and checkable?"
       ],
       "sources": [
         {
@@ -327,68 +375,8 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-31T16:34:00Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "badge": "Commentary",
-      "trendScore": 31,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-9850b68c76",
-      "slug": "fediverse-user-says-they-took-960-from-lemmy-ai-spambots",
-      "lane": "ai",
-      "title": "A user says they 'stole' $960 from spambots on a Lemmy instance",
-      "summary": "A Hacker News post describes taking $960 from spambots running on the Fediverse instance lemmy.1095.me. The post does not explain whether the spambots use AI or how the money was obtained.",
-      "whyItMatters": "Automated spam and scam bots, often AI-assisted, keep targeting decentralized social platforms.",
-      "whatToWatch": [
-        "Response from the Lemmy instance's admins.",
-        "Whether the spambot operation gets shut down."
-      ],
-      "questions": [
-        "Do the spambots use AI-generated content?",
-        "How exactly was the money taken?"
-      ],
-      "sources": [
-        {
-          "title": "I just stole $960 from the lemmy.1095.me spambots",
-          "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-          "publisher": "Hacker News",
-          "publishedAt": "2026-12-31T11:11:00Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T11:11:00Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "trendScore": 28,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-cbb13dcdb2",
-      "slug": "alibaba-ships-qwen-image-3-5-and-qwen-audio-4-pulls-back-from-open-lic",
-      "lane": "ai",
-      "title": "Alibaba ships Qwen Image 3.5 and Qwen Audio 4, but drops the open-weight release",
-      "summary": "Alibaba released Qwen Image 3.5, ranked the #3 image model, and Qwen Audio 4, ranked the #1 text-to-speech model, per Latent Space's AI News. Unlike earlier Qwen releases, these two models are not open.",
-      "whyItMatters": "Alibaba pulling back from open weights marks a shift for one of the biggest open-model providers, affecting developers who relied on open Qwen releases.",
-      "whatToWatch": [
-        "Whether Alibaba opens these models later.",
-        "How competitors respond to Alibaba's closed approach."
-      ],
-      "questions": [
-        "Why did Alibaba close these releases?",
-        "What access terms apply instead?"
-      ],
-      "sources": [
-        {
-          "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
-          "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
-          "publisher": "Latent Space",
-          "publishedAt": "2026-12-31T06:33:49.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T06:33:49.000Z",
-      "updatedAt": "2027-01-01T15:05:09.441Z",
-      "imageUrl": "https://latent.space/og/card/post/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/cea614c29070c45c73d70abf3b05ba65db972ad7a6cfaeba514dae5757f6b6cb.png",
-      "badge": "Release",
+      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "badge": "Analysis",
       "trendScore": 20,
       "confidence": "low"
     }
