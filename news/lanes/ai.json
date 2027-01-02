@@ -1,7 +1,7 @@
 {
   "lane": "ai",
-  "generatedAt": "2027-01-02T09:28:31.204Z",
-  "contentVersion": 106,
+  "generatedAt": "2027-01-02T15:29:45.068Z",
+  "contentVersion": 107,
   "stories": [
     {
       "id": "ai-tutorial-software-factory-seven-agents",
@@ -123,22 +123,52 @@
           "Record per-task runtime and token cost so expensive stages can be redesigned"
         ]
       },
-      "updatedAt": "2027-01-02T09:28:31.204Z"
+      "updatedAt": "2027-01-02T15:29:45.068Z"
+    },
+    {
+      "id": "ai-c68f9a8bb9",
+      "slug": "teaching-novice-computing-and-programming-in-the-age-of-agentic-ai",
+      "lane": "ai",
+      "title": "Teaching Novice Computing and Programming in the Age of Agentic AI",
+      "summary": "A piece titled \"Teaching Novice Computing and Programming in the Agentic AI Era\" is gaining attention on Hacker News. It looks at how agentic AI tools may change the way schools teach coding to beginners. Few other details are available yet.",
+      "whyItMatters": "Educators and computer science programs face pressure to adapt courses as students use AI agents to write and debug code.",
+      "whatToWatch": [
+        "Follow-up commentary from educators and the Hacker News community",
+        "Whether schools announce curriculum changes in response"
+      ],
+      "questions": [
+        "What specific teaching changes does the piece propose?",
+        "How should schools test student skill when AI agents can write code?"
+      ],
+      "sources": [
+        {
+          "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+          "publisher": "Hacker News",
+          "publishedAt": "2027-01-02T11:48:35Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T11:48:35Z",
+      "updatedAt": "2027-01-02T15:29:45.068Z",
+      "badge": "Opinion",
+      "trendScore": 51,
+      "confidence": "low"
     },
     {
       "id": "ai-e95e649500",
       "slug": "2026-in-llms-the-year-of-tools-in-a-loop",
       "lane": "ai",
-      "title": "2026 in LLMs: The Year of 'Tools in a Loop'",
-      "summary": "A widely discussed year-end post reviews 2026 as the year AI systems moved from single prompts to tools running in a loop, chaining actions on their own. The piece gained traction on Hacker News as the AI community reflected on this shift. The supplied source gives only the title, so further detail is not available here.",
-      "whyItMatters": "The framing names a real shift many builders feel: agents now act in repeated cycles, not one-off answers.",
+      "title": "2026 in LLMs: The Year of Tools in a Loop",
+      "summary": "A retrospective called \"2026 in LLMs: The Year of Tools in a Loop\" is circulating on Hacker News. It looks back at 2026 and frames the year around AI models running tools in a loop, a pattern tied to agentic AI systems. The piece was shared on January 2, 2027.",
+      "whyItMatters": "A year-end look at LLM progress helps readers track how agentic, tool-using AI systems became the industry's main focus in 2026.",
       "whatToWatch": [
-        "Whether 2027 product launches lean further into agentic loops",
-        "More retrospectives that adopt or challenge this framing"
+        "Whether 2027 continues the shift toward tool-using AI agents",
+        "Reactions and rebuttals from the AI community on Hacker News"
       ],
       "questions": [
-        "What specific examples does the review cite as 'tools in a loop'?",
-        "Is this framing a consensus view, or one writer's take?"
+        "Which vendors led the shift to tool-using agents in 2026?",
+        "What comes after \"tools in a loop\" as the next trend?"
       ],
       "sources": [
         {
@@ -150,10 +180,66 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-02T01:14:47Z",
-      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "updatedAt": "2027-01-02T15:29:45.068Z",
       "imageUrl": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
       "badge": "Analysis",
-      "trendScore": 49,
+      "trendScore": 45,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-431fd69332",
+      "slug": "maple-mono-8-open-source-monospace-font-adds-variable-weight",
+      "lane": "ai",
+      "title": "Maple Mono 8: Open-Source Monospace Font Adds Variable Weight",
+      "summary": "Maple Mono 8, an open-source rounded monospace font with variable weight support, was shared on Hacker News on January 2, 2027. It is a developer typography tool, not an AI product. No direct AI angle is stated in available information.",
+      "whyItMatters": "This story sits outside core AI industry news but may interest readers who use monospace fonts in AI coding tools and terminals.",
+      "whatToWatch": [
+        "Community reaction and adoption on Hacker News"
+      ],
+      "questions": [],
+      "sources": [
+        {
+          "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+          "url": "https://font.subf.dev/?v=8",
+          "publisher": "Hacker News",
+          "publishedAt": "2027-01-02T08:15:53Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T08:15:53Z",
+      "updatedAt": "2027-01-02T15:29:45.068Z",
+      "imageUrl": "https://font.subf.dev/og-image.png",
+      "trendScore": 44,
+      "confidence": "low"
+    },
+    {
+      "id": "ai-df407e0e99",
+      "slug": "fraud-kits-use-prompt-injection-to-stop-ai-agents-from-writing-them-up",
+      "lane": "ai",
+      "title": "Fraud Kits Use Prompt Injection to Stop AI Agents From Writing Them Up",
+      "summary": "A report on Hacker News describes fraud software modules that use prompt injection to stop Claude and other AI agents from writing analyses about them. The tactic targets AI agents used for fraud research or detection. It was shared on January 1, 2027.",
+      "whyItMatters": "This points to a new front in the contest between AI-based security research and scammers who now design tools to resist AI analysis.",
+      "whatToWatch": [
+        "Whether AI vendors add defenses against this kind of prompt injection",
+        "More reports of fraud tools built to evade AI-based detection"
+      ],
+      "questions": [
+        "How widespread is this prompt-injection defense among fraud tools?",
+        "Can AI agents detect and resist these injection attempts?"
+      ],
+      "sources": [
+        {
+          "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+          "url": "https://news.ycombinator.com/item?id=51153304",
+          "publisher": "Hacker News",
+          "publishedAt": "2027-01-01T22:47:43Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T22:47:43Z",
+      "updatedAt": "2027-01-02T15:29:45.068Z",
+      "badge": "Security",
+      "trendScore": 40,
       "confidence": "low"
     },
     {
@@ -161,15 +247,15 @@
       "slug": "ask-hn-what-tools-do-you-use-to-avoid-ai-lock-in",
       "lane": "ai",
       "title": "Ask HN: What Tools Do You Use to Avoid AI Lock-In?",
-      "summary": "A Hacker News thread asks developers what tools and habits they use to avoid depending on one AI vendor. The question points to a real worry among practitioners about switching costs as model providers change pricing, access, and terms. The supplied source does not list which tools or answers the thread favors.",
-      "whyItMatters": "Lock-in worries shape how companies pick AI providers and build products, a live concern as the market consolidates around a few labs.",
+      "summary": "A Hacker News discussion asks what tools people use to avoid getting locked into one AI vendor. It was posted on January 1, 2027. The thread reflects growing concern among developers about depending on a single AI provider.",
+      "whyItMatters": "Vendor lock-in worries shape how companies choose and switch between AI providers, which affects competition across the industry.",
       "whatToWatch": [
-        "Which tools or patterns get the most support in the thread",
-        "Whether vendors add portability features in response"
+        "Which tools or strategies gain traction in the discussion",
+        "Whether vendors respond with more portable or open standards"
       ],
       "questions": [
-        "What specific lock-in risks do developers name most often?",
-        "Do any concrete tools or standards emerge as favorites?"
+        "What specific risks do developers see in AI lock-in?",
+        "Do any vendors offer migration tools to ease switching?"
       ],
       "sources": [
         {
@@ -181,50 +267,20 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-01T14:12:19Z",
-      "updatedAt": "2027-01-02T09:28:31.204Z",
-      "trendScore": 36,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-289ee55cfa",
-      "slug": "ask-hn-what-explains-anthropic-s-recent-unpopular-decisions",
-      "lane": "ai",
-      "title": "Ask HN: What Explains Anthropic's Recent String of Unpopular Decisions?",
-      "summary": "A Hacker News discussion asks why Anthropic has made a series of decisions that users see as unpopular. The supplied source does not name which decisions the thread means. It reflects community sentiment, not a confirmed event announced by Anthropic itself.",
-      "whyItMatters": "Public sentiment toward a leading AI lab affects trust and adoption, even without one clear news event driving it.",
-      "whatToWatch": [
-        "Whether Anthropic responds publicly to the criticism",
-        "Which specific decisions the discussion settles on as most contentious"
-      ],
-      "questions": [
-        "Which decisions by Anthropic does this thread refer to?",
-        "Is this a broad view, or a vocal minority on Hacker News?"
-      ],
-      "sources": [
-        {
-          "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "publisher": "Hacker News",
-          "publishedAt": "2026-12-31T23:58:38Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T23:58:38Z",
-      "updatedAt": "2027-01-02T09:28:31.204Z",
-      "trendScore": 27,
+      "updatedAt": "2027-01-02T15:29:45.068Z",
+      "badge": "Community",
+      "trendScore": 31,
       "confidence": "low"
     },
     {
       "id": "ai-83aeed23ff",
       "slug": "show-hn-photobomb3d-turns-a-printed-photo-into-a-fold-up-3d-cube",
       "lane": "ai",
-      "title": "Show HN: PhotoBomb3D Turns a Printed Image Into a Foldable 3D Cube",
-      "summary": "A developer shared PhotoBomb3D on Hacker News, a tool that lets a user print any image and fold it into a 3D cube. The supplied source does not describe any AI component in the tool. It reads as a small maker-community project rather than a major AI industry development.",
-      "whyItMatters": "It shows the kind of small creative tool that circulates on Hacker News, though it has no clear tie to shifts in the AI industry.",
+      "title": "Show HN: PhotoBomb3D Folds Any Image Into a 3D Cube",
+      "summary": "A Hacker News \"Show HN\" post introduces PhotoBomb3D, a tool that prints an image and folds it into a 3D cube. It was shared on January 1, 2027. The project does not appear to involve AI, based on available information.",
+      "whyItMatters": "This story falls outside core AI industry news and mainly interests makers and hobbyists.",
       "whatToWatch": [],
-      "questions": [
-        "Does this project use AI for image processing, or is it a purely geometric tool?"
-      ],
+      "questions": [],
       "sources": [
         {
           "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
@@ -235,68 +291,8 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-01T06:00:27Z",
-      "updatedAt": "2027-01-02T09:28:31.204Z",
-      "trendScore": 26,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-46ef7cd5c1",
-      "slug": "grok-5-beats-neon-ranks-3-overall-and-1-in-knowledge-work",
-      "lane": "ai",
-      "title": "Grok 5 Reportedly Hits #3 Overall, #1 in Knowledge Work and AI Research",
-      "summary": "The AINews newsletter reports that Grok 5 beat a model called Neon and returned what it labels \"SpaceXSI\" to the frontier of AI model performance, ranking #3 overall and #1 in knowledge work and AI research on an unspecified leaderboard. The supplied source does not explain the benchmark, its methodology, or what \"SpaceXSI\" refers to. The claim comes from a single newsletter roundup, not an independent benchmark release.",
-      "whyItMatters": "Leaderboard shifts like this shape which lab reviewers treat as the pace-setter, even before outside verification.",
-      "whatToWatch": [
-        "Independent benchmark confirmation of the Grok 5 ranking",
-        "Responses from labs whose models it reportedly passed"
-      ],
-      "questions": [
-        "What benchmark or leaderboard produces this #3 overall ranking?",
-        "What is \"SpaceXSI\", and what entity or model does it refer to?",
-        "What model is \"Neon\", and who built it?"
-      ],
-      "sources": [
-        {
-          "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
-          "url": "https://latent.space/p/ainews-grok-5/",
-          "publisher": "Latent Space",
-          "publishedAt": "2027-01-01T02:03:22.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T02:03:22.000Z",
-      "updatedAt": "2027-01-02T09:28:31.204Z",
-      "imageUrl": "https://latent.space/og/card/post/ainews-grok-5/ea57a88135908474f4bcff972c14fd5c4bd18097638fd258511e5879a9f141bb.png",
-      "badge": "Analysis",
-      "trendScore": 26,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-b088478632",
-      "slug": "latent-space-s-2026-year-in-review-with-gergely-orosz",
-      "lane": "ai",
-      "title": "Latent Space's 2026 Year in Review, With Gergely Orosz",
-      "summary": "The Latent Space podcast published a year-in-review episode, \"Creating Luck and Latent Space,\" with guest Gergely Orosz, covering the show's 2026 highlights. The episode is framed as a recap of the year's biggest AI moments. The supplied source does not list which specific stories make the \"greatest hits.\"",
-      "whyItMatters": "Year-in-review episodes from a trusted AI podcast help readers see which 2026 stories had lasting impact.",
-      "whatToWatch": [
-        "Which 2026 stories the episode singles out as most significant"
-      ],
-      "questions": [
-        "What does Gergely Orosz add to the discussion specifically?"
-      ],
-      "sources": [
-        {
-          "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
-          "url": "https://latent.space/p/2026-recap/",
-          "publisher": "Latent Space",
-          "publishedAt": "2026-12-31T21:37:40.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T21:37:40.000Z",
-      "updatedAt": "2027-01-02T09:28:31.204Z",
-      "imageUrl": "https://i.ytimg.com/vi/yqnEXp6Zsi0/maxresdefault.jpg",
-      "trendScore": 17,
+      "updatedAt": "2027-01-02T15:29:45.068Z",
+      "trendScore": 21,
       "confidence": "low"
     }
   ]
