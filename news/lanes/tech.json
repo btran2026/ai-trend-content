@@ -1,22 +1,24 @@
 {
   "lane": "tech",
-  "generatedAt": "2027-01-02T03:26:56.299Z",
-  "contentVersion": 95,
+  "generatedAt": "2027-01-02T09:28:31.204Z",
+  "contentVersion": 96,
   "stories": [
     {
       "id": "tech-bcf10d8256",
       "slug": "plaud-warns-a-hacker-may-have-accessed-user-recordings-and-conversatio",
       "lane": "tech",
-      "title": "Plaud warns a hacker may have accessed user recordings and conversations",
-      "summary": "Plaud told users that a hacker may have accessed their recordings, transcriptions, and AI-generated summaries. Plaud makes AI note-taking and recording devices. The company disclosed the incident this week, but the full scope is not yet clear.",
-      "whyItMatters": "The breach raises fresh questions about how AI hardware makers store and protect sensitive voice data.",
+      "title": "Plaud Discloses Breach That May Have Exposed User Recordings and Transcripts",
+      "summary": "Plaud, maker of AI voice-recording devices, said a hacker may have accessed users' private recordings, transcriptions, and AI-generated summaries in a recent breach. The Verge and Engadget reported the disclosure on January 1, 2027. Plaud has not detailed how many users are affected or how the breach occurred.",
+      "whyItMatters": "The breach highlights the privacy risk of AI devices that record and store sensitive personal conversations.",
       "whatToWatch": [
-        "Plaud's full account of the breach's scope",
-        "Whether regulators open an inquiry"
+        "Plaud's full disclosure of the breach's scope and cause",
+        "Whether affected users get individual notifications",
+        "Any regulatory or legal response to the breach"
       ],
       "questions": [
-        "How many users are affected?",
-        "What data did the hacker actually take?"
+        "How many users were affected?",
+        "What caused the breach?",
+        "Were raw recordings exposed, or just transcripts and summaries?"
       ],
       "sources": [
         {
@@ -34,331 +36,351 @@
       ],
       "sourceCount": 2,
       "publishedAt": "2027-01-01T16:50:29.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
       "badge": "Security",
-      "trendScore": 59,
+      "trendScore": 54,
       "confidence": "medium"
     },
     {
-      "id": "tech-8dcd010142",
-      "slug": "anthropic-says-claude-user-data-was-sent-to-a-fraud-detection-vendor-b",
+      "id": "tech-687b7ba02e",
+      "slug": "wired-rounds-up-h-r-block-discount-codes-for-tax-season",
       "lane": "tech",
-      "title": "Anthropic says Claude user data was sent to a fraud detection vendor by mistake",
-      "summary": "Anthropic said it unintentionally sent some Claude user data to a third-party fraud detection vendor. The company called the transfer unintentional and has given few details on its scope. The disclosure adds to scrutiny of how AI firms handle user data.",
-      "whyItMatters": "Even unintentional data sharing by a top AI lab tests user trust in how chat data gets handled.",
-      "whatToWatch": [
-        "Anthropic's follow-up details on what data and how many users were involved"
-      ],
-      "questions": [
-        "How long was the data being shared before Anthropic caught it?",
-        "Did the vendor retain or delete the data?"
-      ],
-      "sources": [
-        {
-          "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
-          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
-          "publisher": "Engadget",
-          "publishedAt": "2027-01-01T22:36:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T22:36:00.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "imageUrl": "https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg",
-      "badge": "Privacy",
-      "trendScore": 48,
-      "confidence": "low"
-    },
-    {
-      "id": "tech-953292800c",
-      "slug": "anthropic-says-it-unintentionally-sent-chat-and-location-data-to-a-thi",
-      "lane": "tech",
-      "title": "Anthropic says it unintentionally sent chat and location data to a third party",
-      "summary": "Anthropic disclosed that it sent some users' chat and location data to a third party by mistake. The company described the transfer as unintentional. Few other details are available so far.",
-      "whyItMatters": "Location data is especially sensitive, so any accidental exposure sharpens questions about AI companies' data pipelines.",
-      "whatToWatch": [
-        "More detail from Anthropic on which third party received the data",
-        "Any regulatory response"
-      ],
-      "questions": [
-        "Is this the same incident as the fraud-detection-vendor disclosure, or a separate one?",
-        "How many users were affected?"
-      ],
-      "sources": [
-        {
-          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "publisher": "The Verge",
-          "publishedAt": "2027-01-01T16:56:47.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T16:56:47.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "badge": "Privacy",
-      "trendScore": 47,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-5090f6b18d",
-      "slug": "spacs-make-a-comeback-with-robot-makers-lining-up-to-use-them",
-      "lane": "tech",
-      "title": "SPACs make a comeback, with robot makers lining up to use them",
-      "summary": "Special purpose acquisition companies are seeing renewed interest, and robot makers are among the firms lining up to use them. A SPAC lets a private company go public faster than a traditional IPO. The trend suggests investors see a new opening to fund robotics firms.",
-      "whyItMatters": "A SPAC wave in robotics would pump fresh capital into physical AI and hardware firms, sharpening competition among them.",
-      "whatToWatch": [
-        "Which robot makers announce SPAC mergers next",
-        "How these stocks perform after going public"
-      ],
-      "questions": [
-        "Will this SPAC cycle end differently than the 2021 boom-and-bust?"
-      ],
-      "sources": [
-        {
-          "title": "SPACs are back, and robot makers are lining up to use them",
-          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
-          "publisher": "TechCrunch",
-          "publishedAt": "2027-01-01T17:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T17:00:00.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
-      "badge": "Markets",
-      "trendScore": 47,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-93929e21d5",
-      "slug": "snap-agrees-to-350-million-settlement-with-new-protections-against-onl",
-      "lane": "tech",
-      "title": "Snap agrees to $350 million settlement with new protections against online predators",
-      "summary": "Snap has agreed to a $350 million settlement that includes stronger protections against online predators. The case centered on child safety concerns tied to the platform. The settlement adds new safeguards alongside the payout.",
-      "whyItMatters": "It is one of the largest settlements tied to child safety on a major social platform, and it sets a bar for what safeguards regulators expect.",
-      "whatToWatch": [
-        "What specific safety features Snap rolls out under the settlement",
-        "Whether other platforms face similar pressure"
-      ],
-      "questions": [
-        "Who brought the underlying claims?",
-        "What is the timeline for the new protections?"
-      ],
-      "sources": [
-        {
-          "title": "Snap's $350 million settlement includes increased protections from online predators",
-          "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
-          "publisher": "Engadget",
-          "publishedAt": "2027-01-02T01:39:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-02T01:39:00.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "imageUrl": "https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg",
-      "badge": "Legal",
-      "trendScore": 46,
-      "confidence": "low"
-    },
-    {
-      "id": "tech-8ae0750b5f",
-      "slug": "lugosi-s-dracula-and-karloff-s-frankenstein-enter-the-public-domain",
-      "lane": "tech",
-      "title": "Dracula and Frankenstein's classic film versions enter the public domain",
-      "summary": "Bela Lugosi's Dracula and Boris Karloff's Frankenstein have entered the public domain. The films were long-standing copyright fixtures of classic horror cinema. Losing copyright protection opens them to free reuse and remixing.",
-      "whyItMatters": "Public domain expirations shape what media and AI companies can legally reuse, remix, or train on without a license.",
-      "whatToWatch": [
-        "New adaptations or AI-generated works using these characters",
-        "What other notable titles enter the public domain this year"
-      ],
-      "questions": [],
-      "sources": [
-        {
-          "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-          "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
-          "publisher": "The Verge",
-          "publishedAt": "2027-01-01T14:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T14:00:00.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "trendScore": 45,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-fad64511b3",
-      "slug": "scientists-model-exotic-quantum-vortexes-using-soap-bubbles",
-      "lane": "tech",
-      "title": "Scientists model exotic quantum vortexes using soap bubbles",
-      "summary": "Researchers found that soap bubbles can model unusual quantum vortex behavior. The approach offers a simple physical stand-in for phenomena that are hard to observe directly. Specific findings beyond this were not detailed in the available report.",
-      "whyItMatters": "Cheap physical analogs like this can speed up research into quantum systems relevant to future computing and materials.",
-      "whatToWatch": [
-        "Follow-up research building on this modeling approach"
-      ],
-      "questions": [
-        "How closely does the soap-bubble model match real quantum vortex behavior?"
-      ],
-      "sources": [
-        {
-          "title": "Exotic quantum vortexes can be modeled with soap bubbles",
-          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
-          "publisher": "Ars Technica",
-          "publishedAt": "2027-01-01T19:01:50.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T19:01:50.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
-      "badge": "Research",
-      "trendScore": 44,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-6d2175c5a0",
-      "slug": "what-to-expect-at-ces-2027",
-      "lane": "tech",
-      "title": "What to expect at CES 2027",
-      "summary": "CES 2027, the large annual tech trade show, is approaching, with previews outlining what companies plan to show off. Expect a wide range of product announcements across consumer electronics. Specific exhibitor details were not included in the available report.",
-      "whyItMatters": "CES sets the tone for the year's consumer tech trends, from AI gadgets to smart home and auto tech.",
-      "whatToWatch": [
-        "Major keynote announcements once CES opens",
-        "Which themes dominate: AI, robotics, or something else"
-      ],
-      "questions": [],
-      "sources": [
-        {
-          "title": "What to expect at CES 2027",
-          "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-          "publisher": "The Verge",
-          "publishedAt": "2027-01-01T13:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T13:00:00.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
-      "badge": "Preview",
-      "trendScore": 44,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-4db02d5414",
-      "slug": "google-raises-pixel-11-prices-by-up-to-350",
-      "lane": "tech",
-      "title": "Google raises Pixel 11 prices by up to $350",
-      "summary": "Google has raised prices on its Pixel 11 phone lineup, with some models costing up to $350 more. The increase affects Google's flagship phone pricing. The reason for the hike was not detailed in the available report.",
-      "whyItMatters": "A major price hike on a flagship Android phone could reshape price competition with Apple and Samsung.",
-      "whatToWatch": [
-        "How Pixel 11 sales respond to the higher prices",
-        "Whether rivals adjust their own pricing"
-      ],
-      "questions": [
-        "What is driving the increase: costs, components, or strategy?"
-      ],
-      "sources": [
-        {
-          "title": "Google raises Pixel 11 prices by up to $350",
-          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
-          "publisher": "The Verge",
-          "publishedAt": "2027-01-01T18:03:32.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T18:03:32.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "badge": "Pricing",
-      "trendScore": 43,
-      "confidence": "medium"
-    },
-    {
-      "id": "tech-141e9de572",
-      "slug": "how-to-regain-control-of-your-social-media-feed",
-      "lane": "tech",
-      "title": "How to regain control of your social media feed",
-      "summary": "A new guide lays out ways users can take back control of their social media feeds if they choose to stay on these platforms. It comes amid ongoing concern about algorithm-driven feeds. The piece focuses on practical steps rather than a single news event.",
-      "whyItMatters": "It reflects growing reader interest in managing, rather than abandoning, algorithm-heavy platforms.",
+      "title": "Wired Rounds Up H&R Block Discount Codes for Tax Season",
+      "summary": "Wired published a roundup of current H&R Block promo codes, including 25% off DIY tax filing and discounts on Tax Pro Assist. This is a consumer deals listing, not a reported news event. Wired did not state an expiration date for the codes.",
+      "whyItMatters": "This is a seasonal savings roundup rather than an industry development, so it has little bearing on the broader tech industry.",
       "whatToWatch": [],
       "questions": [],
       "sources": [
         {
-          "title": "How to regain control of your feed if you’re sticking with social media",
-          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-          "publisher": "TechCrunch",
-          "publishedAt": "2027-01-01T18:00:00.000Z"
+          "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
+          "url": "https://www.wired.com/story/hr-block-coupon/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2027-01-01T18:00:00.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
-      "badge": "Guide",
-      "trendScore": 43,
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "imageUrl": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+      "badge": "Deals",
+      "trendScore": 53,
       "confidence": "medium"
     },
     {
-      "id": "tech-a3ddbb6347",
-      "slug": "report-spacex-takes-ownership-of-all-inputs-to-grok",
+      "id": "tech-cdcb225d95",
+      "slug": "wired-lists-udemy-coupon-codes-for-january-2027",
       "lane": "tech",
-      "title": "Report: SpaceX takes ownership of all inputs to Grok",
-      "summary": "A report circulating online says SpaceX has taken ownership of all inputs to Grok, the AI chatbot tied to xAI. The claim traces to a social media post picked up by Hacker News, and details remain unconfirmed. No official statement from SpaceX, xAI, or X has been cited yet.",
-      "whyItMatters": "If accurate, this would mark a notable shift in corporate control over Grok's data and ownership structure, with implications for xAI's independence.",
-      "whatToWatch": [
-        "Official confirmation or denial from SpaceX, xAI, or X",
-        "Further clarification on what 'ownership of inputs' means in practice"
-      ],
-      "questions": [
-        "Is this claim accurate, and what does it mean legally and operationally?",
-        "How does this affect Grok users and their data rights?"
-      ],
+      "title": "Wired Lists Udemy Coupon Codes for January 2027",
+      "summary": "Wired published a roundup of Udemy discount codes offering 20% off courses in January 2027. This is a promotional deals listing rather than a news report. No further detail on the offer's terms was given.",
+      "whyItMatters": "It's a consumer savings roundup, not an industry event, so it carries little relevance for readers tracking tech-industry news.",
+      "whatToWatch": [],
+      "questions": [],
       "sources": [
         {
-          "title": "SpaceX takes ownership of all inputs to Grok",
-          "url": "https://twitter.com/Senerman/status/2138786177440219534",
-          "publisher": "Hacker News",
-          "publishedAt": "2027-01-01T17:37:41Z"
+          "title": "Udemy Coupon Codes: 20% Off January 2027",
+          "url": "https://www.wired.com/story/udemy-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2027-01-01T17:37:41Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "badge": "Unverified",
-      "trendScore": 43,
-      "confidence": "low"
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "imageUrl": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
+      "badge": "Deals",
+      "trendScore": 53,
+      "confidence": "medium"
     },
     {
-      "id": "tech-b9e991443f",
-      "slug": "physical-ai-s-breakout-year-comes-with-warning-signs-of-a-slowdown",
+      "id": "tech-a7391b06f0",
+      "slug": "wired-s-january-promo-code-roundup-covers-at-t-chewy-columbia-peacock-",
       "lane": "tech",
-      "title": "Physical AI had a big year, but warning signs of a slowdown are emerging",
-      "summary": "Physical AI, the push to bring AI into robots and real-world machines, had a strong year. New warning signs now suggest growth could slow. The available report does not specify what those signs are.",
-      "whyItMatters": "Physical AI has drawn huge investment, so any slowdown signal matters for robotics makers and their backers.",
-      "whatToWatch": [
-        "Whether funding and deployment pace hold up into the new year",
-        "Specific companies reporting slower growth or delays"
-      ],
-      "questions": [
-        "What exactly are the warning signs pointing to?"
-      ],
+      "title": "Wired's January Promo-Code Roundup Covers AT&T, Chewy, Columbia, Peacock, and Squarespace",
+      "summary": "Wired grouped several unrelated retailer promo codes together, including $50 off AT&T plans plus discounts from Chewy, Columbia, Peacock, and Squarespace. These are rotating consumer-deal listings, not reported news. Wired did not specify when each code expires.",
+      "whyItMatters": "These are recurring affiliate deal roundups across retail and streaming brands, with no direct tech-industry consequence.",
+      "whatToWatch": [],
+      "questions": [],
       "sources": [
         {
-          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-          "publisher": "Ars Technica",
-          "publishedAt": "2027-01-01T12:00:59.000Z"
+          "title": "AT&T Promo Codes: $50 Off This January 2027",
+          "url": "https://www.wired.com/story/att-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
+        },
+        {
+          "title": "Chewy Promo Codes: 50% Off January 2027",
+          "url": "https://www.wired.com/story/chewy-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-01T06:00:00.000Z"
+        },
+        {
+          "title": "Columbia Promo Codes: 15% Off | January 2027",
+          "url": "https://www.wired.com/story/columbia-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-01T06:00:00.000Z"
+        },
+        {
+          "title": "Peacock Promo Codes: 40% Off January 2027",
+          "url": "https://www.wired.com/story/peacock-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-01T06:00:00.000Z"
+        },
+        {
+          "title": "Squarespace Promo Codes: 20% Off in January 2027",
+          "url": "https://www.wired.com/story/squarespace-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-01T06:00:00.000Z"
         }
       ],
       "sourceCount": 1,
-      "publishedAt": "2027-01-01T12:00:59.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
-      "badge": "Analysis",
-      "trendScore": 43,
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "imageUrl": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+      "badge": "Deals",
+      "trendScore": 48,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-a31c5a2f13",
+      "slug": "wired-s-january-promo-codes-cover-brooks-lg-doordash-and-samsung",
+      "lane": "tech",
+      "title": "Wired's January Promo Codes Cover Brooks, LG, DoorDash, and Samsung",
+      "summary": "Wired published a roundup of discount codes spanning Brooks running shoes, LG electronics, DoorDash delivery, and Samsung devices. Offers include 20% off Brooks and Samsung, and 50% off DoorDash. These are consumer deal listings rather than news reports.",
+      "whyItMatters": "This is a retail savings roundup, not an industry development, though it touches device makers LG and Samsung.",
+      "whatToWatch": [],
+      "questions": [],
+      "sources": [
+        {
+          "title": "20% Off Brooks Promo Code | January 2027",
+          "url": "https://www.wired.com/story/brooks-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
+        },
+        {
+          "title": "LG Promo Code: 20% Off for January 2027",
+          "url": "https://www.wired.com/story/lg-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
+        },
+        {
+          "title": "50% Off DoorDash Promo Code | January 2027",
+          "url": "https://www.wired.com/story/doordash-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-01T06:00:00.000Z"
+        },
+        {
+          "title": "20% Off Samsung Promo Code | January 2027",
+          "url": "https://www.wired.com/story/samsung-promo-codes/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-01T06:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "imageUrl": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg",
+      "badge": "Deals",
+      "trendScore": 48,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-648a2d34cb",
+      "slug": "wired-s-january-coupon-roundup-covers-hoka-lenovo-and-ebay",
+      "lane": "tech",
+      "title": "Wired's January Coupon Roundup Covers Hoka, Lenovo, and eBay",
+      "summary": "Wired listed current discount codes for Hoka shoes (30% off), Lenovo electronics (15% off), and eBay purchases (20% off). These are rotating promotional listings rather than reported news.",
+      "whyItMatters": "This is a consumer deals roundup; it has minor relevance given Lenovo's position as a major PC maker.",
+      "whatToWatch": [],
+      "questions": [],
+      "sources": [
+        {
+          "title": "Hoka Coupon Codes: 30% Off in January 2027",
+          "url": "https://www.wired.com/story/hoka-coupon-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
+        },
+        {
+          "title": "Lenovo Coupon Codes: 15% Off in January 2027",
+          "url": "https://www.wired.com/story/lenovo-coupon-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
+        },
+        {
+          "title": "eBay Coupons: 20% Off in January 2027",
+          "url": "https://www.wired.com/story/ebay-coupon-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-01T06:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "imageUrl": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg",
+      "badge": "Deals",
+      "trendScore": 48,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-a06fb1564f",
+      "slug": "wired-s-january-promo-codes-cover-nomad-goods-and-home-depot",
+      "lane": "tech",
+      "title": "Wired's January Promo Codes Cover Nomad Goods and Home Depot",
+      "summary": "Wired published a roundup offering 25% off Nomad Goods accessories and up to 30% off at Home Depot. These are affiliate deal listings, not reported news events.",
+      "whyItMatters": "This is a consumer savings roundup with no direct bearing on the broader tech industry.",
+      "whatToWatch": [],
+      "questions": [],
+      "sources": [
+        {
+          "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
+          "url": "https://www.wired.com/story/nomad-discount-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
+        },
+        {
+          "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+          "url": "https://www.wired.com/story/home-depot-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-01T06:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "imageUrl": "https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg",
+      "badge": "Deals",
+      "trendScore": 48,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-a719a956ac",
+      "slug": "wired-s-january-coupon-roundup-covers-hp-and-paramount",
+      "lane": "tech",
+      "title": "Wired's January Coupon Roundup Covers HP and Paramount+",
+      "summary": "Wired listed current discount codes for HP computers and peripherals, alongside Paramount+ streaming subscription deals. These are rotating promotional listings rather than reported news.",
+      "whyItMatters": "This is a consumer deals roundup; it touches PC maker HP but reflects no industry news.",
+      "whatToWatch": [],
+      "questions": [],
+      "sources": [
+        {
+          "title": "HP Coupon Codes and Deals January 2027",
+          "url": "https://www.wired.com/story/hp-coupon-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
+        },
+        {
+          "title": "Paramount+ Coupon Codes and Deals for January 2027",
+          "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-01T06:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "imageUrl": "https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png",
+      "badge": "Deals",
+      "trendScore": 48,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-485e38c74f",
+      "slug": "wired-lists-legalzoom-discount-for-llc-formations",
+      "lane": "tech",
+      "title": "Wired Lists LegalZoom Discount for LLC Formations",
+      "summary": "Wired published a promo code offering 10% off LegalZoom LLC-formation services. This is an affiliate deals listing, not a reported news event.",
+      "whyItMatters": "It's a consumer savings item with no direct relevance to the broader tech industry.",
+      "whatToWatch": [],
+      "questions": [],
+      "sources": [
+        {
+          "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
+          "url": "https://www.wired.com/story/legalzoom-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "imageUrl": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png",
+      "badge": "Deals",
+      "trendScore": 48,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-28a412df07",
+      "slug": "wired-rounds-up-newegg-promo-codes-for-january-2027",
+      "lane": "tech",
+      "title": "Wired Rounds Up Newegg Promo Codes for January 2027",
+      "summary": "Wired published a roundup of current Newegg discount codes for computer hardware and electronics purchases. This is a promotional deals listing rather than a news report.",
+      "whyItMatters": "This is a consumer savings roundup touching a major electronics retailer, but it reflects no industry event.",
+      "whatToWatch": [],
+      "questions": [],
+      "sources": [
+        {
+          "title": "Newegg Promo Codes and Coupons for January 2027",
+          "url": "https://www.wired.com/story/newegg-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "imageUrl": "https://media.wired.com/photos/66ea077039cb65abef27cd6f/master/pass/WIRED-Coupons-9.jpg",
+      "badge": "Deals",
+      "trendScore": 48,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-2ed396617b",
+      "slug": "wired-lists-nike-promo-codes-30-off-for-january-2027",
+      "lane": "tech",
+      "title": "Wired Lists Nike Promo Codes: 30% Off for January 2027",
+      "summary": "Wired published a roundup of current Nike discount codes offering up to 30% off. This is an affiliate deals listing, not a reported news event.",
+      "whyItMatters": "It's a consumer savings roundup with no bearing on the broader tech industry.",
+      "whatToWatch": [],
+      "questions": [],
+      "sources": [
+        {
+          "title": "Nike Promo Codes and Discounts: 30% for January 2027",
+          "url": "https://www.wired.com/story/nike-promo-code/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "imageUrl": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg",
+      "badge": "Deals",
+      "trendScore": 48,
+      "confidence": "medium"
+    },
+    {
+      "id": "tech-fda8f97e86",
+      "slug": "wired-lists-nordvpn-coupons-75-off-plus-three-free-months",
+      "lane": "tech",
+      "title": "Wired Lists NordVPN Coupons: 75% Off Plus Three Free Months",
+      "summary": "Wired published a roundup of NordVPN discount codes offering 75% off subscriptions plus three months free. This is a promotional deals listing rather than a reported news event.",
+      "whyItMatters": "It's a consumer savings item touching a major VPN and security-software provider, but it reflects no industry development.",
+      "whatToWatch": [],
+      "questions": [],
+      "sources": [
+        {
+          "title": "NordVPN Coupons: 75% Off + 3 Months Free in January 2027",
+          "url": "https://www.wired.com/story/nordvpn-coupon/",
+          "publisher": "Wired",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "imageUrl": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+      "badge": "Deals",
+      "trendScore": 48,
       "confidence": "medium"
     }
   ]

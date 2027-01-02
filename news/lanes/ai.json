@@ -1,7 +1,7 @@
 {
   "lane": "ai",
-  "generatedAt": "2027-01-02T03:26:56.299Z",
-  "contentVersion": 105,
+  "generatedAt": "2027-01-02T09:28:31.204Z",
+  "contentVersion": 106,
   "stories": [
     {
       "id": "ai-tutorial-software-factory-seven-agents",
@@ -123,22 +123,22 @@
           "Record per-task runtime and token cost so expensive stages can be redesigned"
         ]
       },
-      "updatedAt": "2027-01-02T03:26:56.299Z"
+      "updatedAt": "2027-01-02T09:28:31.204Z"
     },
     {
       "id": "ai-e95e649500",
       "slug": "2026-in-llms-the-year-of-tools-in-a-loop",
       "lane": "ai",
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "summary": "A year-end post reviews 2026 as the year AI models moved from single replies to repeated tool use. A model calls a tool, reads the result, then calls another tool to finish a task. Hacker News users discussed the post and its view of the year's shift.",
-      "whyItMatters": "This tool-loop pattern now drives most agentic AI products, so a clear recap helps readers track how the approach matured over the year.",
+      "title": "2026 in LLMs: The Year of 'Tools in a Loop'",
+      "summary": "A widely discussed year-end post reviews 2026 as the year AI systems moved from single prompts to tools running in a loop, chaining actions on their own. The piece gained traction on Hacker News as the AI community reflected on this shift. The supplied source gives only the title, so further detail is not available here.",
+      "whyItMatters": "The framing names a real shift many builders feel: agents now act in repeated cycles, not one-off answers.",
       "whatToWatch": [
-        "Whether major labs formalize tool-loop standards in 2027",
-        "New agent products built on this pattern"
+        "Whether 2027 product launches lean further into agentic loops",
+        "More retrospectives that adopt or challenge this framing"
       ],
       "questions": [
-        "Which specific products best show this shift?",
-        "Does the pattern hold as models scale further?"
+        "What specific examples does the review cite as 'tools in a loop'?",
+        "Is this framing a consensus view, or one writer's take?"
       ],
       "sources": [
         {
@@ -150,24 +150,26 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-02T01:14:47Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
       "imageUrl": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
       "badge": "Analysis",
-      "trendScore": 52,
+      "trendScore": 49,
       "confidence": "low"
     },
     {
       "id": "ai-0cd76b46ab",
       "slug": "ask-hn-what-tools-do-you-use-to-avoid-ai-lock-in",
       "lane": "ai",
-      "title": "Ask HN: What tools do you use to avoid AI lock-in?",
-      "summary": "A Hacker News thread asked readers which tools help them avoid dependence on a single AI vendor. The question reflects growing concern among developers about switching costs between AI providers.",
-      "whyItMatters": "Vendor lock-in affects how much pricing power AI providers hold over the developers and businesses that depend on them.",
+      "title": "Ask HN: What Tools Do You Use to Avoid AI Lock-In?",
+      "summary": "A Hacker News thread asks developers what tools and habits they use to avoid depending on one AI vendor. The question points to a real worry among practitioners about switching costs as model providers change pricing, access, and terms. The supplied source does not list which tools or answers the thread favors.",
+      "whyItMatters": "Lock-in worries shape how companies pick AI providers and build products, a live concern as the market consolidates around a few labs.",
       "whatToWatch": [
-        "Whether any tool or approach gains broad consensus in the thread"
+        "Which tools or patterns get the most support in the thread",
+        "Whether vendors add portability features in response"
       ],
       "questions": [
-        "Do any abstraction layers truly remove lock-in risk, or just hide it?"
+        "What specific lock-in risks do developers name most often?",
+        "Do any concrete tools or standards emerge as favorites?"
       ],
       "sources": [
         {
@@ -179,23 +181,24 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-01T14:12:19Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "trendScore": 40,
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "trendScore": 36,
       "confidence": "low"
     },
     {
       "id": "ai-289ee55cfa",
       "slug": "ask-hn-what-explains-anthropic-s-recent-unpopular-decisions",
       "lane": "ai",
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "summary": "A Hacker News thread asked why Anthropic has made a series of decisions that upset parts of its user community. The thread title does not list which decisions it means, so no specifics are available from this source.",
-      "whyItMatters": "Anthropic is a top AI lab, so sustained community frustration could affect its developer goodwill and adoption.",
+      "title": "Ask HN: What Explains Anthropic's Recent String of Unpopular Decisions?",
+      "summary": "A Hacker News discussion asks why Anthropic has made a series of decisions that users see as unpopular. The supplied source does not name which decisions the thread means. It reflects community sentiment, not a confirmed event announced by Anthropic itself.",
+      "whyItMatters": "Public sentiment toward a leading AI lab affects trust and adoption, even without one clear news event driving it.",
       "whatToWatch": [
-        "Whether Anthropic responds publicly to the criticism"
+        "Whether Anthropic responds publicly to the criticism",
+        "Which specific decisions the discussion settles on as most contentious"
       ],
       "questions": [
-        "Which specific decisions triggered this discussion?",
-        "Is the frustration widespread or limited to a vocal group?"
+        "Which decisions by Anthropic does this thread refer to?",
+        "Is this a broad view, or a vocal minority on Hacker News?"
       ],
       "sources": [
         {
@@ -207,21 +210,20 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-31T23:58:38Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "badge": "Discussion",
-      "trendScore": 32,
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "trendScore": 27,
       "confidence": "low"
     },
     {
       "id": "ai-83aeed23ff",
       "slug": "show-hn-photobomb3d-turns-a-printed-photo-into-a-fold-up-3d-cube",
       "lane": "ai",
-      "title": "Show HN: PhotoBomb3D lets you print an image and fold it into a 3D cube",
-      "summary": "A developer shared PhotoBomb3D on Hacker News's Show HN. The tool turns a printed image into a foldable 3D cube. The source gives no detail on any AI component in the project.",
-      "whyItMatters": "It shows the kind of small maker project the Hacker News community builds and shares, though its tie to the AI industry is unclear from what's available.",
+      "title": "Show HN: PhotoBomb3D Turns a Printed Image Into a Foldable 3D Cube",
+      "summary": "A developer shared PhotoBomb3D on Hacker News, a tool that lets a user print any image and fold it into a 3D cube. The supplied source does not describe any AI component in the tool. It reads as a small maker-community project rather than a major AI industry development.",
+      "whyItMatters": "It shows the kind of small creative tool that circulates on Hacker News, though it has no clear tie to shifts in the AI industry.",
       "whatToWatch": [],
       "questions": [
-        "Does the tool use any AI processing, or is it a pure print-and-fold design?"
+        "Does this project use AI for image processing, or is it a purely geometric tool?"
       ],
       "sources": [
         {
@@ -233,25 +235,25 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-01T06:00:27Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "badge": "Show HN",
-      "trendScore": 31,
+      "updatedAt": "2027-01-02T09:28:31.204Z",
+      "trendScore": 26,
       "confidence": "low"
     },
     {
       "id": "ai-46ef7cd5c1",
       "slug": "grok-5-beats-neon-ranks-3-overall-and-1-in-knowledge-work",
       "lane": "ai",
-      "title": "Grok 5 reportedly ranks #3 overall, #1 in knowledge work and AI research",
-      "summary": "An AI News recap from Latent Space reports that Grok 5 now places #3 overall on a tracked leaderboard, and #1 for knowledge work and AI research tasks. The report says the result beats a model called Neon and puts its maker back at the frontier.",
-      "whyItMatters": "Leaderboard rank shifts like this reshape which lab readers watch as the frontrunner in the fast-moving model race.",
+      "title": "Grok 5 Reportedly Hits #3 Overall, #1 in Knowledge Work and AI Research",
+      "summary": "The AINews newsletter reports that Grok 5 beat a model called Neon and returned what it labels \"SpaceXSI\" to the frontier of AI model performance, ranking #3 overall and #1 in knowledge work and AI research on an unspecified leaderboard. The supplied source does not explain the benchmark, its methodology, or what \"SpaceXSI\" refers to. The claim comes from a single newsletter roundup, not an independent benchmark release.",
+      "whyItMatters": "Leaderboard shifts like this shape which lab reviewers treat as the pace-setter, even before outside verification.",
       "whatToWatch": [
-        "Independent benchmark confirmation of the ranking",
-        "Competing labs' response releases"
+        "Independent benchmark confirmation of the Grok 5 ranking",
+        "Responses from labs whose models it reportedly passed"
       ],
       "questions": [
-        "What benchmark or methodology produced this ranking?",
-        "How does Grok 5 compare on tasks outside knowledge work?"
+        "What benchmark or leaderboard produces this #3 overall ranking?",
+        "What is \"SpaceXSI\", and what entity or model does it refer to?",
+        "What model is \"Neon\", and who built it?"
       ],
       "sources": [
         {
@@ -263,38 +265,9 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2027-01-01T02:03:22.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
       "imageUrl": "https://latent.space/og/card/post/ainews-grok-5/ea57a88135908474f4bcff972c14fd5c4bd18097638fd258511e5879a9f141bb.png",
-      "trendScore": 31,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-90f724a692",
-      "slug": "river-1-base-new-2-66-trillion-parameter-open-weight-model-surfaces",
-      "lane": "ai",
-      "title": "River-1-Base: a 2.66 trillion-parameter open-weight model released",
-      "summary": "River-1-Base, an open-weight AI model with 2.66 trillion parameters, was shared and discussed on Hacker News. The source does not name the team behind it or give benchmark results.",
-      "whyItMatters": "Large open-weight releases widen the gap-closing race between open models and closed, proprietary ones.",
-      "whatToWatch": [
-        "Independent benchmarks against other open and closed models",
-        "Licensing terms for commercial use"
-      ],
-      "questions": [
-        "Who built River-1-Base, and what data trained it?",
-        "How does it perform against existing open-weight leaders?"
-      ],
-      "sources": [
-        {
-          "title": "River-1-Base: 2.66T-parameter open-weight model",
-          "url": "https://river.ai/river-1-base",
-          "publisher": "Hacker News",
-          "publishedAt": "2026-12-31T18:35:42Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T18:35:42Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "imageUrl": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+      "badge": "Analysis",
       "trendScore": 26,
       "confidence": "low"
     },
@@ -302,12 +275,14 @@
       "id": "ai-b088478632",
       "slug": "latent-space-s-2026-year-in-review-with-gergely-orosz",
       "lane": "ai",
-      "title": "Latent Space's 2026 year-in-review episode, with Gergely Orosz",
-      "summary": "Latent Space published a year-end podcast episode titled \"Creating Luck,\" featuring Gergely Orosz, that reviews the biggest AI moments of 2026. It is framed as a \"greatest hits\" recap of the year.",
-      "whyItMatters": "A year-in-review from a closely followed AI podcast helps readers see which stories mattered most across 2026.",
-      "whatToWatch": [],
+      "title": "Latent Space's 2026 Year in Review, With Gergely Orosz",
+      "summary": "The Latent Space podcast published a year-in-review episode, \"Creating Luck and Latent Space,\" with guest Gergely Orosz, covering the show's 2026 highlights. The episode is framed as a recap of the year's biggest AI moments. The supplied source does not list which specific stories make the \"greatest hits.\"",
+      "whyItMatters": "Year-in-review episodes from a trusted AI podcast help readers see which 2026 stories had lasting impact.",
+      "whatToWatch": [
+        "Which 2026 stories the episode singles out as most significant"
+      ],
       "questions": [
-        "Which moments does the episode name as the year's biggest?"
+        "What does Gergely Orosz add to the discussion specifically?"
       ],
       "sources": [
         {
@@ -319,65 +294,9 @@
       ],
       "sourceCount": 1,
       "publishedAt": "2026-12-31T21:37:40.000Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
+      "updatedAt": "2027-01-02T09:28:31.204Z",
       "imageUrl": "https://i.ytimg.com/vi/yqnEXp6Zsi0/maxresdefault.jpg",
-      "badge": "Recap",
-      "trendScore": 22,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-107e339fd8",
-      "slug": "show-hn-big-wide-a-social-network-built-on-rss",
-      "lane": "ai",
-      "title": "Show HN: Big Wide, a social network built on RSS",
-      "summary": "A developer shared Big Wide on Hacker News's Show HN. It is a social network built on top of RSS feeds. The source gives no detail on any AI feature in the product.",
-      "whyItMatters": "It is a community project worth noting for this lane only if it intersects with AI features, which isn't confirmed here.",
-      "whatToWatch": [],
-      "questions": [
-        "Does Big Wide use AI for feed curation or ranking?"
-      ],
-      "sources": [
-        {
-          "title": "Show HN: Big Wide – A social network built on RSS",
-          "url": "https://bigwide.net/",
-          "publisher": "Hacker News",
-          "publishedAt": "2026-12-31T16:57:51Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T16:57:51Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "imageUrl": "https://bigwide.net/images/big-wide.png",
-      "badge": "Show HN",
-      "trendScore": 21,
-      "confidence": "low"
-    },
-    {
-      "id": "ai-34f8638aa5",
-      "slug": "microsoft-s-ai-chief-shares-15-predictions-for-2027",
-      "lane": "ai",
-      "title": "Microsoft's AI chief shares 15 predictions for 2027",
-      "summary": "Mustafa Suleyman, Microsoft's AI chief, posted 15 predictions for AI in 2027. The predictions circulated on social media and were picked up and discussed on Hacker News.",
-      "whyItMatters": "Predictions from a top lab executive signal where a major AI player expects the industry to head next.",
-      "whatToWatch": [
-        "Which predictions get tested against real events through 2027"
-      ],
-      "questions": [
-        "Which of the 15 predictions is most specific and checkable?"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft's AI Chief: 15 predictions for 2027",
-          "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-          "publisher": "Hacker News",
-          "publishedAt": "2026-12-31T16:34:00Z"
-        }
-      ],
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T16:34:00Z",
-      "updatedAt": "2027-01-02T03:26:56.299Z",
-      "badge": "Analysis",
-      "trendScore": 20,
+      "trendScore": 17,
       "confidence": "low"
     }
   ]
